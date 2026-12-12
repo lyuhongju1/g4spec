@@ -1,0 +1,61 @@
+{
+ "run_id": "shielded-scintillator-run-f99cf81e3a",
+ "mode": "run",
+ "spec_name": "shielded_scintillator",
+ "spec_sha256": "c4d6fdbd2b0923c5c86cb667ee3d5e6095169ab34423a193d7acce617f3f562c",
+ "geometry_sha256": "a2c4ae49e1151186eb3cdc841aa907a5ed5ffaea5a0eba2625b636e996488f62",
+ "events": 20000,
+ "seed": 22,
+ "max_seconds": null,
+ "source": {
+  "particle": "gamma",
+  "energy": 0.6617000000000001,
+  "position": [
+   0.0,
+   0.0,
+   -150.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": true
+ },
+ "physics": {
+  "list": "FTFP_BERT_EMZ",
+  "production_cut": 0.1
+ },
+ "world_half": [
+  300.0,
+  300.0,
+  400.0
+ ],
+ "scored": [
+  {
+   "name": "crystal",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "crystal",
+   "material": "G4_SODIUM_IODIDE",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": false,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "run_silent.py C:/Users/lyuho/Downloads/g4spec-work/g4spec C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp4_silent\\out"
+}

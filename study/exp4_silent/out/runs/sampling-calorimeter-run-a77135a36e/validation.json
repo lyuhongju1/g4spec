@@ -1,0 +1,133 @@
+{
+ "ok": false,
+ "n_errors": 1,
+ "n_warnings": 0,
+ "issues": [
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "path": "volumes[1]",
+   "message": "'absorber' copy 0 and 'scintillator' copy 0 overlap by 1 mm along z (50 overlapping pairs in total).",
+   "hint": "Separate them by at least 1 mm along z, e.g. shift 'scintillator' by +1 mm in z. If one is meant to sit inside the other, make it a daughter with 'parent'.",
+   "data": {
+    "volumes": [
+     "absorber",
+     "scintillator"
+    ],
+    "copies": [
+     0,
+     0
+    ],
+    "overlap_mm": 1.0,
+    "pairs": 50,
+    "parent": "world"
+   }
+  }
+ ],
+ "summary": {
+  "name": "sampling_calorimeter",
+  "spec_hash": "084a66a98faabb477193d2ed859fd6b49f746c83c03498c9b4afbb16a17ba240",
+  "geometry_hash": "6b4213ea9fb41289253ea380a5e6a8a64f8fa9ae9f51b8e5074bee82d9f0f768",
+  "world": {
+   "size_mm": [
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "material": "G4_AIR"
+  },
+  "volumes": [
+   {
+    "name": "absorber",
+    "shape": "box",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 50,
+    "instances": 50,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -100.0,
+      -100.0,
+      0.0
+     ],
+     "max": [
+      100.0,
+      100.0,
+      296.0
+     ]
+    },
+    "volume_cm3": 80.0,
+    "mass_kg": 45.4
+   },
+   {
+    "name": "scintillator",
+    "shape": "box",
+    "material": "G4_POLYSTYRENE",
+    "parent": "world",
+    "copies": 50,
+    "instances": 50,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -100.0,
+      -100.0,
+      1.0
+     ],
+     "max": [
+      100.0,
+      100.0,
+      299.0
+     ]
+    },
+    "volume_cm3": 160.0,
+    "mass_kg": 8.48,
+    "scoring": {
+     "index_volume": "scintillator",
+     "n_index": 50,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      50
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_AIR",
+    "density_g_cm3": 0.00120479,
+    "x0_cm": 30392.1,
+    "lambda_int_cm": 71009.5,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Pb",
+    "density_g_cm3": 11.35,
+    "x0_cm": 0.561253,
+    "lambda_int_cm": 18.2479,
+    "state": "solid",
+    "source": "nist"
+   },
+   {
+    "name": "G4_POLYSTYRENE",
+    "density_g_cm3": 1.06,
+    "x0_cm": 41.3125,
+    "lambda_int_cm": 68.7499,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 53.88,
+  "n_placements": 100,
+  "source": {
+   "particle": "e-",
+   "energy_MeV": 1000.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 2000,
+  "seed": 21
+ }
+}

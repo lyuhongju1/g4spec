@@ -1,0 +1,15 @@
+{
+ "run_id": "crystal-calorimeter-run-e5e0f153de",
+ "mode": "run",
+ "state": "completed",
+ "pid": 3548,
+ "events_requested": 300,
+ "events_done": 300,
+ "started_at": "2026-12-09T17:57:23+00:00",
+ "updated_at": "2026-12-09T17:57:27+00:00",
+ "init_s": 0.31,
+ "elapsed_s": 2.45,
+ "rate_hz": 270.08,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T17:57:27+00:00"
+}

@@ -1,0 +1,15 @@
+{
+ "run_id": "tile-foil-run-aa8a19803f",
+ "mode": "run",
+ "state": "completed",
+ "pid": 5436,
+ "events_requested": 100000,
+ "events_done": 100000,
+ "started_at": "2026-12-09T18:14:27+00:00",
+ "updated_at": "2026-12-09T18:14:33+00:00",
+ "init_s": 0.31,
+ "elapsed_s": 4.95,
+ "rate_hz": 22081.076,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T18:14:33+00:00"
+}

@@ -1,0 +1,13 @@
+finish1 claude-opus-5-5 g4spec crossed_pipes r0 exit=0 [claude-opus-5-5__g4spec__crossed_pipes__r0] done stop=end_turn answer=None None cost=$0.029 turns=1 7.5 s
+finish1 claude-opus-5-5 g4spec crossed_pipes r3 exit=0 [claude-opus-5-5__g4spec__crossed_pipes__r3] done stop=end_turn answer=None None cost=$0.023 turns=2 10.3 s
+finish1 claude-haiku-5-5 raw tilted_tile r0 exit=0 [claude-haiku-5-5__raw__tilted_tile__r0] done stop=end_turn answer=2.57 MeV cost=$0.006 turns=13 58.1 s
+finish1 claude-haiku-5-5 raw tilted_tile r3 exit=0 [claude-haiku-5-5__raw__tilted_tile__r3] done stop=end_turn answer=2.57 MeV cost=$0.009 turns=22 69.3 s
+finish1 claude-opus-5-5 raw calo_stochastic r2 exit=0 [claude-opus-5-5__raw__calo_stochastic__r2] done stop=end_turn answer=7.8 % cost=$0.138 turns=9 503.8 s
+finish0 claude-sonnet-5-5 raw calo_stochastic r3 exit=0 [claude-sonnet-5-5__raw__calo_stochastic__r3] done stop=end_turn answer=8.0 % cost=$0.165 turns=24 1483.6 s
+finish1 claude-sonnet-5-5 raw calo_stochastic r0 exit=0 [claude-sonnet-5-5__raw__calo_stochastic__r0] done stop=end_turn answer=7.9 % cost=$0.107 turns=19 1210.5 s
+finish1 claude-opus-5-5 raw shield_ratio r2 exit=0 [claude-opus-5-5__raw__shield_ratio__r2] done stop=end_turn answer=5.2 % cost=$0.091 turns=8 363.8 s
+finish1 claude-haiku-5-5 g4spec tilted_tile r3 exit=0 [claude-haiku-5-5__g4spec__tilted_tile__r3] done stop=end_turn answer=2.57 MeV cost=$0.003 turns=6 28.3 s
+finish1 claude-opus-5-5 raw tilted_tile r1 exit=0 [claude-opus-5-5__raw__tilted_tile__r1] done stop=end_turn answer=2.57 MeV cost=$0.058 turns=3 23.2 s
+finish1 claude-opus-5-5 g4spec shield_ratio r0 exit=0 [claude-opus-5-5__g4spec__shield_ratio__r0] done stop=end_turn answer=5.1 % cost=$0.113 turns=5 204.7 s
+finish0 claude-haiku-5-5 raw calo_stochastic r0 exit=0 [claude-haiku-5-5__raw__calo_stochastic__r0] done stop=end_turn answer=7.7 % cost=$0.012 turns=16 1463.3 s
+finish done

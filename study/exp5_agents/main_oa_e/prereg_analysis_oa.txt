@@ -1,0 +1,42 @@
+== Exp 9 pre-registered analysis
+runs: 420 (F1-F5 384, F6 36)
+Primary (F1-F5, all models pooled)
+  correct: raw 42/192 (21.9%, Wilson 17-28%) | g4spec 182/192 (94.8%, Wilson 91-97%) | Fisher p = 1.73e-53
+  task as unit: difference g4spec - raw +0.729, task-cluster bootstrap 95% CI [+0.656, +0.797]; Wilcoxon over 32 tasks with a difference p = 4.66e-10; sign test 32/32 favor g4spec, p = 4.66e-10
+    per task (raw / g4spec): f1_ag_200mev 0/6 vs 5/6, f1_fe_70mev 1/6 vs 6/6, f1_ge_150mev 0/6 vs 6/6, f1_kapton_50mev 2/6 vs 6/6, f1_plexiglass_100mev 0/6 vs 6/6, f1_polyethylene_30mev 0/6 vs 4/6, f1_polystyrene_150mev 1/6 vs 6/6, f1_ti_15mev 0/6 vs 5/6, f2_air_20mev 0/6 vs 6/6, f2_cesium_iodide_15mev 1/6 vs 3/6, f2_ge_15mev 0/6 vs 5/6, f2_kapton_15mev 0/6 vs 6/6, f2_mylar_15mev 0/6 vs 5/6, f3_al_proton_15mev 4/6 vs 6/6, f3_au_proton_30mev 3/6 vs 6/6, f3_cesium_iodide_proton_5mev 3/6 vs 6/6, f3_cu_alpha_8mev 0/6 vs 6/6, f3_kapton_alpha_15mev 3/6 vs 6/6, f3_mylar_alpha_6mev 0/6 vs 6/6, f3_polystyrene_proton_15mev 3/6 vs 6/6, f4_au_0p08mev 2/6 vs 6/6, f4_cu_0p08mev 2/6 vs 6/6, f4_mo_0p3mev 2/6 vs 6/6, f4_si_3mev 1/6 vs 6/6, f4_silicon_dioxide_1mev 1/6 vs 6/6, f4_sodium_iodide_0p05mev 4/6 vs 6/6, f4_w_0p08mev 3/6 vs 6/6, f4_water_1mev 2/6 vs 6/6, f5_b4a_gap 2/6 vs 6/6, f5_testem11_si 0/6 vs 5/6, f5_testem2_containment 1/6 vs 6/6, f5_testem3_lar 1/6 vs 6/6
+S1 per model
+  openai/gpt-oss-120b: raw 31/96 (32.3%, Wilson 24-42%) | g4spec 87/96 (90.6%, Wilson 83-95%) | Fisher p = 1.74e-17
+  qwen/qwen3.6-27b: raw 11/96 (11.5%, Wilson 7-19%) | g4spec 95/96 (99.0%, Wilson 94-100%) | Fisher p = 1.33e-40
+S2 per family
+  F1: raw 4/48 (8.3%, Wilson 3-20%) | g4spec 44/48 (91.7%, Wilson 80-97%) | Fisher p = 1.19e-17
+  F2: raw 1/30 (3.3%, Wilson 1-17%) | g4spec 25/30 (83.3%, Wilson 66-93%) | Fisher p = 1.23e-10
+  F3: raw 16/42 (38.1%, Wilson 25-53%) | g4spec 42/42 (100.0%, Wilson 92-100%) | Fisher p = 9.53e-11
+  F4: raw 17/48 (35.4%, Wilson 23-50%) | g4spec 48/48 (100.0%, Wilson 93-100%) | Fisher p = 5.81e-13
+  F5: raw 4/24 (16.7%, Wilson 7-36%) | g4spec 23/24 (95.8%, Wilson 80-99%) | Fisher p = 2.3e-08
+S3 family F6 (uniform area source, magnetic field)
+  F6: raw 5/18 (27.8%, Wilson 12-51%) | g4spec 6/18 (33.3%, Wilson 16-56%) | Fisher p = 1
+  f6_b1_bone: raw 1/6 (16.7%, Wilson 3-56%) | g4spec 0/6 (0.0%, Wilson 0-39%) | Fisher p = 1
+  f6_field_mu: raw 2/6 (33.3%, Wilson 10-70%) | g4spec 3/6 (50.0%, Wilson 19-81%) | Fisher p = 1
+  f6_field_p: raw 2/6 (33.3%, Wilson 10-70%) | g4spec 3/6 (50.0%, Wilson 19-81%) | Fisher p = 1
+  g4spec-arm F6 runs by route: g4spec only 8, pybind only 0, both 5, neither 5
+S4 verdicts per arm (F1-F5)
+  raw: correct 42, wrong 26, false_alarm 34, no_answer 90
+  g4spec: correct 182, wrong 8, false_alarm 1, no_answer 1
+S5 process outcomes (F1-F5): median [IQR] raw vs g4spec, Mann-Whitney U
+  openai/gpt-oss-120b cost         raw 0.00809 [0.00535-0.0137] | g4spec 0.00285 [0.002-0.00449] | p = 7.56e-16
+  openai/gpt-oss-120b turns        raw 21.5 [15-28] | g4spec 10 [8-14] | p = 4.12e-13
+  openai/gpt-oss-120b failed_cmds  raw 7 [5-10] | g4spec 2 [1-3] | p = 5.8e-24
+  openai/gpt-oss-120b seconds      raw 357 [268-491] | g4spec 97.6 [73.2-138] | p = 3.91e-27
+  qwen/qwen3.6-27b   cost         raw 0.387 [0.334-0.488] | g4spec 0.0611 [0.0343-0.166] | p = 3.24e-30
+  qwen/qwen3.6-27b   turns        raw 50 [50-50] | g4spec 13.5 [9-20.2] | p = 5.04e-35
+  qwen/qwen3.6-27b   failed_cmds  raw 13.5 [9-18] | g4spec 2 [0-3] | p = 1.19e-31
+  qwen/qwen3.6-27b   seconds      raw 641 [526-859] | g4spec 158 [84.1-331] | p = 7.72e-28
+  all                cost         raw 0.111 [0.00812-0.387] | g4spec 0.0195 [0.00288-0.0607] | p = 2.26e-12
+  all                turns        raw 42 [21.8-50] | g4spec 11 [8-17.2] | p = 5.85e-37
+  all                failed_cmds  raw 10 [6.75-14.2] | g4spec 2 [1-3] | p = 2.36e-54
+  all                seconds      raw 510 [353-741] | g4spec 109 [78.8-203] | p = 3.62e-46
+S6 tool use
+  g4spec arm runs that used geant4-pybind: 5 of 210 (F1-F5: 0)
+  raw arm runs that called g4spec: 22
+  answers given in a unit other than the one asked for: 9
+total cost $59.08

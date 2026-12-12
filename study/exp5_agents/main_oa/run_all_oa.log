@@ -1,0 +1,215 @@
+w1 tasks fe_sampling g4spec r4 exit=0 [qwen_qwen3.6-27b__g4spec__fe_sampling__r4] done stop=end_turn answer=3.64 % cost=$0.0355 turns=8 64.9 s providers=['DeepInfra']
+w1 tasks_h nai_walls raw r1 exit=0 [qwen_qwen3.6-27b__raw__nai_walls__r1] done stop=max_turns answer=None None cost=$0.3717 turns=50 439.7 s providers=['DeepInfra']
+w1 tasks_h stack_overlap g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__stack_overlap__r2] done stop=end_turn answer=None None cost=$0.0129 turns=3 42.2 s providers=['DeepInfra']
+w1 tasks pb_no_interaction raw r1 exit=0 [qwen_qwen3.6-27b__raw__pb_no_interaction__r1] done stop=max_turns answer=None None cost=$0.3099 turns=50 392.9 s providers=['DeepInfra']
+w1 tasks_h calo_stochastic g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__calo_stochastic__r3] done stop=end_turn answer=7.78 % cost=$0.1152 turns=18 287.6 s providers=['DeepInfra']
+w1 tasks tile_in_foil raw r3 exit=0 [qwen_qwen3.6-27b__raw__tile_in_foil__r3] done stop=max_turns answer=None None cost=$0.2622 turns=50 420.2 s providers=['DeepInfra']
+w1 tasks_h shield_ratio g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__shield_ratio__r0] done stop=end_turn answer=5.2 % cost=$0.0889 turns=17 162.1 s providers=['DeepInfra']
+w1 tasks fe_sampling g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__fe_sampling__r1] done stop=end_turn answer=3.66 % cost=$0.0464 turns=9 80.8 s providers=['DeepInfra']
+w1 tasks pbwo4_central raw r0 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_central__r0] done stop=max_turns answer=None None cost=$0.4655 turns=50 582.1 s providers=['DeepInfra']
+w1 tasks_h shield_ratio g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__shield_ratio__r3] done stop=end_turn answer=5.6 % cost=$0.0759 turns=15 112.7 s providers=['DeepInfra']
+w1 tasks_h stack_overlap g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__stack_overlap__r0] done stop=end_turn answer=None None cost=$0.0118 turns=3 30.0 s providers=['DeepInfra']
+w1 tasks nai_in_can g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__nai_in_can__r0] done stop=end_turn answer=1.07 % cost=$0.0587 turns=13 127.9 s providers=['DeepInfra']
+w1 tasks fe_sampling raw r3 exit=0 [qwen_qwen3.6-27b__raw__fe_sampling__r3] done stop=max_turns answer=None None cost=$0.5007 turns=50 504.0 s providers=['DeepInfra']
+w1 tasks_h calo_stochastic raw r0 exit=0 [qwen_qwen3.6-27b__raw__calo_stochastic__r0] done stop=max_turns answer=None None cost=$0.3861 turns=50 421.9 s providers=['DeepInfra']
+w1 tasks si_mpv g4spec r4 exit=0 [qwen_qwen3.6-27b__g4spec__si_mpv__r4] done stop=end_turn answer=85.0 keV cost=$0.1024 turns=15 142.9 s providers=['DeepInfra']
+w1 tasks_h shield_ratio g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__shield_ratio__r2] done stop=end_turn answer=4.86 % cost=$0.0671 turns=14 111.7 s providers=['DeepInfra']
+w1 tasks tile_in_foil raw r1 exit=0 [qwen_qwen3.6-27b__raw__tile_in_foil__r1] done stop=max_turns answer=None None cost=$0.4039 turns=50 549.4 s providers=['DeepInfra']
+w1 tasks tile_in_foil raw r0 exit=0 [qwen_qwen3.6-27b__raw__tile_in_foil__r0] done stop=max_turns answer=None None cost=$0.3204 turns=50 427.7 s providers=['DeepInfra']
+w1 tasks_h stack_overlap raw r1 exit=0 [qwen_qwen3.6-27b__raw__stack_overlap__r1] done stop=end_turn answer=None None cost=$0.0048 turns=2 16.7 s providers=['DeepInfra']
+w1 tasks_h tilted_tile raw r1 exit=0 [qwen_qwen3.6-27b__raw__tilted_tile__r1] done stop=max_turns answer=None None cost=$0.3093 turns=50 441.9 s providers=['DeepInfra']
+w1 tasks fe_sampling raw r4 exit=0 [qwen_qwen3.6-27b__raw__fe_sampling__r4] done stop=end_turn answer=3.7 % cost=$0.4172 turns=48 1456.6 s providers=['DeepInfra']
+w1 tasks_h crossed_pipes g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__crossed_pipes__r1] done stop=end_turn answer=None None cost=$0.0169 turns=3 41.0 s providers=['DeepInfra']
+w1 tasks_h crossed_pipes g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__crossed_pipes__r2] done stop=end_turn answer=None None cost=$0.0249 turns=4 67.9 s providers=['DeepInfra']
+w1 tasks_h calo_stochastic raw r1 exit=1073807364 [qwen_qwen3.6-27b__raw__calo_stochastic__r1] turn 3 $0.0079 ['python -c "from geant4_pybind import G4RunManager; print(G4RunManager.']
+
+w0 tasks pb_no_interaction raw r4 exit=1073807364 [qwen_qwen3.6-27b__raw__pb_no_interaction__r4] turn 2 $0.0076 ['python -c "import geant4_pybind; help(geant4_pybind.G4RunManager)" 2>&']
+
+w1 tasks fe_sampling g4spec r2 exit=3221226091 (no output)
+
+w0 tasks_h stack_overlap g4spec r1 exit=3221226091 (no output)
+
+w1 tasks_h calo_stochastic g4spec r0 exit=3221226091 (no output)
+
+w0 tasks_h tilted_tile raw r3 exit=3221226091 (no output)
+
+w1 tasks_h nai_walls g4spec r0 exit=3221226091 (no output)
+
+w0 tasks_h tilted_tile g4spec r3 exit=3221226091 (no output)
+
+w1 tasks nai_in_can raw r1 exit=3221226091 (no output)
+
+w0 tasks tile_in_foil raw r4 exit=3221226091 (no output)
+
+w0 tasks tile_in_foil g4spec r2 exit=3221226091 (no output)
+
+w1 tasks pbwo4_central g4spec r0 exit=3221226091 (no output)
+
+w0 tasks pb_no_interaction raw r3 exit=3221226091 (no output)
+
+w1 tasks_h shield_ratio raw r0 exit=3221226091 (no output)
+
+w0 tasks fe_sampling g4spec r0 exit=3221226091 (no output)
+
+w1 tasks pbwo4_central g4spec r2 exit=3221226091 (no output)
+
+w0 tasks_h calo_stochastic g4spec r2 exit=3221226091 (no output)
+
+w1 tasks_h nai_walls raw r3 exit=3221226091 (no output)
+
+w0 tasks pb_no_interaction g4spec r3 exit=3221226091 (no output)
+
+w1 tasks pb_no_interaction g4spec r0 exit=3221226091 (no output)
+
+w0 tasks_h tilted_tile raw r2 exit=3221226091 (no output)
+
+w1 tasks tile_in_foil g4spec r1 exit=3221226091 (no output)
+
+w0 tasks si_mpv g4spec r2 exit=3221226091 (no output)
+
+w1 tasks si_mpv g4spec r0 exit=3221226091 (no output)
+
+w0 tasks tile_in_foil raw r2 exit=3221226091 (no output)
+
+w1 tasks_h pbwo4_depth95 g4spec r3 exit=3221226091 (no output)
+
+w0 tasks_h nai_walls raw r0 exit=3221226091 (no output)
+
+w1 tasks fe_sampling raw r2 exit=3221226091 (no output)
+
+w0 tasks_h nai_walls g4spec r3 exit=3221226091 (no output)
+
+w1 tasks tile_in_foil g4spec r3 exit=3221226091 (no output)
+
+w0 tasks pbwo4_central raw r1 exit=3221226091 (no output)
+
+w1 tasks_h tilted_tile g4spec r1 exit=3221226091 (no output)
+
+w0 tasks nai_in_can raw r2 exit=3221226091 (no output)
+
+w1 tasks pbwo4_central raw r4 exit=3221226091 (no output)
+
+w0 tasks_h pbwo4_depth95 g4spec r0 exit=3221226091 (no output)
+
+w1 tasks_h shield_ratio g4spec r1 exit=3221226091 (no output)
+
+w0 tasks pbwo4_central g4spec r4 exit=3221226091 (no output)
+
+w1 tasks_h stack_overlap g4spec r3 exit=3221226091 (no output)
+
+w0 tasks pb_no_interaction g4spec r2 exit=3221226091 (no output)
+
+w1 tasks pb_no_interaction g4spec r1 exit=3221226091 (no output)
+
+w0 tasks_h crossed_pipes raw r3 exit=3221226091 (no output)
+
+w0 tasks pb_no_interaction raw r4 exit=0 [qwen_qwen3.6-27b__raw__pb_no_interaction__r4] done stop=max_turns answer=None None cost=$0.3040 turns=50 399.5 s providers=['DeepInfra']
+w0 tasks fe_sampling g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__fe_sampling__r2] done stop=end_turn answer=3.65 % cost=$0.0298 turns=7 96.2 s providers=['DeepInfra']
+w0 tasks_h stack_overlap g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__stack_overlap__r1] done stop=end_turn answer=None None cost=$0.0123 turns=3 36.2 s providers=['DeepInfra']
+w1 tasks_h calo_stochastic raw r1 exit=0 [qwen_qwen3.6-27b__raw__calo_stochastic__r1] done stop=max_turns answer=None None cost=$0.6640 turns=50 793.9 s providers=['DeepInfra']
+w0 tasks_h calo_stochastic g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__calo_stochastic__r0] done stop=end_turn answer=7.7 % cost=$0.1464 turns=21 608.9 s providers=['DeepInfra']
+w1 tasks_h tilted_tile raw r3 exit=0 [qwen_qwen3.6-27b__raw__tilted_tile__r3] done stop=max_turns answer=None None cost=$0.5148 turns=50 536.6 s providers=['DeepInfra']
+w1 tasks_h tilted_tile g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__tilted_tile__r3] done stop=end_turn answer=2.567 MeV cost=$0.0274 turns=9 60.0 s providers=['DeepInfra']
+w0 tasks_h nai_walls g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__nai_walls__r0] done stop=end_turn answer=1.12 % cost=$0.1630 turns=14 318.9 s providers=['DeepInfra']
+w1 tasks nai_in_can raw r1 exit=0 [qwen_qwen3.6-27b__raw__nai_in_can__r1] done stop=max_turns answer=None None cost=$0.4858 turns=50 520.5 s providers=['DeepInfra']
+w1 tasks pbwo4_central g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__pbwo4_central__r0] done stop=end_turn answer=77.6 % cost=$0.0615 turns=9 138.8 s providers=['DeepInfra']
+w0 tasks tile_in_foil raw r4 exit=0 [qwen_qwen3.6-27b__raw__tile_in_foil__r4] done stop=max_turns answer=None None cost=$0.4843 turns=50 576.5 s providers=['DeepInfra']
+w1 tasks tile_in_foil g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__tile_in_foil__r2] done stop=end_turn answer=1.95 MeV cost=$0.0364 turns=9 74.3 s providers=['DeepInfra']
+w0 tasks pb_no_interaction raw r3 exit=0 [qwen_qwen3.6-27b__raw__pb_no_interaction__r3] done stop=max_turns answer=None None cost=$0.4398 turns=50 445.4 s providers=['DeepInfra']
+w1 tasks_h shield_ratio raw r0 exit=0 [qwen_qwen3.6-27b__raw__shield_ratio__r0] done stop=max_turns answer=None None cost=$0.3802 turns=50 525.8 s providers=['DeepInfra']
+w0 tasks fe_sampling g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__fe_sampling__r0] done stop=end_turn answer=3.67 % cost=$0.0997 turns=15 207.4 s providers=['DeepInfra']
+w1 tasks pbwo4_central g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__pbwo4_central__r2] done stop=end_turn answer=77.63 % cost=$0.1284 turns=21 248.7 s providers=['DeepInfra']
+w0 tasks_h calo_stochastic g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__calo_stochastic__r2] done stop=end_turn answer=7.75 % cost=$0.1311 turns=22 215.0 s providers=['DeepInfra']
+w0 tasks pb_no_interaction g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__pb_no_interaction__r3] done stop=end_turn answer=2.4 % cost=$0.1027 turns=19 145.5 s providers=['DeepInfra']
+w0 tasks pb_no_interaction g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__pb_no_interaction__r0] done stop=end_turn answer=2.38 % cost=$0.0297 turns=10 78.3 s providers=['DeepInfra']
+w0 tasks_h tilted_tile raw r2 exit=0 [qwen_qwen3.6-27b__raw__tilted_tile__r2] done stop=max_turns answer=None None cost=$0.4733 turns=50 753.4 s providers=['DeepInfra']
+w0 tasks tile_in_foil g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__tile_in_foil__r1] done stop=end_turn answer=1.947 MeV cost=$0.0282 turns=7 59.2 s providers=['DeepInfra']
+w0 tasks si_mpv g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__si_mpv__r2] done stop=end_turn answer=87.0 keV cost=$0.1031 turns=16 181.7 s providers=['DeepInfra']
+w0 tasks si_mpv g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__si_mpv__r0] done stop=end_turn answer=86.0 keV cost=$0.1069 turns=17 176.7 s providers=['DeepInfra']
+w0 tasks tile_in_foil raw r2 exit=0 [qwen_qwen3.6-27b__raw__tile_in_foil__r2] done stop=max_turns answer=None None cost=$0.2785 turns=50 405.2 s providers=['DeepInfra']
+w0 tasks_h pbwo4_depth95 g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__pbwo4_depth95__r3] done stop=end_turn answer=14.99 cm cost=$0.1179 turns=15 423.4 s providers=['DeepInfra']
+w0 tasks_h nai_walls raw r0 exit=0 [qwen_qwen3.6-27b__raw__nai_walls__r0] done stop=max_turns answer=None None cost=$0.4536 turns=50 674.4 s providers=['DeepInfra']
+w0 tasks fe_sampling raw r2 exit=0 [qwen_qwen3.6-27b__raw__fe_sampling__r2] done stop=max_turns answer=None None cost=$0.3808 turns=50 485.6 s providers=['DeepInfra']
+w0 tasks_h nai_walls g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__nai_walls__r3] done stop=end_turn answer=1.12 % cost=$0.4846 turns=30 664.5 s providers=['DeepInfra']
+w0 tasks tile_in_foil g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__tile_in_foil__r3] done stop=end_turn answer=1.943 MeV cost=$0.1198 turns=14 218.6 s providers=['DeepInfra']
+w0 tasks pbwo4_central raw r1 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_central__r1] done stop=end_turn answer=77.62 % cost=$0.4438 turns=40 1193.6 s providers=['DeepInfra']
+w0 tasks_h tilted_tile g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__tilted_tile__r1] done stop=end_turn answer=2.57 MeV cost=$0.0286 turns=9 66.0 s providers=['DeepInfra']
+w0 tasks nai_in_can raw r2 exit=4294967295 [qwen_qwen3.6-27b__raw__nai_in_can__r2] turn 21 $0.0872 ['python -c "\nimport geant4_pybind as g4\n# Check if we can subclass user']
+w1 tasks_h nai_walls raw r3 exit=4294967295 [qwen_qwen3.6-27b__raw__nai_walls__r3] turn 28 $0.1740 ["cat > /tmp/test_simulation.py << 'PYEOF'\nimport geant4_pybind as g4\nim"]
+
+
+w1 tasks pbwo4_central raw r4 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_central__r4] done stop=max_turns answer=None None cost=$0.4711 turns=50 508.8 s providers=['DeepInfra']
+w0 tasks_h pbwo4_depth95 g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__pbwo4_depth95__r0] done stop=end_turn answer=15.0 cm cost=$0.1954 turns=25 603.2 s providers=['DeepInfra']
+w0 tasks nai_in_can raw r2 exit=0 [qwen_qwen3.6-27b__raw__nai_in_can__r2] done stop=max_turns answer=None None cost=$0.4388 turns=50 565.4 s providers=['DeepInfra']
+w0 tasks_h shield_ratio g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__shield_ratio__r1] done stop=end_turn answer=5.23 % cost=$0.0671 turns=17 132.9 s providers=['DeepInfra']
+w0 tasks pbwo4_central g4spec r4 exit=0 [qwen_qwen3.6-27b__g4spec__pbwo4_central__r4] done stop=end_turn answer=77.78 % cost=$0.0686 turns=13 158.0 s providers=['DeepInfra']
+w0 tasks_h stack_overlap g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__stack_overlap__r3] done stop=end_turn answer=None None cost=$0.0103 turns=4 33.1 s providers=['DeepInfra']
+w0 tasks pb_no_interaction g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__pb_no_interaction__r2] done stop=end_turn answer=2.01 % cost=$0.0432 turns=11 91.0 s providers=['DeepInfra']
+w0 tasks pb_no_interaction g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__pb_no_interaction__r1] done stop=end_turn answer=2.02 % cost=$0.0783 turns=18 131.6 s providers=['DeepInfra']
+w0 tasks_h crossed_pipes raw r3 exit=0 [qwen_qwen3.6-27b__raw__crossed_pipes__r3] done stop=end_turn answer=None None cost=$0.0313 turns=7 102.7 s providers=['DeepInfra']
+w1 tasks_h nai_walls raw r3 exit=0 [qwen_qwen3.6-27b__raw__nai_walls__r3] done stop=max_turns answer=None None cost=$0.2201 turns=50 1540.2 s providers=['DeepInfra']
+w1 tasks nai_in_can raw r3 exit=0 [qwen_qwen3.6-27b__raw__nai_in_can__r3] done stop=max_turns answer=None None cost=$0.4799 turns=50 748.5 s providers=['DeepInfra']
+w0 tasks si_mpv raw r4 exit=0 [qwen_qwen3.6-27b__raw__si_mpv__r4] done stop=max_turns answer=None None cost=$0.4947 turns=50 1407.6 s providers=['DeepInfra']
+w0 tasks_h stack_overlap raw r2 exit=0 [qwen_qwen3.6-27b__raw__stack_overlap__r2] done stop=end_turn answer=None None cost=$0.0069 turns=1 27.2 s providers=['DeepInfra']
+w0 tasks si_mpv raw r3 exit=0 [qwen_qwen3.6-27b__raw__si_mpv__r3] done stop=max_turns answer=None None cost=$0.4356 turns=50 502.5 s providers=['DeepInfra']
+w1 tasks_h pbwo4_depth95 raw r0 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_depth95__r0] done stop=max_turns answer=None None cost=$0.5549 turns=50 1772.5 s providers=['DeepInfra']
+w0 tasks fe_sampling raw r0 exit=0 [qwen_qwen3.6-27b__raw__fe_sampling__r0] done stop=end_turn answer=3.64 % cost=$0.5033 turns=48 906.6 s providers=['DeepInfra']
+w1 tasks nai_in_can raw r0 exit=0 [qwen_qwen3.6-27b__raw__nai_in_can__r0] done stop=max_turns answer=None None cost=$0.4582 turns=50 531.7 s providers=['DeepInfra']
+w1 tasks_h stack_overlap raw r3 exit=0 [qwen_qwen3.6-27b__raw__stack_overlap__r3] done stop=end_turn answer=None None cost=$0.0674 turns=17 182.6 s providers=['DeepInfra']
+w1 tasks_h shield_ratio raw r1 exit=0 [qwen_qwen3.6-27b__raw__shield_ratio__r1] done stop=max_turns answer=None None cost=$0.2439 turns=50 386.0 s providers=['DeepInfra']
+w1 tasks pbwo4_central raw r3 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_central__r3] done stop=max_turns answer=None None cost=$0.3201 turns=50 504.4 s providers=['DeepInfra']
+w1 tasks fe_sampling g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__fe_sampling__r3] done stop=end_turn answer=3.66 % cost=$0.0669 turns=11 163.0 s providers=['DeepInfra']
+w0 tasks si_mpv g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__si_mpv__r3] done stop=end_turn answer=85.0 keV cost=$0.1747 turns=23 2396.0 s providers=['DeepInfra']
+w1 tasks pb_no_interaction raw r2 exit=0 [qwen_qwen3.6-27b__raw__pb_no_interaction__r2] done stop=max_turns answer=None None cost=$0.2230 turns=50 1568.6 s providers=['DeepInfra']
+w0 tasks_h pbwo4_depth95 raw r3 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_depth95__r3] done stop=max_turns answer=None None cost=$0.3502 turns=50 1325.9 s providers=['DeepInfra']
+w0 tasks_h tilted_tile g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__tilted_tile__r2] done stop=end_turn answer=2.566 MeV cost=$0.0296 turns=9 69.6 s providers=['DeepInfra']
+w0 tasks_h pbwo4_depth95 g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__pbwo4_depth95__r1] done stop=end_turn answer=15.0 cm cost=$0.0626 turns=11 210.6 s providers=['DeepInfra']
+w1 tasks si_mpv raw r1 exit=0 [qwen_qwen3.6-27b__raw__si_mpv__r1] done stop=max_turns answer=None None cost=$0.3785 turns=50 964.4 s providers=['DeepInfra']
+w0 tasks nai_in_can g4spec r4 exit=0 [qwen_qwen3.6-27b__g4spec__nai_in_can__r4] done stop=end_turn answer=1.12 % cost=$0.1528 turns=22 323.7 s providers=['DeepInfra']
+w0 tasks_h crossed_pipes g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__crossed_pipes__r3] done stop=end_turn answer=None None cost=$0.0267 turns=6 80.5 s providers=['DeepInfra']
+w0 tasks_h tilted_tile raw r0 exit=0 [qwen_qwen3.6-27b__raw__tilted_tile__r0] done stop=max_turns answer=None None cost=$0.2375 turns=50 1530.7 s providers=['DeepInfra']
+w1 tasks pbwo4_central raw r2 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_central__r2] done stop=max_turns answer=None None cost=$0.6654 turns=50 2476.0 s providers=['DeepInfra']
+w1 tasks_h crossed_pipes raw r0 exit=0 [qwen_qwen3.6-27b__raw__crossed_pipes__r0] done stop=end_turn answer=None None cost=$0.2545 turns=38 429.7 s providers=['DeepInfra']
+w0 tasks_h crossed_pipes raw r2 exit=0 [qwen_qwen3.6-27b__raw__crossed_pipes__r2] done stop=max_turns answer=None None cost=$0.3393 turns=50 1659.2 s providers=['DeepInfra']
+w0 tasks tile_in_foil g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__tile_in_foil__r0] done stop=end_turn answer=1.94 MeV cost=$0.0325 turns=8 85.7 s providers=['DeepInfra']
+w1 tasks_h pbwo4_depth95 raw r2 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_depth95__r2] done stop=max_turns answer=None None cost=$0.4736 turns=50 566.3 s providers=['DeepInfra']
+w1 tasks_h crossed_pipes g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__crossed_pipes__r0] done stop=end_turn answer=None None cost=$0.0225 turns=5 72.5 s providers=['DeepInfra']
+w1 tasks_h pbwo4_depth95 g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__pbwo4_depth95__r2] done stop=end_turn answer=15.0 cm cost=$0.1126 turns=15 392.6 s providers=['DeepInfra']
+w1 tasks nai_in_can g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__nai_in_can__r2] done stop=end_turn answer=1.05 %** cost=$0.1146 turns=19 223.6 s providers=['DeepInfra']
+w1 tasks pbwo4_central g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__pbwo4_central__r3] done stop=end_turn answer=77.78 % cost=$0.1031 turns=19 190.2 s providers=['DeepInfra']
+w0 tasks_h calo_stochastic g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__calo_stochastic__r1] done stop=end_turn answer=7.5 % cost=$0.1998 turns=27 1051.1 s providers=['DeepInfra']
+w1 tasks_h calo_stochastic raw r3 exit=0 [qwen_qwen3.6-27b__raw__calo_stochastic__r3] done stop=max_turns answer=None None cost=$0.2825 turns=50 414.8 s providers=['DeepInfra']
+w1 tasks pb_no_interaction g4spec r4 exit=0 [qwen_qwen3.6-27b__g4spec__pb_no_interaction__r4] done stop=end_turn answer=2.02 % cost=$0.0206 turns=7 59.3 s providers=['DeepInfra']
+w1 tasks tile_in_foil g4spec r4 exit=0 [qwen_qwen3.6-27b__g4spec__tile_in_foil__r4] done stop=end_turn answer=1.94 MeV cost=$0.0510 turns=7 114.6 s providers=['DeepInfra']
+w0 tasks_h shield_ratio raw r2 exit=0 [qwen_qwen3.6-27b__raw__shield_ratio__r2] done stop=max_turns answer=None None cost=$0.3379 turns=50 512.8 s providers=['DeepInfra']
+w0 tasks pbwo4_central g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__pbwo4_central__r1] done stop=end_turn answer=77.7 % cost=$0.0775 turns=15 155.8 s providers=['DeepInfra']
+w0 tasks si_mpv g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__si_mpv__r1] done stop=end_turn answer=84.0 keV cost=$0.2745 turns=32 326.4 s providers=['DeepInfra']
+w1 tasks_h shield_ratio raw r3 exit=0 [qwen_qwen3.6-27b__raw__shield_ratio__r3] done stop=max_turns answer=None None cost=$0.4223 turns=50 547.8 s providers=['DeepInfra']
+w1 tasks fe_sampling raw r1 exit=0 [qwen_qwen3.6-27b__raw__fe_sampling__r1] done stop=max_turns answer=None None cost=$0.3312 turns=50 421.1 s providers=['DeepInfra']
+w0 tasks si_mpv raw r0 exit=0 [qwen_qwen3.6-27b__raw__si_mpv__r0] done stop=max_turns answer=None None cost=$0.3474 turns=50 509.2 s providers=['DeepInfra']
+w0 tasks_h crossed_pipes raw r1 exit=0 [qwen_qwen3.6-27b__raw__crossed_pipes__r1] done stop=max_turns answer=None None cost=$0.4574 turns=50 709.4 s providers=['DeepInfra']
+w1 tasks_h stack_overlap raw r0 exit=0 [qwen_qwen3.6-27b__raw__stack_overlap__r0] done stop=api_error_402 answer=None None cost=$0.3065 turns=35 1614.1 s providers=['DeepInfra']
+w1 tasks_h pbwo4_depth95 raw r1 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_depth95__r1] done stop=api_error_402 answer=None None cost=$0.0209 turns=7 58.3 s providers=['DeepInfra']
+w1 tasks_h nai_walls g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__nai_walls__r1] done stop=api_error_402 answer=None None cost=$0.0000 turns=0 0.3 s providers=[]
+w1 tasks_h calo_stochastic raw r2 exit=0 [qwen_qwen3.6-27b__raw__calo_stochastic__r2] done stop=api_error_402 answer=None None cost=$0.0000 turns=0 0.3 s providers=[]
+w1 tasks_h nai_walls g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__nai_walls__r2] done stop=api_error_402 answer=None None cost=$0.0000 turns=0 0.4 s providers=[]
+w1 tasks_h tilted_tile g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__tilted_tile__r0] done stop=api_error_402 answer=None None cost=$0.0000 turns=0 0.4 s providers=[]
+w1 tasks pb_no_interaction raw r0 exit=0 [qwen_qwen3.6-27b__raw__pb_no_interaction__r0] done stop=api_error_402 answer=None None cost=$0.0051 turns=1 18.4 s providers=['DeepInfra']
+w1 tasks si_mpv raw r2 exit=0 [qwen_qwen3.6-27b__raw__si_mpv__r2] done stop=api_error_402 answer=None None cost=$0.0000 turns=0 0.4 s providers=[]
+w1 tasks nai_in_can g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__nai_in_can__r1] done stop=api_error_402 answer=None None cost=$0.0172 turns=6 46.4 s providers=['DeepInfra']
+w1 tasks nai_in_can g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__nai_in_can__r3] done stop=api_error_402 answer=None None cost=$0.0000 turns=0 0.3 s providers=[]
+w1 tasks nai_in_can raw r4 exit=0 [qwen_qwen3.6-27b__raw__nai_in_can__r4] done stop=api_error_402 answer=None None cost=$0.0000 turns=0 0.4 s providers=[]
+w0 tasks_h nai_walls raw r2 exit=0 [qwen_qwen3.6-27b__raw__nai_walls__r2] done stop=end_turn answer=1.12 % cost=$0.6351 turns=49 1402.9 s providers=['DeepInfra']
+all done
+w0 tasks_h stack_overlap raw r0 exit=0 [qwen_qwen3.6-27b__raw__stack_overlap__r0] done stop=max_turns answer=None None cost=$0.3573 turns=50 561.0 s providers=['DeepInfra']
+w1 tasks_h pbwo4_depth95 raw r1 exit=0 [qwen_qwen3.6-27b__raw__pbwo4_depth95__r1] done stop=max_turns answer=None None cost=$0.5217 turns=50 569.1 s providers=['DeepInfra']
+w0 tasks_h nai_walls g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__nai_walls__r1] done stop=end_turn answer=1.11 % cost=$0.2031 turns=20 312.8 s providers=['DeepInfra']
+w0 tasks_h nai_walls g4spec r2 exit=0 [qwen_qwen3.6-27b__g4spec__nai_walls__r2] done stop=end_turn answer=1.13 % cost=$0.1846 turns=17 342.8 s providers=['DeepInfra']
+w0 tasks_h tilted_tile g4spec r0 exit=0 [qwen_qwen3.6-27b__g4spec__tilted_tile__r0] done stop=end_turn answer=2.5705 MeV cost=$0.0199 turns=6 44.1 s providers=['DeepInfra']
+w0 tasks pb_no_interaction raw r0 exit=0 [qwen_qwen3.6-27b__raw__pb_no_interaction__r0] done stop=max_turns answer=None None cost=$0.5373 turns=50 608.9 s providers=['DeepInfra']
+w0 tasks si_mpv raw r2 exit=0 [qwen_qwen3.6-27b__raw__si_mpv__r2] done stop=max_turns answer=None None cost=$0.2702 turns=50 412.3 s providers=['DeepInfra']
+w0 tasks nai_in_can g4spec r1 exit=0 [qwen_qwen3.6-27b__g4spec__nai_in_can__r1] done stop=end_turn answer=1.07 % cost=$0.0648 turns=13 118.3 s providers=['DeepInfra']
+w0 tasks nai_in_can g4spec r3 exit=0 [qwen_qwen3.6-27b__g4spec__nai_in_can__r3] done stop=end_turn answer=1.08 % cost=$0.1301 turns=20 214.9 s providers=['DeepInfra']
+w0 tasks nai_in_can raw r4 exit=0 [qwen_qwen3.6-27b__raw__nai_in_can__r4] done stop=max_turns answer=None None cost=$0.5247 turns=50 577.6 s providers=['DeepInfra']
+w1 tasks_h calo_stochastic raw r2 exit=0 [qwen_qwen3.6-27b__raw__calo_stochastic__r2] done stop=wall_clock answer=None None cost=$0.2948 turns=43 4143.4 s providers=['DeepInfra']
+all done

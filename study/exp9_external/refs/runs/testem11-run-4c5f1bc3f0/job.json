@@ -1,0 +1,61 @@
+{
+ "run_id": "testem11-run-4c5f1bc3f0",
+ "mode": "run",
+ "spec_name": "testem11",
+ "spec_sha256": "bd2256920110c2781ce59afb68902d141c3c01760c10fdff5ea1c62c639cc433",
+ "geometry_sha256": "81795e8ded4434037cd1b4477a92658f1c10f36388268acc7a8df1e24af68039",
+ "events": 400000,
+ "seed": 9504,
+ "max_seconds": null,
+ "source": {
+  "particle": "e-",
+  "energy": 0.5,
+  "position": [
+   0.0,
+   0.0,
+   -0.001
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT_EMY",
+  "production_cut": 1.0
+ },
+ "world_half": [
+  5.0,
+  5.0,
+  5.0
+ ],
+ "scored": [
+  {
+   "name": "si",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "si",
+   "material": "G4_Si",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "ref_examples.py refs 4"
+}

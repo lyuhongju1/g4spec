@@ -1,0 +1,25 @@
+# amended before the main runs (workers 2 -> 1); earlier hashes kept below
+d40696efb153a1b8958c2fdd558b344c4e74fae3cb9360dbaeef1c31edcb6976 *PREREGISTRATION.md
+b51b6e99ca7e2be1e0f136d38b660d0310654c40e4caf51b60aab286ce8414b1 *tasks.py
+70c25f73467f71556438073387a21f6dda75d83d02e846737806f0b873744557 *agent_run.py
+2d6553d96d65f8443abe07bda883bf7c8bb4d7ed759e54d77091b4513d4217fa *run_all.py
+89cf1e3845a18f9ca393295888aef6ee8c3884ae3d764c7ed682a79a3c7f5e83 *grade.py
+a1898f9b43c3160c7e4387973a135a530be7aafff9cbde31f1da6537bcc828ac *refs/references.json
+2026-12-09T13:20:34-05:00
+# original
+a371d4d61dc43ac54456e7e52d319e37270ae9890433e98027dad6cff56d6ca1 *PREREGISTRATION.md
+b51b6e99ca7e2be1e0f136d38b660d0310654c40e4caf51b60aab286ce8414b1 *tasks.py
+70c25f73467f71556438073387a21f6dda75d83d02e846737806f0b873744557 *agent_run.py
+2d6553d96d65f8443abe07bda883bf7c8bb4d7ed759e54d77091b4513d4217fa *run_all.py
+89cf1e3845a18f9ca393295888aef6ee8c3884ae3d764c7ed682a79a3c7f5e83 *grade.py
+a1898f9b43c3160c7e4387973a135a530be7aafff9cbde31f1da6537bcc828ac *refs/references.json
+2026-12-09T13:20:25-05:00
+# operational note 2026-12-09T14:52:44-05:00: main run interrupted at 14:30 by a memory guard on the host (40/180 complete,
+# no partial runs); remaining jobs failed to launch with 0xC0000142 until 14:51 and were never started. Resumed with the
+# same run_all.py, order and settings; finished runs are skipped. No design file changed (hashes above still match):
+d40696efb153a1b8958c2fdd558b344c4e74fae3cb9360dbaeef1c31edcb6976 *PREREGISTRATION.md
+b51b6e99ca7e2be1e0f136d38b660d0310654c40e4caf51b60aab286ce8414b1 *tasks.py
+70c25f73467f71556438073387a21f6dda75d83d02e846737806f0b873744557 *agent_run.py
+2d6553d96d65f8443abe07bda883bf7c8bb4d7ed759e54d77091b4513d4217fa *run_all.py
+89cf1e3845a18f9ca393295888aef6ee8c3884ae3d764c7ed682a79a3c7f5e83 *grade.py
+a1898f9b43c3160c7e4387973a135a530be7aafff9cbde31f1da6537bcc828ac *refs/references.json

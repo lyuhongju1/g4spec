@@ -1,0 +1,71 @@
+{
+ "spec_version": 1,
+ "name": "testem11",
+ "description": "",
+ "materials": {},
+ "world": {
+  "material": "G4_Galactic",
+  "size": [
+   "10.0 mm",
+   "10.0 mm",
+   "10.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "si",
+   "shape": {
+    "type": "box",
+    "size": [
+     "1.0 mm",
+     "1.0 mm",
+     "1.0 mm"
+    ]
+   },
+   "material": "G4_Si",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "0.5 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "e-",
+  "energy": "0.5 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-0.001 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT_EMY",
+  "production_cut": "1.0 mm"
+ },
+ "run": {
+  "events": 400000,
+  "seed": 9504
+ }
+}

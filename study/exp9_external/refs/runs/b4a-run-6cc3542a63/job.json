@@ -1,0 +1,61 @@
+{
+ "run_id": "b4a-run-6cc3542a63",
+ "mode": "run",
+ "spec_name": "b4a",
+ "spec_sha256": "3d9b2b7e216ec5a4a2121512b5af93320e5c86ef24f24d21c164f3835257b560",
+ "geometry_sha256": "1107b95b65a686db464740dd025c9edf9fb1b5ea5cee57904f1802652e57f48b",
+ "events": 40000,
+ "seed": 9501,
+ "max_seconds": null,
+ "source": {
+  "particle": "e-",
+  "energy": 300.0,
+  "position": [
+   0.0,
+   0.0,
+   -89.99
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  60.0,
+  60.0,
+  90.0
+ ],
+ "scored": [
+  {
+   "name": "gap",
+   "depth": 0,
+   "n_index": 10,
+   "grid": [
+    1,
+    1,
+    10
+   ],
+   "index_volume": "gap",
+   "material": "liquidArgon",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "ref_examples.py refs 4"
+}

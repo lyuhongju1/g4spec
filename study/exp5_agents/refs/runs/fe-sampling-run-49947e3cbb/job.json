@@ -1,0 +1,61 @@
+{
+ "run_id": "fe-sampling-run-49947e3cbb",
+ "mode": "run",
+ "spec_name": "fe_sampling",
+ "spec_sha256": "c73b92188ae910e92cc985aafef6a49258ee551a7f9b5f9c81206d5f029cb56b",
+ "geometry_sha256": "52adb6aac35e39da05729d780b5dba482e5ef1a300fae6607acd3dd9c1ffe9bf",
+ "events": 10000,
+ "seed": 501,
+ "max_seconds": null,
+ "source": {
+  "particle": "e-",
+  "energy": 2000.0,
+  "position": [
+   0.0,
+   0.0,
+   -100.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  1000.0,
+  1000.0,
+  1500.0
+ ],
+ "scored": [
+  {
+   "name": "scint",
+   "depth": 0,
+   "n_index": 40,
+   "grid": [
+    1,
+    1,
+    40
+   ],
+   "index_volume": "scint",
+   "material": "G4_POLYSTYRENE",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "compute_refs.py C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\refs"
+}

@@ -1,0 +1,15 @@
+{
+ "run_id": "silicon-telescope-run-dd8f5de153",
+ "mode": "run",
+ "state": "completed",
+ "pid": 7964,
+ "events_requested": 3000,
+ "events_done": 3000,
+ "started_at": "2026-12-09T17:57:20+00:00",
+ "updated_at": "2026-12-09T17:57:22+00:00",
+ "init_s": 0.3,
+ "elapsed_s": 1.27,
+ "rate_hz": 2862.869,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T17:57:22+00:00"
+}

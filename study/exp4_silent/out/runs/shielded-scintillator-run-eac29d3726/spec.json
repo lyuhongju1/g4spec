@@ -1,0 +1,121 @@
+{
+ "spec_version": 1,
+ "name": "shielded_scintillator",
+ "description": "3 inch NaI in a lead castle, 662 keV isotropic gamma source",
+ "materials": {},
+ "world": {
+  "material": "G4_AIR",
+  "size": [
+   "600.0 mm",
+   "600.0 mm",
+   "800.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "shield",
+   "shape": {
+    "type": "tube",
+    "rmax": "100.0 mm",
+    "rmin": "50.0 mm",
+    "length": "200.0 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "100.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": false
+  },
+  {
+   "name": "can",
+   "shape": {
+    "type": "tube",
+    "rmax": "40.0 mm",
+    "rmin": "0.0 mm",
+    "length": "80.0 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Al",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "60.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": false
+  },
+  {
+   "name": "crystal",
+   "shape": {
+    "type": "tube",
+    "rmax": "38.1 mm",
+    "rmin": "0.0 mm",
+    "length": "76.2 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_SODIUM_IODIDE",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "60.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "gamma",
+  "energy": "0.6617000000000001 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-150.0 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": true
+ },
+ "physics": {
+  "list": "FTFP_BERT_EMZ",
+  "production_cut": "0.1 mm"
+ },
+ "run": {
+  "events": 20000,
+  "seed": 22
+ }
+}

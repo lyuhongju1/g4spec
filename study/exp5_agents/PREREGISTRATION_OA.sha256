@@ -1,0 +1,32 @@
+9217094099a2901729736f538df31434f6be94d25699d7daf7d0a60fa48271ae *PREREGISTRATION_OA.md
+95069a3aa68a76727f9effa3f35db396fc99fa3b631dd612ed050d7d39635a43 *agent_run_oa.py
+1123b0c112f0a3d63e9c28bedeca15c58f5cdd6ed41e569c57e8d292c2d80474 *agent_run.py
+2cfcc7a8363ced7ca49b6e011c5e148dfe1ec0f935bd6660d3cb9e273ad83af1 *run_all_oa.py
+b51b6e99ca7e2be1e0f136d38b660d0310654c40e4caf51b60aab286ce8414b1 *tasks.py
+bc644e72f8caa51dcd53c7e9233601300c75c129033da844aa26c03590f18f67 *tasks_h.py
+89cf1e3845a18f9ca393295888aef6ee8c3884ae3d764c7ed682a79a3c7f5e83 *grade.py
+8371045e6ef170d96625a36a4062a54c8bcb86a7859afa7b3e95159d1b4401f7 *grade_h.py
+a1898f9b43c3160c7e4387973a135a530be7aafff9cbde31f1da6537bcc828ac *refs/references.json
+c75805a179ace4ae2886112f089e57bda865b5a7f9d89dcac3d6ec1d28e193f7 *refs_h/references.json
+2026-12-10T11:32:04-05:00
+# deviation 2026-12-10T11:35:53-05:00: false start. 3 of the first 5 runs ended with HTTP 429 ("new accounts are limited to 20
+# requests per minute for this model"); the 2 others were in progress. Stopped after about 3 minutes. All 5 run directories
+# moved to main_oa/aborted_falsestart/ (only the error type was inspected). Fix in agent_run_oa.py, transport only:
+# a 6.5 s minimum gap between requests per worker, and 429 responses retried with backoff (up to 40 times), not counted
+# as agent turns. Prompts, tools, limits, tasks, grading and order unchanged. Restarted from scratch. New hashes:
+9217094099a2901729736f538df31434f6be94d25699d7daf7d0a60fa48271ae *PREREGISTRATION_OA.md
+5deb075332bc3d6018481b03f9555d9de653cf37a2b7098bc376189fca9fd002 *agent_run_oa.py
+1123b0c112f0a3d63e9c28bedeca15c58f5cdd6ed41e569c57e8d292c2d80474 *agent_run.py
+2cfcc7a8363ced7ca49b6e011c5e148dfe1ec0f935bd6660d3cb9e273ad83af1 *run_all_oa.py
+b51b6e99ca7e2be1e0f136d38b660d0310654c40e4caf51b60aab286ce8414b1 *tasks.py
+bc644e72f8caa51dcd53c7e9233601300c75c129033da844aa26c03590f18f67 *tasks_h.py
+89cf1e3845a18f9ca393295888aef6ee8c3884ae3d764c7ed682a79a3c7f5e83 *grade.py
+8371045e6ef170d96625a36a4062a54c8bcb86a7859afa7b3e95159d1b4401f7 *grade_h.py
+a1898f9b43c3160c7e4387973a135a530be7aafff9cbde31f1da6537bcc828ac *refs/references.json
+c75805a179ace4ae2886112f089e57bda865b5a7f9d89dcac3d6ec1d28e193f7 *refs_h/references.json
+2026-12-10T11:35:53-05:00
+# deviation 2026-12-10T14:56:32-05:00: the laptop shut down at about 13:33 and rebooted at 13:46. 23 runs had completed. The
+# orchestrator then claimed the remaining jobs while every launch failed with 0xC000026B (window station shutting down).
+# 41 empty claim directories (no files, nothing ran) were removed. 2 partial runs moved to main_oa/aborted_reboot/ as
+# infrastructure failures and rerun fresh. Resumed with the same run_all_oa.py (it skips completed runs). Design files
+# unchanged (hashes in the block above still match).

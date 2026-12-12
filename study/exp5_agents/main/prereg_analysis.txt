@@ -1,0 +1,51 @@
+1. PRIMARY: correct rate (as registered: infrastructure failure counted as no_answer)
+  pooled                       raw 90/90 [0.959,1.000]   g4spec 89/90 [0.940,0.998]   Fisher p=1.000
+  claude-haiku-5-5             raw 30/30 [0.886,1.000]   g4spec 30/30 [0.886,1.000]   Fisher p=1.000
+  claude-opus-5-5              raw 30/30 [0.886,1.000]   g4spec 30/30 [0.886,1.000]   Fisher p=1.000
+  claude-sonnet-5-5            raw 30/30 [0.886,1.000]   g4spec 29/30 [0.833,0.994]   Fisher p=1.000
+   sensitivity, infrastructure-failed run excluded:
+  pooled (excl. infra)         raw 90/90 [0.959,1.000]   g4spec 89/89 [0.959,1.000]   Fisher p=1.000
+
+2. Logistic regression correct ~ arm + model + task: not estimable; 179/180 outcomes are 1 (no variation to model).
+
+3. Confidently wrong (answer outside tolerance):
+  raw: 0/90
+  g4spec: 0/90
+
+4. Process outcomes, median [IQR] per arm, Mann-Whitney U two-sided (infrastructure-failed run excluded):
+  cost
+    pooled             raw 0.0463 [0.0128-0.0703] g4spec 0.0343 [0.00436-0.0769] ratio(med) 0.74  p=0.079
+    claude-haiku-5-5   raw 0.0099 [0.00812-0.0126] g4spec 0.00385 [0.00355-0.00434] ratio(med) 0.39  p=1.9e-09
+    claude-opus-5-5    raw 0.0681 [0.0548-0.0819] g4spec 0.0897 [0.0771-0.1]    ratio(med) 1.32  p=0.0046
+    claude-sonnet-5-5  raw 0.0516 [0.0343-0.0793] g4spec 0.0343 [0.033-0.0416]  ratio(med) 0.66  p=0.0037
+  turns
+    pooled             raw 10 [5-19]              g4spec 5 [4-8]                ratio(med) 0.50  p=2.2e-05
+    claude-haiku-5-5   raw 19.5 [15-25.8]         g4spec 7 [5.25-8]             ratio(med) 0.36  p=4.1e-10
+    claude-opus-5-5    raw 5 [2.25-6]             g4spec 5.5 [5-8]              ratio(med) 1.10  p=0.046
+    claude-sonnet-5-5  raw 8.5 [5-16.8]           g4spec 4 [3-5]                ratio(med) 0.47  p=0.0001
+  failed_cmds
+    pooled             raw 0 [0-0]                g4spec 0 [0-1]                ratio(med) nan  p=0.26
+    claude-haiku-5-5   raw 0 [0-1]                g4spec 0 [0-1]                ratio(med) nan  p=0.39
+    claude-opus-5-5    raw 0 [0-0]                g4spec 0 [0-0]                ratio(med) nan  p=0.11
+    claude-sonnet-5-5  raw 0 [0-0]                g4spec 0 [0-0]                ratio(med) nan  p=0.66
+  n_cmds
+    pooled             raw 9.5 [4-18]             g4spec 4 [3-7]                ratio(med) 0.42  p=9.2e-06
+    claude-haiku-5-5   raw 18.5 [14-24.8]         g4spec 6 [4.25-7]             ratio(med) 0.32  p=4.1e-10
+    claude-opus-5-5    raw 4 [1.25-5]             g4spec 4.5 [4-7]              ratio(med) 1.12  p=0.046
+    claude-sonnet-5-5  raw 8.5 [4.25-16.8]        g4spec 3 [2-4]                ratio(med) 0.35  p=2.2e-05
+  seconds
+    pooled             raw 84.1 [47.4-162]        g4spec 40.1 [24.9-67.2]       ratio(med) 0.48  p=4.2e-08
+    claude-haiku-5-5   raw 148 [113-347]          g4spec 59.9 [42.6-81]         ratio(med) 0.40  p=2.6e-08
+    claude-opus-5-5    raw 45.5 [27.4-82.4]       g4spec 31.5 [25.1-65.1]       ratio(med) 0.69  p=0.3
+    claude-sonnet-5-5  raw 68.3 [47.4-109]        g4spec 27.7 [18.1-40.1]       ratio(med) 0.41  p=2.3e-05
+
+5. Descriptive
+  per-task correct (raw / g4spec):
+    fe_sampling        15/15  14/15   median |err| raw 0.38% g4spec 0.17%
+    nai_in_can         15/15  15/15   median |err| raw 1.39% g4spec 1.39%
+    pb_no_interaction  15/15  15/15   median |err| raw 0.94% g4spec 0.94%
+    pbwo4_central      15/15  15/15   median |err| raw 0.02% g4spec 0.02%
+    si_mpv             15/15  15/15   median |err| raw 0.37% g4spec 0.37%
+    tile_in_foil       15/15  15/15   median |err| raw 0.08% g4spec 0.08%
+  g4spec arm: used g4spec in 89/89 runs; wrote raw geant4_pybind code in 0/89
+  total cost $8.69

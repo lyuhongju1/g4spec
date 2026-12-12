@@ -1,0 +1,748 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "testem3",
+  "spec_hash": "817847bd2a367b4dd86240412c09b0f186c2dc28d12188bcc0e262445c337338",
+  "geometry_hash": "5ab5442f717f47aef7a267f81155a3680d74de7083e0e11f3d01f54f620d034c",
+  "world": {
+   "size_mm": [
+    480.0,
+    480.0,
+    480.0
+   ],
+   "material": "G4_Galactic"
+  },
+  "volumes": [
+   {
+    "name": "lead",
+    "shape": "box",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 50,
+    "instances": 50,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -200.0,
+      -200.0,
+      -200.0
+     ],
+     "max": [
+      200.0,
+      200.0,
+      194.3
+     ]
+    },
+    "volume_cm3": 368.0,
+    "mass_kg": 208.84
+   },
+   {
+    "name": "lar",
+    "shape": "box",
+    "material": "G4_lAr",
+    "parent": "world",
+    "copies": 50,
+    "instances": 50,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -200.0,
+      -200.0,
+      -197.7
+     ],
+     "max": [
+      200.0,
+      200.0,
+      200.0
+     ]
+    },
+    "volume_cm3": 912.0,
+    "mass_kg": 63.6576,
+    "scoring": {
+     "index_volume": "lar",
+     "n_index": 50,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      50
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_Galactic",
+    "density_g_cm3": 1e-25,
+    "x0_cm": 6.30435e+26,
+    "lambda_int_cm": 1e+22,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Pb",
+    "density_g_cm3": 11.35,
+    "x0_cm": 0.561253,
+    "lambda_int_cm": 18.2479,
+    "state": "solid",
+    "source": "nist"
+   },
+   {
+    "name": "G4_lAr",
+    "density_g_cm3": 1.396,
+    "x0_cm": 14.0034,
+    "lambda_int_cm": 85.7064,
+    "state": "liquid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 272.498,
+  "n_placements": 100,
+  "source": {
+   "particle": "e-",
+   "energy_MeV": 1000.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 20000,
+  "seed": 9503,
+  "beam_axis": {
+   "path_mm": 479.99,
+   "total_x0": 22.5251,
+   "total_lambda_int": 0.962738,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_Galactic",
+     "length_mm": 79.99,
+     "x0": 1.26881e-26,
+     "lambda_int": 7.999e-22,
+     "crossings": 2
+    },
+    {
+     "volume": "lead",
+     "material": "G4_Pb",
+     "length_mm": 115.0,
+     "x0": 20.4899,
+     "lambda_int": 0.630208,
+     "crossings": 50
+    },
+    {
+     "volume": "lar",
+     "material": "G4_lAr",
+     "length_mm": 285.0,
+     "x0": 2.03521,
+     "lambda_int": 0.332531,
+     "crossings": 50
+    }
+   ],
+   "first_sensitive_at_mm": 42.29,
+   "n_segments": 102,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 0.0,
+     "to_mm": 39.99,
+     "length_mm": 39.99,
+     "x0": 6.34324e-27,
+     "lambda_int": 3.999e-22
+    },
+    {
+     "volume": "lead",
+     "copy": 0,
+     "material": "G4_Pb",
+     "from_mm": 39.99,
+     "to_mm": 42.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 0,
+     "material": "G4_lAr",
+     "from_mm": 42.29,
+     "to_mm": 47.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 1,
+     "material": "G4_Pb",
+     "from_mm": 47.99,
+     "to_mm": 50.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 1,
+     "material": "G4_lAr",
+     "from_mm": 50.29,
+     "to_mm": 55.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 2,
+     "material": "G4_Pb",
+     "from_mm": 55.99,
+     "to_mm": 58.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 2,
+     "material": "G4_lAr",
+     "from_mm": 58.29,
+     "to_mm": 63.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 3,
+     "material": "G4_Pb",
+     "from_mm": 63.99,
+     "to_mm": 66.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 3,
+     "material": "G4_lAr",
+     "from_mm": 66.29,
+     "to_mm": 71.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 4,
+     "material": "G4_Pb",
+     "from_mm": 71.99,
+     "to_mm": 74.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 4,
+     "material": "G4_lAr",
+     "from_mm": 74.29,
+     "to_mm": 79.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 5,
+     "material": "G4_Pb",
+     "from_mm": 79.99,
+     "to_mm": 82.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 5,
+     "material": "G4_lAr",
+     "from_mm": 82.29,
+     "to_mm": 87.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 6,
+     "material": "G4_Pb",
+     "from_mm": 87.99,
+     "to_mm": 90.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 6,
+     "material": "G4_lAr",
+     "from_mm": 90.29,
+     "to_mm": 95.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 7,
+     "material": "G4_Pb",
+     "from_mm": 95.99,
+     "to_mm": 98.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 7,
+     "material": "G4_lAr",
+     "from_mm": 98.29,
+     "to_mm": 103.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 8,
+     "material": "G4_Pb",
+     "from_mm": 103.99,
+     "to_mm": 106.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 8,
+     "material": "G4_lAr",
+     "from_mm": 106.29,
+     "to_mm": 111.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 9,
+     "material": "G4_Pb",
+     "from_mm": 111.99,
+     "to_mm": 114.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 9,
+     "material": "G4_lAr",
+     "from_mm": 114.29,
+     "to_mm": 119.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 10,
+     "material": "G4_Pb",
+     "from_mm": 119.99,
+     "to_mm": 122.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 10,
+     "material": "G4_lAr",
+     "from_mm": 122.29,
+     "to_mm": 127.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 11,
+     "material": "G4_Pb",
+     "from_mm": 127.99,
+     "to_mm": 130.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 11,
+     "material": "G4_lAr",
+     "from_mm": 130.29,
+     "to_mm": 135.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 12,
+     "material": "G4_Pb",
+     "from_mm": 135.99,
+     "to_mm": 138.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 12,
+     "material": "G4_lAr",
+     "from_mm": 138.29,
+     "to_mm": 143.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 13,
+     "material": "G4_Pb",
+     "from_mm": 143.99,
+     "to_mm": 146.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 13,
+     "material": "G4_lAr",
+     "from_mm": 146.29,
+     "to_mm": 151.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 14,
+     "material": "G4_Pb",
+     "from_mm": 151.99,
+     "to_mm": 154.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 14,
+     "material": "G4_lAr",
+     "from_mm": 154.29,
+     "to_mm": 159.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 15,
+     "material": "G4_Pb",
+     "from_mm": 159.99,
+     "to_mm": 162.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 15,
+     "material": "G4_lAr",
+     "from_mm": 162.29,
+     "to_mm": 167.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 16,
+     "material": "G4_Pb",
+     "from_mm": 167.99,
+     "to_mm": 170.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 16,
+     "material": "G4_lAr",
+     "from_mm": 170.29,
+     "to_mm": 175.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 17,
+     "material": "G4_Pb",
+     "from_mm": 175.99,
+     "to_mm": 178.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 17,
+     "material": "G4_lAr",
+     "from_mm": 178.29,
+     "to_mm": 183.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 18,
+     "material": "G4_Pb",
+     "from_mm": 183.99,
+     "to_mm": 186.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 18,
+     "material": "G4_lAr",
+     "from_mm": 186.29,
+     "to_mm": 191.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 19,
+     "material": "G4_Pb",
+     "from_mm": 191.99,
+     "to_mm": 194.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 19,
+     "material": "G4_lAr",
+     "from_mm": 194.29,
+     "to_mm": 199.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 20,
+     "material": "G4_Pb",
+     "from_mm": 199.99,
+     "to_mm": 202.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 20,
+     "material": "G4_lAr",
+     "from_mm": 202.29,
+     "to_mm": 207.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 21,
+     "material": "G4_Pb",
+     "from_mm": 207.99,
+     "to_mm": 210.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 21,
+     "material": "G4_lAr",
+     "from_mm": 210.29,
+     "to_mm": 215.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 22,
+     "material": "G4_Pb",
+     "from_mm": 215.99,
+     "to_mm": 218.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 22,
+     "material": "G4_lAr",
+     "from_mm": 218.29,
+     "to_mm": 223.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 23,
+     "material": "G4_Pb",
+     "from_mm": 223.99,
+     "to_mm": 226.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 23,
+     "material": "G4_lAr",
+     "from_mm": 226.29,
+     "to_mm": 231.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 24,
+     "material": "G4_Pb",
+     "from_mm": 231.99,
+     "to_mm": 234.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 24,
+     "material": "G4_lAr",
+     "from_mm": 234.29,
+     "to_mm": 239.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 25,
+     "material": "G4_Pb",
+     "from_mm": 239.99,
+     "to_mm": 242.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 25,
+     "material": "G4_lAr",
+     "from_mm": 242.29,
+     "to_mm": 247.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 26,
+     "material": "G4_Pb",
+     "from_mm": 247.99,
+     "to_mm": 250.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 26,
+     "material": "G4_lAr",
+     "from_mm": 250.29,
+     "to_mm": 255.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 27,
+     "material": "G4_Pb",
+     "from_mm": 255.99,
+     "to_mm": 258.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 27,
+     "material": "G4_lAr",
+     "from_mm": 258.29,
+     "to_mm": 263.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 28,
+     "material": "G4_Pb",
+     "from_mm": 263.99,
+     "to_mm": 266.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    },
+    {
+     "volume": "lar",
+     "copy": 28,
+     "material": "G4_lAr",
+     "from_mm": 266.29,
+     "to_mm": 271.99,
+     "length_mm": 5.7,
+     "x0": 0.0407043,
+     "lambda_int": 0.00665061
+    },
+    {
+     "volume": "lead",
+     "copy": 29,
+     "material": "G4_Pb",
+     "from_mm": 271.99,
+     "to_mm": 274.29,
+     "length_mm": 2.3,
+     "x0": 0.409797,
+     "lambda_int": 0.0126042
+    }
+   ],
+   "segments_truncated": true
+  }
+ }
+}

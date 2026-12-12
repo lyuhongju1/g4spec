@@ -1,0 +1,3569 @@
+{
+ "_meta": {
+  "geant4_version": "geant4-11-04-patch-01 [MT]",
+  "geant4_version_number": 1141
+ },
+ "data": {
+  "G4_1,2-DICHLOROBENZENE": {
+   "density_g_cm3": 1.3048,
+   "elements": {
+    "C": 0.49022970891497997,
+    "Cl": 0.4823435796190253,
+    "H": 0.027426711465994656
+   },
+   "lambda_int_cm": 69.0775199835197,
+   "mean_excitation_eV": 106.5,
+   "state": "solid",
+   "x0_cm": 20.74891443618673
+  },
+  "G4_1,2-DICHLOROETHANE": {
+   "density_g_cm3": 1.2350999999999999,
+   "elements": {
+    "C": 0.24274318290163677,
+    "Cl": 0.7165148111568078,
+    "H": 0.04074200594155537
+   },
+   "lambda_int_cm": 77.67003134398213,
+   "mean_excitation_eV": 111.9,
+   "state": "liquid",
+   "x0_cm": 18.61318232094269
+  },
+  "G4_A-150_TISSUE": {
+   "density_g_cm3": 1.1269999999999998,
+   "elements": {
+    "C": 0.7755002244997755,
+    "Ca": 0.01837798162201838,
+    "F": 0.017421982578017425,
+    "H": 0.10132689867310134,
+    "N": 0.035056964943035056,
+    "O": 0.05231594768405232
+   },
+   "lambda_int_cm": 63.74869124278469,
+   "mean_excitation_eV": 65.1,
+   "state": "solid",
+   "x0_cm": 37.14398521541396
+  },
+  "G4_ACETONE": {
+   "density_g_cm3": 0.7899,
+   "elements": {
+    "C": 0.6203973505309239,
+    "H": 0.10412746607058551,
+    "O": 0.2754751833984906
+   },
+   "lambda_int_cm": 91.4814595809269,
+   "mean_excitation_eV": 64.2,
+   "state": "liquid",
+   "x0_cm": 52.25341853945754
+  },
+  "G4_ACETYLENE": {
+   "density_g_cm3": 0.0010967,
+   "elements": {
+    "C": 0.9225773292943783,
+    "H": 0.07742267070562171
+   },
+   "lambda_int_cm": 66449.23077046292,
+   "mean_excitation_eV": 58.2,
+   "state": "gas",
+   "x0_cm": 39930.02276297103
+  },
+  "G4_ADENINE": {
+   "density_g_cm3": 1.35,
+   "elements": {
+    "C": 0.4444232424070803,
+    "H": 0.03729598946152831,
+    "N": 0.5182807681313913
+   },
+   "lambda_int_cm": 58.08237791956609,
+   "mean_excitation_eV": 71.4,
+   "state": "solid",
+   "x0_cm": 30.05815869346254
+  },
+  "G4_ADIPOSE_TISSUE_ICRP": {
+   "density_g_cm3": 0.95,
+   "elements": {
+    "C": 0.598,
+    "Cl": 0.001,
+    "H": 0.114,
+    "N": 0.007,
+    "Na": 0.001,
+    "O": 0.278,
+    "S": 0.001
+   },
+   "lambda_int_cm": 75.29196187293867,
+   "mean_excitation_eV": 63.20000000000001,
+   "state": "solid",
+   "x0_cm": 43.394929799487116
+  },
+  "G4_AIR": {
+   "density_g_cm3": 0.0012047899999999999,
+   "elements": {
+    "Ar": 0.012827012827012825,
+    "C": 0.000124000124000124,
+    "N": 0.7552677552677552,
+    "O": 0.23178123178123175
+   },
+   "lambda_int_cm": 71009.50127070598,
+   "mean_excitation_eV": 85.7,
+   "state": "gas",
+   "x0_cm": 30392.070050174014
+  },
+  "G4_ALANINE": {
+   "density_g_cm3": 1.42,
+   "elements": {
+    "C": 0.40443210957366915,
+    "H": 0.07919318028468356,
+    "N": 0.15721453815928274,
+    "O": 0.3591601719823645
+   },
+   "lambda_int_cm": 53.17235940986272,
+   "mean_excitation_eV": 71.9,
+   "state": "solid",
+   "x0_cm": 27.772551625965093
+  },
+  "G4_ALUMINUM_OXIDE": {
+   "density_g_cm3": 3.9699999999999998,
+   "elements": {
+    "Al": 0.5292504916080714,
+    "O": 0.4707495083919286
+   },
+   "lambda_int_cm": 24.26834562897067,
+   "mean_excitation_eV": 145.2,
+   "state": "solid",
+   "x0_cm": 7.037754363909128
+  },
+  "G4_AMBER": {
+   "density_g_cm3": 1.1,
+   "elements": {
+    "C": 0.788973788973789,
+    "H": 0.10593010593010593,
+    "O": 0.10509610509610509
+   },
+   "lambda_int_cm": 64.65121402338801,
+   "mean_excitation_eV": 63.20000000000001,
+   "state": "solid",
+   "x0_cm": 39.13729154088149
+  },
+  "G4_AMMONIA": {
+   "density_g_cm3": 0.000826019,
+   "elements": {
+    "H": 0.17755239493977706,
+    "N": 0.8224476050602229
+   },
+   "lambda_int_cm": 81682.07569708333,
+   "mean_excitation_eV": 53.7,
+   "state": "gas",
+   "x0_cm": 49481.01839579744
+  },
+  "G4_ANILINE": {
+   "density_g_cm3": 1.0235,
+   "elements": {
+    "C": 0.7738313735000505,
+    "H": 0.075763231974996,
+    "N": 0.15040539452495352
+   },
+   "lambda_int_cm": 71.83215448264943,
+   "mean_excitation_eV": 66.2,
+   "state": "solid",
+   "x0_cm": 41.960388804662195
+  },
+  "G4_ANTHRACENE": {
+   "density_g_cm3": 1.283,
+   "elements": {
+    "C": 0.9434470990304961,
+    "H": 0.056552900969503946
+   },
+   "lambda_int_cm": 58.22568801356181,
+   "mean_excitation_eV": 69.5,
+   "state": "solid",
+   "x0_cm": 33.89775432959114
+  },
+  "G4_Ac": {
+   "density_g_cm3": 10.069999999999999,
+   "elements": {
+    "Ac": 1.0
+   },
+   "lambda_int_cm": 21.203053852683734,
+   "mean_excitation_eV": 841.0,
+   "state": "solid",
+   "x0_cm": 0.6015581907278855
+  },
+  "G4_Ag": {
+   "density_g_cm3": 10.5,
+   "elements": {
+    "Ag": 1.0
+   },
+   "lambda_int_cm": 15.8675527542137,
+   "mean_excitation_eV": 470.0,
+   "state": "solid",
+   "x0_cm": 0.8542919106821308
+  },
+  "G4_Al": {
+   "density_g_cm3": 2.6989999999999994,
+   "elements": {
+    "Al": 1.0
+   },
+   "lambda_int_cm": 38.89441328714325,
+   "mean_excitation_eV": 166.0,
+   "state": "solid",
+   "x0_cm": 8.896317612726673
+  },
+  "G4_Am": {
+   "density_g_cm3": 13.67,
+   "elements": {
+    "Am": 1.0
+   },
+   "lambda_int_cm": 15.97857301028959,
+   "mean_excitation_eV": 934.0,
+   "state": "solid",
+   "x0_cm": 0.4243095286696047
+  },
+  "G4_Ar": {
+   "density_g_cm3": 0.0016620099999999998,
+   "elements": {
+    "Ar": 1.0
+   },
+   "lambda_int_cm": 71988.81352084088,
+   "mean_excitation_eV": 188.0,
+   "state": "gas",
+   "x0_cm": 11762.143671951915
+  },
+  "G4_As": {
+   "density_g_cm3": 5.7299999999999995,
+   "elements": {
+    "As": 1.0
+   },
+   "lambda_int_cm": 25.75031059087822,
+   "mean_excitation_eV": 347.0,
+   "state": "solid",
+   "x0_cm": 2.0837957776622895
+  },
+  "G4_At": {
+   "density_g_cm3": 9.319999999999999,
+   "elements": {
+    "At": 1.0
+   },
+   "lambda_int_cm": 22.321136493269123,
+   "mean_excitation_eV": 825.0,
+   "state": "solid",
+   "x0_cm": 0.6507992579673176
+  },
+  "G4_Au": {
+   "density_g_cm3": 19.32,
+   "elements": {
+    "Au": 1.0
+   },
+   "lambda_int_cm": 10.540440972955144,
+   "mean_excitation_eV": 790.0,
+   "state": "solid",
+   "x0_cm": 0.33443644176576964
+  },
+  "G4_B": {
+   "density_g_cm3": 2.37,
+   "elements": {
+    "B": 1.0
+   },
+   "lambda_int_cm": 32.6544148172065,
+   "mean_excitation_eV": 76.0,
+   "state": "solid",
+   "x0_cm": 22.230745449385807
+  },
+  "G4_B-100_BONE": {
+   "density_g_cm3": 1.45,
+   "elements": {
+    "C": 0.5369444630555369,
+    "Ca": 0.17658882341117657,
+    "F": 0.1674108325891674,
+    "H": 0.06547093452906547,
+    "N": 0.021499978500021496,
+    "O": 0.032084967915032084
+   },
+   "lambda_int_cm": 55.37153249803447,
+   "mean_excitation_eV": 85.9,
+   "state": "solid",
+   "x0_cm": 22.14706509457042
+  },
+  "G4_BAKELITE": {
+   "density_g_cm3": 1.2499999999999998,
+   "elements": {
+    "C": 0.774591,
+    "H": 0.057441,
+    "O": 0.167968
+   },
+   "lambda_int_cm": 60.56242220296326,
+   "mean_excitation_eV": 72.4,
+   "state": "solid",
+   "x0_cm": 33.390973137229665
+  },
+  "G4_BARIUM_FLUORIDE": {
+   "density_g_cm3": 4.89,
+   "elements": {
+    "Ba": 0.7832761810063981,
+    "F": 0.216723818993602
+   },
+   "lambda_int_cm": 30.71330725418584,
+   "mean_excitation_eV": 375.9,
+   "state": "solid",
+   "x0_cm": 2.0272211742090738
+  },
+  "G4_BARIUM_SULFATE": {
+   "density_g_cm3": 4.5,
+   "elements": {
+    "Ba": 0.5883993302638701,
+    "O": 0.2742081123407523,
+    "S": 0.1373925573953775
+   },
+   "lambda_int_cm": 29.227136355697525,
+   "mean_excitation_eV": 285.7,
+   "state": "solid",
+   "x0_cm": 2.587267532549377
+  },
+  "G4_BENZENE": {
+   "density_g_cm3": 0.8786499999999999,
+   "elements": {
+    "C": 0.9225773292943783,
+    "H": 0.07742267070562171
+   },
+   "lambda_int_cm": 82.93959071981641,
+   "mean_excitation_eV": 63.4,
+   "state": "liquid",
+   "x0_cm": 49.83924880686318
+  },
+  "G4_BERYLLIUM_OXIDE": {
+   "density_g_cm3": 3.01,
+   "elements": {
+    "Be": 0.36032043777772843,
+    "O": 0.6396795622222714
+   },
+   "lambda_int_cm": 27.231242082070395,
+   "mean_excitation_eV": 93.2,
+   "state": "solid",
+   "x0_cm": 13.722398967745264
+  },
+  "G4_BGO": {
+   "density_g_cm3": 7.129999999999999,
+   "elements": {
+    "Bi": 0.6710168961213168,
+    "Ge": 0.1748650835883821,
+    "O": 0.15411802029030117
+   },
+   "lambda_int_cm": 22.7101337222277,
+   "mean_excitation_eV": 534.1,
+   "state": "solid",
+   "x0_cm": 1.1180299951025843
+  },
+  "G4_BLOOD_ICRP": {
+   "density_g_cm3": 1.06,
+   "elements": {
+    "C": 0.11,
+    "Cl": 0.003,
+    "Fe": 0.001,
+    "H": 0.102,
+    "K": 0.002,
+    "N": 0.033,
+    "Na": 0.001,
+    "O": 0.745,
+    "P": 0.001,
+    "S": 0.002
+   },
+   "lambda_int_cm": 71.40087969489598,
+   "mean_excitation_eV": 75.2,
+   "state": "liquid",
+   "x0_cm": 34.49162556060523
+  },
+  "G4_BONE_COMPACT_ICRU": {
+   "density_g_cm3": 1.8499999999999999,
+   "elements": {
+    "C": 0.278,
+    "Ca": 0.147,
+    "H": 0.064,
+    "Mg": 0.002,
+    "N": 0.027,
+    "O": 0.41,
+    "P": 0.07,
+    "S": 0.002
+   },
+   "lambda_int_cm": 44.42441634202799,
+   "mean_excitation_eV": 91.9,
+   "state": "solid",
+   "x0_cm": 16.479252925514178
+  },
+  "G4_BONE_CORTICAL_ICRP": {
+   "density_g_cm3": 1.92,
+   "elements": {
+    "C": 0.155,
+    "Ca": 0.225,
+    "H": 0.034,
+    "Mg": 0.002,
+    "N": 0.042,
+    "Na": 0.001,
+    "O": 0.435,
+    "P": 0.103,
+    "S": 0.003
+   },
+   "lambda_int_cm": 46.47104465371509,
+   "mean_excitation_eV": 110.0,
+   "state": "solid",
+   "x0_cm": 14.05949987471622
+  },
+  "G4_BORON_CARBIDE": {
+   "density_g_cm3": 2.5199999999999996,
+   "elements": {
+    "B": 0.7826299986678551,
+    "C": 0.21737000133214482
+   },
+   "lambda_int_cm": 30.942546395533604,
+   "mean_excitation_eV": 84.7,
+   "state": "solid",
+   "x0_cm": 19.89563308752793
+  },
+  "G4_BORON_OXIDE": {
+   "density_g_cm3": 1.812,
+   "elements": {
+    "B": 0.3105712357543674,
+    "O": 0.6894287642456326
+   },
+   "lambda_int_cm": 46.64956445286851,
+   "mean_excitation_eV": 99.6,
+   "state": "solid",
+   "x0_cm": 21.2007815469419
+  },
+  "G4_BRAIN_ICRP": {
+   "density_g_cm3": 1.0399999999999998,
+   "elements": {
+    "C": 0.145,
+    "Cl": 0.003,
+    "H": 0.107,
+    "K": 0.003,
+    "N": 0.022,
+    "Na": 0.002,
+    "O": 0.712,
+    "P": 0.004,
+    "S": 0.002
+   },
+   "lambda_int_cm": 72.15554020922953,
+   "mean_excitation_eV": 73.3,
+   "state": "solid",
+   "x0_cm": 35.40259339791172
+  },
+  "G4_BRASS": {
+   "density_g_cm3": 8.52,
+   "elements": {
+    "Cu": 0.57515,
+    "Pb": 0.0907,
+    "Zn": 0.33415
+   },
+   "lambda_int_cm": 16.947420886751406,
+   "mean_excitation_eV": 349.8317399224123,
+   "state": "solid",
+   "x0_cm": 1.3674647920252978
+  },
+  "G4_BRONZE": {
+   "density_g_cm3": 8.82,
+   "elements": {
+    "Cu": 0.8494,
+    "Pb": 0.0622,
+    "Zn": 0.0884
+   },
+   "lambda_int_cm": 16.176641102017907,
+   "mean_excitation_eV": 339.59710533553186,
+   "state": "solid",
+   "x0_cm": 1.3674834914045193
+  },
+  "G4_BUTANE": {
+   "density_g_cm3": 0.00249343,
+   "elements": {
+    "C": 0.8265829410147718,
+    "H": 0.17341705898522822
+   },
+   "lambda_int_cm": 26268.955621646008,
+   "mean_excitation_eV": 48.3,
+   "state": "gas",
+   "x0_cm": 18139.022760115717
+  },
+  "G4_Ba": {
+   "density_g_cm3": 3.4999999999999996,
+   "elements": {
+    "Ba": 1.0
+   },
+   "lambda_int_cm": 51.592329092554294,
+   "mean_excitation_eV": 491.00000000000006,
+   "state": "solid",
+   "x0_cm": 2.373324831273269
+  },
+  "G4_Be": {
+   "density_g_cm3": 1.8480000000000003,
+   "elements": {
+    "Be": 1.0
+   },
+   "lambda_int_cm": 39.413293863001385,
+   "mean_excitation_eV": 63.7,
+   "state": "solid",
+   "x0_cm": 35.27597513557388
+  },
+  "G4_Bi": {
+   "density_g_cm3": 9.746999999999998,
+   "elements": {
+    "Bi": 1.0
+   },
+   "lambda_int_cm": 21.309112132974,
+   "mean_excitation_eV": 823.0,
+   "state": "solid",
+   "x0_cm": 0.6453882442367773
+  },
+  "G4_Bk": {
+   "density_g_cm3": 13.999999999999998,
+   "elements": {
+    "Bk": 1.0
+   },
+   "lambda_int_cm": 15.687246298262385,
+   "mean_excitation_eV": 952.0,
+   "state": "solid",
+   "x0_cm": 0.4064786912883654
+  },
+  "G4_Br": {
+   "density_g_cm3": 0.0070721,
+   "elements": {
+    "Br": 1.0
+   },
+   "lambda_int_cm": 21316.1276450496,
+   "mean_excitation_eV": 343.0,
+   "state": "gas",
+   "x0_cm": 1615.11546993243
+  },
+  "G4_C": {
+   "density_g_cm3": 2.0,
+   "elements": {
+    "C": 1.0
+   },
+   "lambda_int_cm": 40.07694683903357,
+   "mean_excitation_eV": 81.0,
+   "state": "solid",
+   "x0_cm": 21.348518433556936
+  },
+  "G4_C-552": {
+   "density_g_cm3": 1.7599999999999998,
+   "elements": {
+    "C": 0.5016105016105016,
+    "F": 0.4652094652094652,
+    "H": 0.02468002468002468,
+    "O": 0.004527004527004527,
+    "Si": 0.003973003973003973
+   },
+   "lambda_int_cm": 47.21786160722051,
+   "mean_excitation_eV": 86.8,
+   "state": "solid",
+   "x0_cm": 21.375521717440567
+  },
+  "G4_CADMIUM_TELLURIDE": {
+   "density_g_cm3": 6.2,
+   "elements": {
+    "Cd": 0.46835318560669537,
+    "Te": 0.5316468143933045
+   },
+   "lambda_int_cm": 27.85729657999183,
+   "mean_excitation_eV": 539.3,
+   "state": "solid",
+   "x0_cm": 1.4363029675250139
+  },
+  "G4_CADMIUM_TUNGSTATE": {
+   "density_g_cm3": 7.9,
+   "elements": {
+    "Cd": 0.31203678986130257,
+    "O": 0.1776473333799625,
+    "W": 0.510315876758735
+   },
+   "lambda_int_cm": 19.69904888472096,
+   "mean_excitation_eV": 468.3,
+   "state": "solid",
+   "x0_cm": 1.097536750362801
+  },
+  "G4_CALCIUM_CARBONATE": {
+   "density_g_cm3": 2.8,
+   "elements": {
+    "C": 0.12000303405741311,
+    "Ca": 0.40043218365675287,
+    "O": 0.47956478228583393
+   },
+   "lambda_int_cm": 34.7483442363728,
+   "mean_excitation_eV": 136.4,
+   "state": "solid",
+   "x0_cm": 8.580630300549112
+  },
+  "G4_CALCIUM_FLUORIDE": {
+   "density_g_cm3": 3.18,
+   "elements": {
+    "Ca": 0.513328441427641,
+    "F": 0.486671558572359
+   },
+   "lambda_int_cm": 33.11268251337098,
+   "mean_excitation_eV": 166.0,
+   "state": "solid",
+   "x0_cm": 6.751544557110174
+  },
+  "G4_CALCIUM_OXIDE": {
+   "density_g_cm3": 3.299999999999999,
+   "elements": {
+    "Ca": 0.7146910498816451,
+    "O": 0.28530895011835483
+   },
+   "lambda_int_cm": 32.931166896227396,
+   "mean_excitation_eV": 176.1,
+   "state": "solid",
+   "x0_cm": 5.760547277247737
+  },
+  "G4_CALCIUM_SULFATE": {
+   "density_g_cm3": 2.96,
+   "elements": {
+    "Ca": 0.29438466994218276,
+    "O": 0.47008049772584476,
+    "S": 0.2355348323319724
+   },
+   "lambda_int_cm": 34.103931066781726,
+   "mean_excitation_eV": 152.3,
+   "state": "solid",
+   "x0_cm": 7.6700891493086605
+  },
+  "G4_CALCIUM_TUNGSTATE": {
+   "density_g_cm3": 6.062,
+   "elements": {
+    "Ca": 0.1391998504560634,
+    "O": 0.2222776579996537,
+    "W": 0.638522491544283
+   },
+   "lambda_int_cm": 23.938947667112703,
+   "mean_excitation_eV": 395.0,
+   "state": "solid",
+   "x0_cm": 1.5061183605056636
+  },
+  "G4_CARBON_DIOXIDE": {
+   "density_g_cm3": 0.0018421199999999998,
+   "elements": {
+    "C": 0.27291225043146294,
+    "O": 0.7270877495685371
+   },
+   "lambda_int_cm": 46600.410103687915,
+   "mean_excitation_eV": 85.0,
+   "state": "gas",
+   "x0_cm": 19648.62610572183
+  },
+  "G4_CARBON_TETRACHLORIDE": {
+   "density_g_cm3": 1.5939999999999999,
+   "elements": {
+    "C": 0.07808253774897783,
+    "Cl": 0.9219174622510222
+   },
+   "lambda_int_cm": 69.76539329407154,
+   "mean_excitation_eV": 166.3,
+   "state": "solid",
+   "x0_cm": 12.635303543784294
+  },
+  "G4_CELLULOSE_BUTYRATE": {
+   "density_g_cm3": 1.1999999999999997,
+   "elements": {
+    "C": 0.545403,
+    "H": 0.067125,
+    "O": 0.387472
+   },
+   "lambda_int_cm": 63.536879265930736,
+   "mean_excitation_eV": 74.6,
+   "state": "solid",
+   "x0_cm": 33.12727712947104
+  },
+  "G4_CELLULOSE_CELLOPHANE": {
+   "density_g_cm3": 1.42,
+   "elements": {
+    "C": 0.44445585638851354,
+    "H": 0.06216454404364449,
+    "O": 0.49337959956784205
+   },
+   "lambda_int_cm": 54.52578639342012,
+   "mean_excitation_eV": 77.6,
+   "state": "solid",
+   "x0_cm": 27.28940134819868
+  },
+  "G4_CELLULOSE_NITRATE": {
+   "density_g_cm3": 1.4899999999999998,
+   "elements": {
+    "C": 0.271296,
+    "H": 0.029216,
+    "N": 0.121276,
+    "O": 0.578212
+   },
+   "lambda_int_cm": 54.95267431020159,
+   "mean_excitation_eV": 87.0,
+   "state": "solid",
+   "x0_cm": 24.951491912655538
+  },
+  "G4_CERIC_SULFATE": {
+   "density_g_cm3": 1.0299999999999998,
+   "elements": {
+    "Ce": 0.0020010000000000006,
+    "H": 0.10759600000000001,
+    "N": 0.0008000000000000001,
+    "O": 0.8749760000000001,
+    "S": 0.014627000000000001
+   },
+   "lambda_int_cm": 73.84578633415569,
+   "mean_excitation_eV": 76.7,
+   "state": "solid",
+   "x0_cm": 34.32455441635831
+  },
+  "G4_CESIUM_FLUORIDE": {
+   "density_g_cm3": 4.114999999999999,
+   "elements": {
+    "Cs": 0.8749310417015024,
+    "F": 0.1250689582984976
+   },
+   "lambda_int_cm": 38.95918227287447,
+   "mean_excitation_eV": 440.7,
+   "state": "solid",
+   "x0_cm": 2.226526795694478
+  },
+  "G4_CESIUM_IODIDE": {
+   "density_g_cm3": 4.51,
+   "elements": {
+    "Cs": 0.5115488685919272,
+    "I": 0.48845113140807284
+   },
+   "lambda_int_cm": 39.30598503539107,
+   "mean_excitation_eV": 553.1,
+   "state": "solid",
+   "x0_cm": 1.86028798094295
+  },
+  "G4_CHLOROBENZENE": {
+   "density_g_cm3": 1.1057999999999997,
+   "elements": {
+    "C": 0.640249946892637,
+    "Cl": 0.31497525100895485,
+    "H": 0.04477480209840812
+   },
+   "lambda_int_cm": 75.3196655285904,
+   "mean_excitation_eV": 89.1,
+   "state": "solid",
+   "x0_cm": 28.22136015038354
+  },
+  "G4_CHLOROFORM": {
+   "density_g_cm3": 1.4832,
+   "elements": {
+    "C": 0.10061232076328948,
+    "Cl": 0.8909442953250959,
+    "H": 0.008443383911614631
+   },
+   "lambda_int_cm": 72.92581674745418,
+   "mean_excitation_eV": 156.0,
+   "state": "solid",
+   "x0_cm": 13.84268523379285
+  },
+  "G4_CONCRETE": {
+   "density_g_cm3": 2.3,
+   "elements": {
+    "Al": 0.033872,
+    "C": 0.001,
+    "Ca": 0.044,
+    "Fe": 0.014,
+    "H": 0.01,
+    "K": 0.013,
+    "Mg": 0.002,
+    "Na": 0.016,
+    "O": 0.529107,
+    "Si": 0.337021
+   },
+   "lambda_int_cm": 41.211555050903605,
+   "mean_excitation_eV": 135.2,
+   "state": "solid",
+   "x0_cm": 11.552714784050298
+  },
+  "G4_CR39": {
+   "density_g_cm3": 1.32,
+   "elements": {
+    "C": 0.5255046076964393,
+    "H": 0.0661505039806579,
+    "O": 0.4083448883229027
+   },
+   "lambda_int_cm": 57.93493978715427,
+   "mean_excitation_eV": 72.1049087065365,
+   "state": "solid",
+   "x0_cm": 29.963072057770564
+  },
+  "G4_CYCLOHEXANE": {
+   "density_g_cm3": 0.7789999999999999,
+   "elements": {
+    "C": 0.8562817122551981,
+    "H": 0.14371828774480183
+   },
+   "lambda_int_cm": 86.79958415047737,
+   "mean_excitation_eV": 56.4,
+   "state": "solid",
+   "x0_cm": 57.475980474681705
+  },
+  "G4_CYTOSINE": {
+   "density_g_cm3": 1.3,
+   "elements": {
+    "C": 0.4324206193778278,
+    "H": 0.045360911976366054,
+    "N": 0.378212595643865,
+    "O": 0.14400587300194118
+   },
+   "lambda_int_cm": 60.06514010380166,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 30.757850626506148
+  },
+  "G4_Ca": {
+   "density_g_cm3": 1.55,
+   "elements": {
+    "Ca": 1.0
+   },
+   "lambda_int_cm": 77.27491018437097,
+   "mean_excitation_eV": 191.0,
+   "state": "solid",
+   "x0_cm": 10.415109519799373
+  },
+  "G4_Cd": {
+   "density_g_cm3": 8.65,
+   "elements": {
+    "Cd": 1.0
+   },
+   "lambda_int_cm": 19.527897358502347,
+   "mean_excitation_eV": 469.0,
+   "state": "solid",
+   "x0_cm": 1.0399387577483648
+  },
+  "G4_Ce": {
+   "density_g_cm3": 6.656999999999998,
+   "elements": {
+    "Ce": 1.0
+   },
+   "lambda_int_cm": 27.307674678143787,
+   "mean_excitation_eV": 523.0,
+   "state": "solid",
+   "x0_cm": 1.1950616986454763
+  },
+  "G4_Cf": {
+   "density_g_cm3": 9.999999999999998,
+   "elements": {
+    "Cf": 1.0
+   },
+   "lambda_int_cm": 22.0803245446451,
+   "mean_excitation_eV": 966.0,
+   "state": "solid",
+   "x0_cm": 0.5683275437660189
+  },
+  "G4_Cl": {
+   "density_g_cm3": 0.00299473,
+   "elements": {
+    "Cl": 1.0
+   },
+   "lambda_int_cm": 38393.67284839203,
+   "mean_excitation_eV": 174.0,
+   "state": "gas",
+   "x0_cm": 6437.340860872895
+  },
+  "G4_Cm": {
+   "density_g_cm3": 13.51,
+   "elements": {
+    "Cm": 1.0
+   },
+   "lambda_int_cm": 16.25621378058278,
+   "mean_excitation_eV": 939.0,
+   "state": "solid",
+   "x0_cm": 0.4287060755987103
+  },
+  "G4_Co": {
+   "density_g_cm3": 8.9,
+   "elements": {
+    "Co": 1.0
+   },
+   "lambda_int_cm": 15.303757676526303,
+   "mean_excitation_eV": 297.0,
+   "state": "solid",
+   "x0_cm": 1.5300516989211927
+  },
+  "G4_Cr": {
+   "density_g_cm3": 7.179999999999999,
+   "elements": {
+    "Cr": 1.0
+   },
+   "lambda_int_cm": 18.194242364889057,
+   "mean_excitation_eV": 257.0,
+   "state": "solid",
+   "x0_cm": 2.081404014443039
+  },
+  "G4_Cs": {
+   "density_g_cm3": 1.8729999999999998,
+   "elements": {
+    "Cs": 1.0
+   },
+   "lambda_int_cm": 95.36245180457294,
+   "mean_excitation_eV": 488.0,
+   "state": "solid",
+   "x0_cm": 4.43420202594668
+  },
+  "G4_Cu": {
+   "density_g_cm3": 8.959999999999999,
+   "elements": {
+    "Cu": 1.0
+   },
+   "lambda_int_cm": 15.587937900999018,
+   "mean_excitation_eV": 322.0,
+   "state": "solid",
+   "x0_cm": 1.4355780238025686
+  },
+  "G4_DACRON": {
+   "density_g_cm3": 1.4,
+   "elements": {
+    "C": 0.6250108323408885,
+    "H": 0.04196071706794325,
+    "O": 0.3330284505911682
+   },
+   "lambda_int_cm": 55.92315135935375,
+   "mean_excitation_eV": 75.96729513046974,
+   "state": "solid",
+   "x0_cm": 28.53640432560913
+  },
+  "G4_DEOXYRIBOSE": {
+   "density_g_cm3": 1.5,
+   "elements": {
+    "C": 0.4477252695088133,
+    "H": 0.07514619101745969,
+    "O": 0.4771285394737269
+   },
+   "lambda_int_cm": 50.7245404787799,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 26.027779326303012
+  },
+  "G4_DICHLORODIETHYL_ETHER": {
+   "density_g_cm3": 1.2199,
+   "elements": {
+    "C": 0.33593879197932897,
+    "Cl": 0.4958020184501997,
+    "H": 0.05638395317724273,
+    "O": 0.11187523639322854
+   },
+   "lambda_int_cm": 72.01570302339042,
+   "mean_excitation_eV": 103.3,
+   "state": "solid",
+   "x0_cm": 21.7159252334997
+  },
+  "G4_DIETHYL_ETHER": {
+   "density_g_cm3": 0.7137799999999999,
+   "elements": {
+    "C": 0.6481626480824588,
+    "H": 0.13598449060241222,
+    "O": 0.21585286131512904
+   },
+   "lambda_int_cm": 97.16126029507123,
+   "mean_excitation_eV": 60.0,
+   "state": "liquid",
+   "x0_cm": 59.25870734915001
+  },
+  "G4_DIMETHYL_SULFOXIDE": {
+   "density_g_cm3": 1.1014,
+   "elements": {
+    "C": 0.3074369871053702,
+    "H": 0.07740031711030444,
+    "O": 0.20476697797110383,
+    "S": 0.41039571781322154
+   },
+   "lambda_int_cm": 75.28730929777177,
+   "mean_excitation_eV": 98.6,
+   "state": "liquid",
+   "x0_cm": 25.605615363497584
+  },
+  "G4_DNA_ADENINE": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "C": 0.4477631967001582,
+    "H": 0.030061022686284737,
+    "N": 0.5221757806135571
+   },
+   "lambda_int_cm": 79.14898341128236,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 40.4701354302028
+  },
+  "G4_DNA_CYTOSINE": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "C": 0.4363795341047908,
+    "H": 0.03662096162444007,
+    "N": 0.38167522288160344,
+    "O": 0.1453242813891657
+   },
+   "lambda_int_cm": 78.97472860208387,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 39.85176022349293
+  },
+  "G4_DNA_DEOXYRIBOSE": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "C": 0.722592370625662,
+    "H": 0.08489591185964611,
+    "O": 0.19251171751469204
+   },
+   "lambda_int_cm": 73.40259389402028,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 41.85314907712843
+  },
+  "G4_DNA_GUANINE": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "C": 0.400041366279871,
+    "H": 0.02685717065586444,
+    "N": 0.4665231851441974,
+    "O": 0.10657827792006716
+   },
+   "lambda_int_cm": 80.02362411542093,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 39.69998325479872
+  },
+  "G4_DNA_PHOSPHATE": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "O": 0.6738616835240792,
+    "P": 0.32613831647592084
+   },
+   "lambda_int_cm": 94.26977815368083,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 28.52121269427878
+  },
+  "G4_DNA_THYMINE": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "C": 0.48002353038542617,
+    "H": 0.040283564904424654,
+    "N": 0.223918949604727,
+    "O": 0.2557739551054222
+   },
+   "lambda_int_cm": 78.77775630691951,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 39.609581809527356
+  },
+  "G4_DNA_URACIL": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "C": 0.4325111686199523,
+    "H": 0.027222246353737364,
+    "N": 0.25219452912009016,
+    "O": 0.2880720559062203
+   },
+   "lambda_int_cm": 80.45468798073554,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 39.04096330916119
+  },
+  "G4_Dy": {
+   "density_g_cm3": 8.55,
+   "elements": {
+    "Dy": 1.0
+   },
+   "lambda_int_cm": 22.33832018735181,
+   "mean_excitation_eV": 628.0,
+   "state": "solid",
+   "x0_cm": 0.85614012517148
+  },
+  "G4_ETHANE": {
+   "density_g_cm3": 0.00125324,
+   "elements": {
+    "C": 0.7988752226916991,
+    "H": 0.20112477730830097
+   },
+   "lambda_int_cm": 50781.018937629495,
+   "mean_excitation_eV": 45.4,
+   "state": "gas",
+   "x0_cm": 36434.28606473973
+  },
+  "G4_ETHYLENE": {
+   "density_g_cm3": 0.0011749699999999998,
+   "elements": {
+    "C": 0.8562817122551982,
+    "H": 0.14371828774480183
+   },
+   "lambda_int_cm": 57547.746796277235,
+   "mean_excitation_eV": 50.7,
+   "state": "gas",
+   "x0_cm": 38106.32508896145
+  },
+  "G4_ETHYL_ALCOHOL": {
+   "density_g_cm3": 0.7893,
+   "elements": {
+    "C": 0.521429366091304,
+    "H": 0.1312750253835251,
+    "O": 0.34729560852517094
+   },
+   "lambda_int_cm": 89.25949854934075,
+   "mean_excitation_eV": 62.9,
+   "state": "liquid",
+   "x0_cm": 51.84297041563889
+  },
+  "G4_ETHYL_CELLULOSE": {
+   "density_g_cm3": 1.1299999999999997,
+   "elements": {
+    "C": 0.585182,
+    "H": 0.090027,
+    "O": 0.324791
+   },
+   "lambda_int_cm": 65.28318809814239,
+   "mean_excitation_eV": 69.3,
+   "state": "solid",
+   "x0_cm": 35.945030182222645
+  },
+  "G4_EYE_LENS_ICRP": {
+   "density_g_cm3": 1.07,
+   "elements": {
+    "C": 0.195,
+    "Cl": 0.001,
+    "H": 0.096,
+    "N": 0.057,
+    "Na": 0.001,
+    "O": 0.646,
+    "P": 0.001,
+    "S": 0.003
+   },
+   "lambda_int_cm": 70.63600624156892,
+   "mean_excitation_eV": 73.3,
+   "state": "solid",
+   "x0_cm": 34.9413412838873
+  },
+  "G4_Er": {
+   "density_g_cm3": 9.066,
+   "elements": {
+    "Er": 1.0
+   },
+   "lambda_int_cm": 21.270594089998365,
+   "mean_excitation_eV": 658.0,
+   "state": "solid",
+   "x0_cm": 0.7880939310125733
+  },
+  "G4_Eu": {
+   "density_g_cm3": 5.242999999999999,
+   "elements": {
+    "Eu": 1.0
+   },
+   "lambda_int_cm": 35.62340543206521,
+   "mean_excitation_eV": 580.0,
+   "state": "solid",
+   "x0_cm": 1.4186770984321206
+  },
+  "G4_F": {
+   "density_g_cm3": 0.00158029,
+   "elements": {
+    "F": 1.0
+   },
+   "lambda_int_cm": 59097.661528843455,
+   "mean_excitation_eV": 115.0,
+   "state": "gas",
+   "x0_cm": 20838.17443500836
+  },
+  "G4_FERRIC_OXIDE": {
+   "density_g_cm3": 5.2,
+   "elements": {
+    "Fe": 0.6994260485519561,
+    "O": 0.30057395144804383
+   },
+   "lambda_int_cm": 22.267520191907163,
+   "mean_excitation_eV": 227.3,
+   "state": "solid",
+   "x0_cm": 3.2418173342956136
+  },
+  "G4_FERROBORIDE": {
+   "density_g_cm3": 7.15,
+   "elements": {
+    "B": 0.16219088708658702,
+    "Fe": 0.837809112913413
+   },
+   "lambda_int_cm": 16.733190926500033,
+   "mean_excitation_eV": 261.0,
+   "state": "solid",
+   "x0_cm": 2.1983578257498473
+  },
+  "G4_FERROUS_OXIDE": {
+   "density_g_cm3": 5.7,
+   "elements": {
+    "Fe": 0.7773052893156457,
+    "O": 0.22269471068435429
+   },
+   "lambda_int_cm": 21.04759374066291,
+   "mean_excitation_eV": 248.6,
+   "state": "solid",
+   "x0_cm": 2.7992227483606777
+  },
+  "G4_FERROUS_SULFATE": {
+   "density_g_cm3": 1.024,
+   "elements": {
+    "Cl": 3.4000000000000007e-05,
+    "Fe": 5.4000000000000005e-05,
+    "H": 0.10825900000000001,
+    "N": 2.7000000000000002e-05,
+    "Na": 2.2000000000000003e-05,
+    "O": 0.8786360000000001,
+    "S": 0.012968000000000002
+   },
+   "lambda_int_cm": 74.13033417997772,
+   "mean_excitation_eV": 76.4,
+   "state": "solid",
+   "x0_cm": 34.812555380179845
+  },
+  "G4_FREON-12": {
+   "density_g_cm3": 1.1199999999999999,
+   "elements": {
+    "C": 0.099335,
+    "Cl": 0.586418,
+    "F": 0.314247
+   },
+   "lambda_int_cm": 92.0056499484914,
+   "mean_excitation_eV": 143.0,
+   "state": "liquid",
+   "x0_cm": 21.11364594422462
+  },
+  "G4_FREON-12B2": {
+   "density_g_cm3": 1.8,
+   "elements": {
+    "Br": 0.761659,
+    "C": 0.057245,
+    "F": 0.181096
+   },
+   "lambda_int_cm": 72.09607385492002,
+   "mean_excitation_eV": 284.9,
+   "state": "liquid",
+   "x0_cm": 7.556308279660681
+  },
+  "G4_FREON-13": {
+   "density_g_cm3": 0.95,
+   "elements": {
+    "C": 0.114982885017115,
+    "Cl": 0.3393956606043394,
+    "F": 0.5456214543785457
+   },
+   "lambda_int_cm": 102.9101488337433,
+   "mean_excitation_eV": 126.6,
+   "state": "liquid",
+   "x0_cm": 28.551987981383984
+  },
+  "G4_FREON-13B1": {
+   "density_g_cm3": 1.5,
+   "elements": {
+    "Br": 0.5365912888900843,
+    "C": 0.08065798621566032,
+    "F": 0.3827507248942553
+   },
+   "lambda_int_cm": 76.94567887984445,
+   "mean_excitation_eV": 210.5,
+   "state": "liquid",
+   "x0_cm": 11.021141625602965
+  },
+  "G4_FREON-13I1": {
+   "density_g_cm3": 1.8,
+   "elements": {
+    "C": 0.061309,
+    "F": 0.290924,
+    "I": 0.647767
+   },
+   "lambda_int_cm": 73.45786428050285,
+   "mean_excitation_eV": 293.5,
+   "state": "liquid",
+   "x0_cm": 6.41116641366609
+  },
+  "G4_Fe": {
+   "density_g_cm3": 7.873999999999999,
+   "elements": {
+    "Fe": 1.0
+   },
+   "lambda_int_cm": 16.99030027577318,
+   "mean_excitation_eV": 286.0,
+   "state": "solid",
+   "x0_cm": 1.7574934650970928
+  },
+  "G4_Fr": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "Fr": 1.0
+   },
+   "lambda_int_cm": 212.25080677355328,
+   "mean_excitation_eV": 827.0,
+   "state": "solid",
+   "x0_cm": 6.188257377646635
+  },
+  "G4_GADOLINIUM_OXYSULFIDE": {
+   "density_g_cm3": 7.44,
+   "elements": {
+    "Gd": 0.8307709544893754,
+    "O": 0.08452559126304099,
+    "S": 0.08470345424758352
+   },
+   "lambda_int_cm": 21.970239825033318,
+   "mean_excitation_eV": 493.3,
+   "state": "solid",
+   "x0_cm": 1.1407035079231993
+  },
+  "G4_GALLIUM_ARSENIDE": {
+   "density_g_cm3": 5.31,
+   "elements": {
+    "As": 0.5179699626459349,
+    "Ga": 0.4820300373540652
+   },
+   "lambda_int_cm": 27.465872779069592,
+   "mean_excitation_eV": 384.9,
+   "state": "solid",
+   "x0_cm": 2.295976879343395
+  },
+  "G4_GEL_PHOTO_EMULSION": {
+   "density_g_cm3": 1.2913999999999999,
+   "elements": {
+    "C": 0.41606,
+    "H": 0.08118,
+    "N": 0.11124,
+    "O": 0.38064,
+    "S": 0.01088
+   },
+   "lambda_int_cm": 58.47481724578084,
+   "mean_excitation_eV": 74.8,
+   "state": "solid",
+   "x0_cm": 30.20580860094298
+  },
+  "G4_GLASS_LEAD": {
+   "density_g_cm3": 6.22,
+   "elements": {
+    "As": 0.002651,
+    "O": 0.156453,
+    "Pb": 0.751938,
+    "Si": 0.080866,
+    "Ti": 0.008092
+   },
+   "lambda_int_cm": 25.73883889514024,
+   "mean_excitation_eV": 526.4,
+   "state": "solid",
+   "x0_cm": 1.265547742269229
+  },
+  "G4_GLASS_PLATE": {
+   "density_g_cm3": 2.3999999999999995,
+   "elements": {
+    "Ca": 0.1072051072051072,
+    "Na": 0.09644109644109644,
+    "O": 0.4598004598004598,
+    "Si": 0.3365533365533366
+   },
+   "lambda_int_cm": 40.685779737775185,
+   "mean_excitation_eV": 145.4,
+   "state": "solid",
+   "x0_cm": 10.692164065573303
+  },
+  "G4_GLUTAMINE": {
+   "density_g_cm3": 1.4599999999999997,
+   "elements": {
+    "C": 0.4109190507198908,
+    "H": 0.06896863675348634,
+    "N": 0.1916834413010747,
+    "O": 0.32842887122554815
+   },
+   "lambda_int_cm": 52.31240634488065,
+   "mean_excitation_eV": 73.3,
+   "state": "solid",
+   "x0_cm": 27.012158429782943
+  },
+  "G4_GLYCEROL": {
+   "density_g_cm3": 1.2612999999999999,
+   "elements": {
+    "C": 0.39125508462763925,
+    "H": 0.08755764997952517,
+    "O": 0.5211872653928356
+   },
+   "lambda_int_cm": 59.64492953332508,
+   "mean_excitation_eV": 72.6,
+   "state": "solid",
+   "x0_cm": 30.760017039365948
+  },
+  "G4_GRAPHITE": {
+   "density_g_cm3": 2.21,
+   "elements": {
+    "C": 1.0
+   },
+   "lambda_int_cm": 36.2687301710711,
+   "mean_excitation_eV": 81.0,
+   "state": "solid",
+   "x0_cm": 19.31992618421442
+  },
+  "G4_GRAPHITE_POROUS": {
+   "density_g_cm3": 1.6999999999999997,
+   "elements": {
+    "C": 1.0
+   },
+   "lambda_int_cm": 47.14934922239243,
+   "mean_excitation_eV": 81.0,
+   "state": "solid",
+   "x0_cm": 25.11590403947875
+  },
+  "G4_GUANINE": {
+   "density_g_cm3": 1.58,
+   "elements": {
+    "C": 0.3973732857425537,
+    "H": 0.03334755805541787,
+    "N": 0.4634117033440385,
+    "O": 0.10586745285798999
+   },
+   "lambda_int_cm": 50.217022060300074,
+   "mean_excitation_eV": 75.0,
+   "state": "solid",
+   "x0_cm": 25.188776951412166
+  },
+  "G4_GYPSUM": {
+   "density_g_cm3": 2.32,
+   "elements": {
+    "Ca": 0.23277869296771098,
+    "H": 0.02341703136480961,
+    "O": 0.5575598953830929,
+    "S": 0.18624438028438647
+   },
+   "lambda_int_cm": 40.62735477852846,
+   "mean_excitation_eV": 129.7,
+   "state": "solid",
+   "x0_cm": 10.609220817978894
+  },
+  "G4_Ga": {
+   "density_g_cm3": 5.903999999999999,
+   "elements": {
+    "Ga": 1.0
+   },
+   "lambda_int_cm": 24.399480908911524,
+   "mean_excitation_eV": 334.0,
+   "state": "solid",
+   "x0_cm": 2.1127975857535284
+  },
+  "G4_Galactic": {
+   "density_g_cm3": 9.999999999999999e-26,
+   "elements": {
+    "H": 1.0
+   },
+   "lambda_int_cm": 1e+22,
+   "mean_excitation_eV": 21.8,
+   "state": "gas",
+   "x0_cm": 6.304350904226837e+26
+  },
+  "G4_Gd": {
+   "density_g_cm3": 7.900400000000001,
+   "elements": {
+    "Gd": 1.0
+   },
+   "lambda_int_cm": 23.912106694974305,
+   "mean_excitation_eV": 591.0,
+   "state": "solid",
+   "x0_cm": 0.9472083826586137
+  },
+  "G4_Ge": {
+   "density_g_cm3": 5.3229999999999995,
+   "elements": {
+    "Ge": 1.0
+   },
+   "lambda_int_cm": 27.431484754007464,
+   "mean_excitation_eV": 350.0,
+   "state": "solid",
+   "x0_cm": 2.3012998808474094
+  },
+  "G4_H": {
+   "density_g_cm3": 8.374799999999998e-05,
+   "elements": {
+    "H": 1.0
+   },
+   "lambda_int_cm": 417920.4614826443,
+   "mean_excitation_eV": 19.2,
+   "state": "gas",
+   "x0_cm": 752776.2936699188
+  },
+  "G4_He": {
+   "density_g_cm3": 0.000166322,
+   "elements": {
+    "He": 1.0
+   },
+   "lambda_int_cm": 334118.5985088326,
+   "mean_excitation_eV": 41.8,
+   "state": "gas",
+   "x0_cm": 567113.1420929121
+  },
+  "G4_Hf": {
+   "density_g_cm3": 13.309999999999999,
+   "elements": {
+    "Hf": 1.0
+   },
+   "lambda_int_cm": 14.805533905504248,
+   "mean_excitation_eV": 705.0,
+   "state": "solid",
+   "x0_cm": 0.5177172520935902
+  },
+  "G4_Hg": {
+   "density_g_cm3": 13.546,
+   "elements": {
+    "Hg": 1.0
+   },
+   "lambda_int_cm": 15.125160835148591,
+   "mean_excitation_eV": 800.0,
+   "state": "solid",
+   "x0_cm": 0.4752411427113482
+  },
+  "G4_Ho": {
+   "density_g_cm3": 8.794999999999998,
+   "elements": {
+    "Ho": 1.0
+   },
+   "lambda_int_cm": 21.82388787645871,
+   "mean_excitation_eV": 650.0,
+   "state": "solid",
+   "x0_cm": 0.8224469594009118
+  },
+  "G4_I": {
+   "density_g_cm3": 4.93,
+   "elements": {
+    "I": 1.0
+   },
+   "lambda_int_cm": 35.67628272991977,
+   "mean_excitation_eV": 491.00000000000006,
+   "state": "solid",
+   "x0_cm": 1.7201640735370702
+  },
+  "G4_In": {
+   "density_g_cm3": 7.31,
+   "elements": {
+    "In": 1.0
+   },
+   "lambda_int_cm": 23.27131618726778,
+   "mean_excitation_eV": 488.0,
+   "state": "solid",
+   "x0_cm": 1.2105450731625038
+  },
+  "G4_Ir": {
+   "density_g_cm3": 22.419999999999998,
+   "elements": {
+    "Ir": 1.0
+   },
+   "lambda_int_cm": 9.009399408915302,
+   "mean_excitation_eV": 757.0,
+   "state": "solid",
+   "x0_cm": 0.29414159496970277
+  },
+  "G4_K": {
+   "density_g_cm3": 0.8619999999999999,
+   "elements": {
+    "K": 1.0
+   },
+   "lambda_int_cm": 137.80979274927205,
+   "mean_excitation_eV": 190.0,
+   "state": "solid",
+   "x0_cm": 20.08706756088172
+  },
+  "G4_KAPTON": {
+   "density_g_cm3": 1.42,
+   "elements": {
+    "C": 0.691127814286998,
+    "H": 0.026363378233987947,
+    "N": 0.07327132015491389,
+    "O": 0.20923748732410025
+   },
+   "lambda_int_cm": 55.81690921050764,
+   "mean_excitation_eV": 79.6,
+   "state": "solid",
+   "x0_cm": 28.57477540630898
+  },
+  "G4_KEVLAR": {
+   "density_g_cm3": 1.44,
+   "elements": {
+    "C": 0.7057961409057479,
+    "H": 0.04230742699014924,
+    "N": 0.11758436268723023,
+    "O": 0.1343120694168727
+   },
+   "lambda_int_cm": 53.70417038939674,
+   "mean_excitation_eV": 73.72293639904389,
+   "state": "solid",
+   "x0_cm": 28.67284553126701
+  },
+  "G4_Kr": {
+   "density_g_cm3": 0.0034783199999999996,
+   "elements": {
+    "Kr": 1.0
+   },
+   "lambda_int_cm": 44033.04365320553,
+   "mean_excitation_eV": 352.0,
+   "state": "gas",
+   "x0_cm": 3269.4392743928297
+  },
+  "G4_LANTHANUM_OXYBROMIDE": {
+   "density_g_cm3": 6.28,
+   "elements": {
+    "Br": 0.34029297153743754,
+    "La": 0.5915688472134324,
+    "O": 0.06813818124913017
+   },
+   "lambda_int_cm": 25.301435118364886,
+   "mean_excitation_eV": 439.7,
+   "state": "solid",
+   "x0_cm": 1.5241532521615115
+  },
+  "G4_LANTHANUM_OXYSULFIDE": {
+   "density_g_cm3": 5.86,
+   "elements": {
+    "La": 0.8126073069776348,
+    "O": 0.09359786984731605,
+    "S": 0.09379482317504918
+   },
+   "lambda_int_cm": 26.714552307765235,
+   "mean_excitation_eV": 421.2,
+   "state": "solid",
+   "x0_cm": 1.5889258343540473
+  },
+  "G4_LEAD_OXIDE": {
+   "density_g_cm3": 9.53,
+   "elements": {
+    "O": 0.071682,
+    "Pb": 0.928318
+   },
+   "lambda_int_cm": 19.817380896393736,
+   "mean_excitation_eV": 766.7,
+   "state": "solid",
+   "x0_cm": 0.7098556945545276
+  },
+  "G4_LITHIUM_AMIDE": {
+   "density_g_cm3": 1.178,
+   "elements": {
+    "H": 0.08778945588453152,
+    "Li": 0.30223092852428285,
+    "N": 0.6099796155911855
+   },
+   "lambda_int_cm": 59.507888075258414,
+   "mean_excitation_eV": 55.5,
+   "state": "solid",
+   "x0_cm": 40.22985855288262
+  },
+  "G4_LITHIUM_CARBONATE": {
+   "density_g_cm3": 2.11,
+   "elements": {
+    "C": 0.16255113212542396,
+    "Li": 0.18785030646862608,
+    "O": 0.64959856140595
+   },
+   "lambda_int_cm": 38.82352118859286,
+   "mean_excitation_eV": 87.9,
+   "state": "solid",
+   "x0_cm": 18.9197918578744
+  },
+  "G4_LITHIUM_FLUORIDE": {
+   "density_g_cm3": 2.6349999999999993,
+   "elements": {
+    "F": 0.7324420811254113,
+    "Li": 0.2675579188745887
+   },
+   "lambda_int_cm": 32.024749904546255,
+   "mean_excitation_eV": 94.0,
+   "state": "solid",
+   "x0_cm": 14.89736077692415
+  },
+  "G4_LITHIUM_HYDRIDE": {
+   "density_g_cm3": 0.82,
+   "elements": {
+    "H": 0.12681731943932903,
+    "Li": 0.8731826805606709
+   },
+   "lambda_int_cm": 73.01326239377613,
+   "mean_excitation_eV": 36.5,
+   "state": "solid",
+   "x0_cm": 97.08506203636956
+  },
+  "G4_LITHIUM_IODIDE": {
+   "density_g_cm3": 3.494,
+   "elements": {
+    "I": 0.9481483556520233,
+    "Li": 0.051851644347976726
+   },
+   "lambda_int_cm": 46.40583025822333,
+   "mean_excitation_eV": 485.1,
+   "state": "solid",
+   "x0_cm": 2.5456045592373577
+  },
+  "G4_LITHIUM_OXIDE": {
+   "density_g_cm3": 2.013,
+   "elements": {
+    "Li": 0.4645354330356348,
+    "O": 0.5354645669643651
+   },
+   "lambda_int_cm": 38.12609630134621,
+   "mean_excitation_eV": 73.6,
+   "state": "solid",
+   "x0_cm": 23.375386360184315
+  },
+  "G4_LITHIUM_TETRABORATE": {
+   "density_g_cm3": 2.44,
+   "elements": {
+    "B": 0.255700686772426,
+    "Li": 0.08207235988972522,
+    "O": 0.6622269533378488
+   },
+   "lambda_int_cm": 34.033412087799704,
+   "mean_excitation_eV": 94.6,
+   "state": "solid",
+   "x0_cm": 16.271989417119716
+  },
+  "G4_LUCITE": {
+   "density_g_cm3": 1.19,
+   "elements": {
+    "C": 0.599848,
+    "H": 0.080538,
+    "O": 0.319614
+   },
+   "lambda_int_cm": 62.67047802253546,
+   "mean_excitation_eV": 74.0,
+   "state": "solid",
+   "x0_cm": 34.07486523350214
+  },
+  "G4_LUNG_ICRP": {
+   "density_g_cm3": 1.0399999999999998,
+   "elements": {
+    "C": 0.083,
+    "Cl": 0.003,
+    "H": 0.105,
+    "K": 0.002,
+    "N": 0.023,
+    "Na": 0.002,
+    "O": 0.779,
+    "P": 0.001,
+    "S": 0.002
+   },
+   "lambda_int_cm": 72.67263422361718,
+   "mean_excitation_eV": 75.3,
+   "state": "solid",
+   "x0_cm": 35.015613364473104
+  },
+  "G4_La": {
+   "density_g_cm3": 6.153999999999999,
+   "elements": {
+    "La": 1.0
+   },
+   "lambda_int_cm": 29.45438677471504,
+   "mean_excitation_eV": 500.99999999999994,
+   "state": "solid",
+   "x0_cm": 1.3223836276072327
+  },
+  "G4_Li": {
+   "density_g_cm3": 0.534,
+   "elements": {
+    "Li": 1.0
+   },
+   "lambda_int_cm": 125.02033880089638,
+   "mean_excitation_eV": 40.0,
+   "state": "solid",
+   "x0_cm": 154.99729047739382
+  },
+  "G4_Lu": {
+   "density_g_cm3": 9.84,
+   "elements": {
+    "Lu": 1.0
+   },
+   "lambda_int_cm": 19.89413173203627,
+   "mean_excitation_eV": 694.0,
+   "state": "solid",
+   "x0_cm": 0.7036514007344021
+  },
+  "G4_M3_WAX": {
+   "density_g_cm3": 1.05,
+   "elements": {
+    "C": 0.6558236558236558,
+    "Ca": 0.002883002883002883,
+    "H": 0.11431811431811431,
+    "Mg": 0.13479213479213478,
+    "O": 0.09218309218309217
+   },
+   "lambda_int_cm": 68.77824400575865,
+   "mean_excitation_eV": 67.9,
+   "state": "solid",
+   "x0_cm": 37.45232719348556
+  },
+  "G4_MAGNESIUM_CARBONATE": {
+   "density_g_cm3": 2.9579999999999997,
+   "elements": {
+    "C": 0.14245258552214662,
+    "Mg": 0.2882681150119891,
+    "O": 0.5692792994658642
+   },
+   "lambda_int_cm": 30.523832391447808,
+   "mean_excitation_eV": 118.0,
+   "state": "solid",
+   "x0_cm": 10.739207601718217
+  },
+  "G4_MAGNESIUM_FLUORIDE": {
+   "density_g_cm3": 3.0,
+   "elements": {
+    "F": 0.6098827062500369,
+    "Mg": 0.3901172937499631
+   },
+   "lambda_int_cm": 32.118194650414225,
+   "mean_excitation_eV": 134.3,
+   "state": "solid",
+   "x0_cm": 9.773613106506554
+  },
+  "G4_MAGNESIUM_OXIDE": {
+   "density_g_cm3": 3.58,
+   "elements": {
+    "Mg": 0.6030361955186937,
+    "O": 0.3969638044813063
+   },
+   "lambda_int_cm": 26.732305098299417,
+   "mean_excitation_eV": 143.8,
+   "state": "solid",
+   "x0_cm": 7.82758228756894
+  },
+  "G4_MAGNESIUM_TETRABORATE": {
+   "density_g_cm3": 2.5299999999999994,
+   "elements": {
+    "B": 0.24085388254610146,
+    "Mg": 0.13537019079769835,
+    "O": 0.6237759266562002
+   },
+   "lambda_int_cm": 34.30983142436246,
+   "mean_excitation_eV": 108.3,
+   "state": "solid",
+   "x0_cm": 14.017115188409955
+  },
+  "G4_MERCURIC_IODIDE": {
+   "density_g_cm3": 6.36,
+   "elements": {
+    "Hg": 0.44145238952408433,
+    "I": 0.5585476104759157
+   },
+   "lambda_int_cm": 29.497974517146883,
+   "mean_excitation_eV": 684.5,
+   "state": "solid",
+   "x0_cm": 1.1695626925273377
+  },
+  "G4_METHANE": {
+   "density_g_cm3": 0.000667151,
+   "elements": {
+    "C": 0.7486823647312881,
+    "H": 0.25131763526871176
+   },
+   "lambda_int_cm": 90727.26667877546,
+   "mean_excitation_eV": 41.7,
+   "state": "gas",
+   "x0_cm": 69648.1895684307
+  },
+  "G4_METHANOL": {
+   "density_g_cm3": 0.7913999999999999,
+   "elements": {
+    "C": 0.37484481890258375,
+    "H": 0.1258278783060922,
+    "O": 0.499327302791324
+   },
+   "lambda_int_cm": 90.68751213086446,
+   "mean_excitation_eV": 67.6,
+   "state": "liquid",
+   "x0_cm": 49.82777762005408
+  },
+  "G4_MIX_D_WAX": {
+   "density_g_cm3": 0.9899999999999998,
+   "elements": {
+    "C": 0.77796,
+    "H": 0.13404,
+    "Mg": 0.038594,
+    "O": 0.03502,
+    "Ti": 0.014386
+   },
+   "lambda_int_cm": 70.01703897346157,
+   "mean_excitation_eV": 60.9,
+   "state": "solid",
+   "x0_cm": 42.438876402814095
+  },
+  "G4_MS20_TISSUE": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "C": 0.583442,
+    "Cl": 0.0009,
+    "H": 0.081192,
+    "Mg": 0.130287,
+    "N": 0.017798,
+    "O": 0.186381
+   },
+   "lambda_int_cm": 75.66590854581163,
+   "mean_excitation_eV": 75.1,
+   "state": "solid",
+   "x0_cm": 38.290178799047666
+  },
+  "G4_MUSCLE_SKELETAL_ICRP": {
+   "density_g_cm3": 1.05,
+   "elements": {
+    "C": 0.143,
+    "Cl": 0.001,
+    "H": 0.102,
+    "K": 0.004,
+    "N": 0.034,
+    "Na": 0.001,
+    "O": 0.71,
+    "P": 0.002,
+    "S": 0.003
+   },
+   "lambda_int_cm": 71.88088506996651,
+   "mean_excitation_eV": 75.3,
+   "state": "solid",
+   "x0_cm": 35.05735642695123
+  },
+  "G4_MUSCLE_STRIATED_ICRU": {
+   "density_g_cm3": 1.0399999999999998,
+   "elements": {
+    "C": 0.12312312312312312,
+    "H": 0.10210210210210209,
+    "K": 0.003003003003003003,
+    "N": 0.035035035035035036,
+    "Na": 0.001001001001001001,
+    "O": 0.7297297297297297,
+    "P": 0.002002002002002002,
+    "S": 0.004004004004004004
+   },
+   "lambda_int_cm": 72.66594853292195,
+   "mean_excitation_eV": 74.7,
+   "state": "solid",
+   "x0_cm": 35.28824556730832
+  },
+  "G4_MUSCLE_WITHOUT_SUCROSE": {
+   "density_g_cm3": 1.07,
+   "elements": {
+    "C": 0.120058,
+    "H": 0.101969,
+    "N": 0.035451,
+    "O": 0.742522
+   },
+   "lambda_int_cm": 70.5306459593812,
+   "mean_excitation_eV": 74.2,
+   "state": "solid",
+   "x0_cm": 34.55071341146703
+  },
+  "G4_MUSCLE_WITH_SUCROSE": {
+   "density_g_cm3": 1.11,
+   "elements": {
+    "C": 0.1562141562141562,
+    "H": 0.09823409823409823,
+    "N": 0.03545103545103546,
+    "O": 0.7101007101007101
+   },
+   "lambda_int_cm": 68.10846910342994,
+   "mean_excitation_eV": 74.3,
+   "state": "solid",
+   "x0_cm": 33.503035869070686
+  },
+  "G4_MYLAR": {
+   "density_g_cm3": 1.4,
+   "elements": {
+    "C": 0.6250108323408885,
+    "H": 0.04196071706794325,
+    "O": 0.3330284505911682
+   },
+   "lambda_int_cm": 55.92315135935375,
+   "mean_excitation_eV": 78.7,
+   "state": "solid",
+   "x0_cm": 28.53640432560913
+  },
+  "G4_Mg": {
+   "density_g_cm3": 1.7399999999999998,
+   "elements": {
+    "Mg": 1.0
+   },
+   "lambda_int_cm": 58.266303363556766,
+   "mean_excitation_eV": 156.0,
+   "state": "solid",
+   "x0_cm": 14.385917108556797
+  },
+  "G4_Mn": {
+   "density_g_cm3": 7.44,
+   "elements": {
+    "Mn": 1.0
+   },
+   "lambda_int_cm": 17.88350986696311,
+   "mean_excitation_eV": 272.0,
+   "state": "solid",
+   "x0_cm": 1.9677221865094754
+  },
+  "G4_Mo": {
+   "density_g_cm3": 10.219999999999999,
+   "elements": {
+    "Mo": 1.0
+   },
+   "lambda_int_cm": 15.677276073003872,
+   "mean_excitation_eV": 424.0,
+   "state": "solid",
+   "x0_cm": 0.9591074077007299
+  },
+  "G4_N": {
+   "density_g_cm3": 0.0011652,
+   "elements": {
+    "N": 1.0
+   },
+   "lambda_int_cm": 72406.95069988402,
+   "mean_excitation_eV": 82.0,
+   "state": "gas",
+   "x0_cm": 32602.235016804385
+  },
+  "G4_N,N-DIMETHYL_FORMAMIDE": {
+   "density_g_cm3": 0.9487,
+   "elements": {
+    "C": 0.49295745101736077,
+    "H": 0.09652761827503908,
+    "N": 0.1916269162593645,
+    "O": 0.21888801444823552
+   },
+   "lambda_int_cm": 77.15774284306691,
+   "mean_excitation_eV": 66.6,
+   "state": "liquid",
+   "x0_cm": 42.998690620815914
+  },
+  "G4_N-BUTYL_ALCOHOL": {
+   "density_g_cm3": 0.8097999999999999,
+   "elements": {
+    "C": 0.6481626480824588,
+    "H": 0.13598449060241222,
+    "O": 0.21585286131512904
+   },
+   "lambda_int_cm": 85.64060801854276,
+   "mean_excitation_eV": 59.9,
+   "state": "liquid",
+   "x0_cm": 52.23225504035107
+  },
+  "G4_N-HEPTANE": {
+   "density_g_cm3": 0.68376,
+   "elements": {
+    "C": 0.839054921310261,
+    "H": 0.160945078689739
+   },
+   "lambda_int_cm": 97.06988452090471,
+   "mean_excitation_eV": 54.4,
+   "state": "solid",
+   "x0_cm": 65.8657382833023
+  },
+  "G4_N-HEXANE": {
+   "density_g_cm3": 0.6602999999999999,
+   "elements": {
+    "C": 0.8362509530717921,
+    "H": 0.1637490469282079
+   },
+   "lambda_int_cm": 100.21850933564546,
+   "mean_excitation_eV": 54.0,
+   "state": "solid",
+   "x0_cm": 68.27106862672132
+  },
+  "G4_N-PENTANE": {
+   "density_g_cm3": 0.6261999999999999,
+   "elements": {
+    "C": 0.8323567352972435,
+    "H": 0.16764326470275645
+   },
+   "lambda_int_cm": 105.23944662740732,
+   "mean_excitation_eV": 53.6,
+   "state": "liquid",
+   "x0_cm": 72.08445137721773
+  },
+  "G4_N-PROPYL_ALCOHOL": {
+   "density_g_cm3": 0.8035000000000001,
+   "elements": {
+    "C": 0.5995862192955609,
+    "H": 0.13417936886773157,
+    "O": 0.2662344118367076
+   },
+   "lambda_int_cm": 86.83209856635264,
+   "mean_excitation_eV": 61.099999999999994,
+   "state": "liquid",
+   "x0_cm": 51.970950346417666
+  },
+  "G4_NAPHTHALENE": {
+   "density_g_cm3": 1.1449999999999998,
+   "elements": {
+    "C": 0.937087695711856,
+    "H": 0.06291230428814393
+   },
+   "lambda_int_cm": 64.74818775648255,
+   "mean_excitation_eV": 68.4,
+   "state": "solid",
+   "x0_cm": 38.06282090063722
+  },
+  "G4_NEOPRENE": {
+   "density_g_cm3": 1.23,
+   "elements": {
+    "C": 0.542642171826244,
+    "Cl": 0.4004346781484627,
+    "H": 0.05692315002529334
+   },
+   "lambda_int_cm": 68.44041030104046,
+   "mean_excitation_eV": 91.88606390896511,
+   "state": "solid",
+   "x0_cm": 23.645277525656937
+  },
+  "G4_NITROBENZENE": {
+   "density_g_cm3": 1.19867,
+   "elements": {
+    "C": 0.5853676418068003,
+    "H": 0.04093670049316915,
+    "N": 0.11377472421397986,
+    "O": 0.2599209334860506
+   },
+   "lambda_int_cm": 65.33779943760109,
+   "mean_excitation_eV": 75.8,
+   "state": "solid",
+   "x0_cm": 33.44294849134984
+  },
+  "G4_NITROUS_OXIDE": {
+   "density_g_cm3": 0.00183094,
+   "elements": {
+    "N": 0.6364843009154877,
+    "O": 0.36351569908451226
+   },
+   "lambda_int_cm": 46817.456521588625,
+   "mean_excitation_eV": 84.9,
+   "state": "gas",
+   "x0_cm": 19953.440432624884
+  },
+  "G4_NYLON-11_RILSAN": {
+   "density_g_cm3": 1.425,
+   "elements": {
+    "C": 0.7208182791817208,
+    "H": 0.11547588452411547,
+    "N": 0.07641692358307642,
+    "O": 0.0872889127110873
+   },
+   "lambda_int_cm": 49.46204325657048,
+   "mean_excitation_eV": 61.599999999999994,
+   "state": "solid",
+   "x0_cm": 30.150678014595663
+  },
+  "G4_NYLON-6-10": {
+   "density_g_cm3": 1.14,
+   "elements": {
+    "C": 0.6804490000000001,
+    "H": 0.10706200000000002,
+    "N": 0.09918900000000001,
+    "O": 0.11330000000000001
+   },
+   "lambda_int_cm": 62.618462392812475,
+   "mean_excitation_eV": 63.20000000000001,
+   "state": "solid",
+   "x0_cm": 37.239993903401135
+  },
+  "G4_NYLON-6-6": {
+   "density_g_cm3": 1.14,
+   "elements": {
+    "C": 0.636848172035053,
+    "H": 0.09798119034228513,
+    "N": 0.12378071482704152,
+    "O": 0.14138992279562052
+   },
+   "lambda_int_cm": 63.49521516398846,
+   "mean_excitation_eV": 63.9,
+   "state": "solid",
+   "x0_cm": 36.76770165965893
+  },
+  "G4_NYLON-8062": {
+   "density_g_cm3": 1.08,
+   "elements": {
+    "C": 0.6484156484156484,
+    "H": 0.1035091035091035,
+    "N": 0.09953609953609951,
+    "O": 0.14853914853914854
+   },
+   "lambda_int_cm": 66.56042673411226,
+   "mean_excitation_eV": 64.3,
+   "state": "solid",
+   "x0_cm": 38.925872531553516
+  },
+  "G4_Na": {
+   "density_g_cm3": 0.9709999999999998,
+   "elements": {
+    "Na": 1.0
+   },
+   "lambda_int_cm": 102.49293118827043,
+   "mean_excitation_eV": 149.0,
+   "state": "solid",
+   "x0_cm": 28.564635940227767
+  },
+  "G4_Nb": {
+   "density_g_cm3": 8.57,
+   "elements": {
+    "Nb": 1.0
+   },
+   "lambda_int_cm": 18.497049891140833,
+   "mean_excitation_eV": 417.0,
+   "state": "solid",
+   "x0_cm": 1.1578315181754717
+  },
+  "G4_Nd": {
+   "density_g_cm3": 6.899999999999999,
+   "elements": {
+    "Nd": 1.0
+   },
+   "lambda_int_cm": 26.601764757146793,
+   "mean_excitation_eV": 546.0,
+   "state": "solid",
+   "x0_cm": 1.1166740406245321
+  },
+  "G4_Ne": {
+   "density_g_cm3": 0.0008385049999999999,
+   "elements": {
+    "Ne": 1.0
+   },
+   "lambda_int_cm": 113641.3080277592,
+   "mean_excitation_eV": 137.0,
+   "state": "gas",
+   "x0_cm": 34504.79570125154
+  },
+  "G4_Ni": {
+   "density_g_cm3": 8.901999999999997,
+   "elements": {
+    "Ni": 1.0
+   },
+   "lambda_int_cm": 15.27953228781593,
+   "mean_excitation_eV": 311.0,
+   "state": "solid",
+   "x0_cm": 1.4242208744951805
+  },
+  "G4_Np": {
+   "density_g_cm3": 20.25,
+   "elements": {
+    "Np": 1.0
+   },
+   "lambda_int_cm": 10.696831387440156,
+   "mean_excitation_eV": 902.0,
+   "state": "solid",
+   "x0_cm": 0.28967634969298395
+  },
+  "G4_O": {
+   "density_g_cm3": 0.00133151,
+   "elements": {
+    "O": 1.0
+   },
+   "lambda_int_cm": 66235.59755846161,
+   "mean_excitation_eV": 95.0,
+   "state": "gas",
+   "x0_cm": 25713.763459534544
+  },
+  "G4_OCTADECANOL": {
+   "density_g_cm3": 0.8119999999999999,
+   "elements": {
+    "C": 0.7992522571764251,
+    "H": 0.14159904778726398,
+    "O": 0.05914869503631088
+   },
+   "lambda_int_cm": 83.8467764328198,
+   "mean_excitation_eV": 57.2553005194397,
+   "state": "solid",
+   "x0_cm": 54.269577506264795
+  },
+  "G4_OCTANE": {
+   "density_g_cm3": 0.7026,
+   "elements": {
+    "C": 0.8411702684202982,
+    "H": 0.15882973157970193
+   },
+   "lambda_int_cm": 94.68094696945539,
+   "mean_excitation_eV": 54.7,
+   "state": "liquid",
+   "x0_cm": 64.05344382848779
+  },
+  "G4_Os": {
+   "density_g_cm3": 22.569999999999997,
+   "elements": {
+    "Os": 1.0
+   },
+   "lambda_int_cm": 8.91850469785037,
+   "mean_excitation_eV": 746.0,
+   "state": "solid",
+   "x0_cm": 0.29586098656437504
+  },
+  "G4_P": {
+   "density_g_cm3": 2.2,
+   "elements": {
+    "P": 1.0
+   },
+   "lambda_int_cm": 49.96243101540234,
+   "mean_excitation_eV": 173.0,
+   "state": "solid",
+   "x0_cm": 9.6387902636585
+  },
+  "G4_PARAFFIN": {
+   "density_g_cm3": 0.93,
+   "elements": {
+    "C": 0.8513873151694462,
+    "H": 0.14861268483055373
+   },
+   "lambda_int_cm": 72.32108689746734,
+   "mean_excitation_eV": 55.9,
+   "state": "solid",
+   "x0_cm": 48.223738337922676
+  },
+  "G4_PHOSPHORIC_ACID": {
+   "density_g_cm3": 1.8699999999999999,
+   "elements": {
+    "H": 0.03085684558763147,
+    "O": 0.6530684376081553,
+    "P": 0.31607471680421323
+   },
+   "lambda_int_cm": 47.90826385966847,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 15.514128362083415
+  },
+  "G4_PHOTO_EMULSION": {
+   "density_g_cm3": 3.815,
+   "elements": {
+    "Ag": 0.474105,
+    "Br": 0.349103,
+    "C": 0.072261,
+    "H": 0.0141,
+    "I": 0.00312,
+    "N": 0.01932,
+    "O": 0.066101,
+    "S": 0.00189
+   },
+   "lambda_int_cm": 35.04787149896189,
+   "mean_excitation_eV": 331.0,
+   "state": "solid",
+   "x0_cm": 2.9706503474266457
+  },
+  "G4_PLASTIC_SC_VINYLTOLUENE": {
+   "density_g_cm3": 1.032,
+   "elements": {
+    "C": 0.9147085318000254,
+    "H": 0.0852914681999746
+   },
+   "lambda_int_cm": 69.96938741920887,
+   "mean_excitation_eV": 64.7,
+   "state": "solid",
+   "x0_cm": 42.544199648606565
+  },
+  "G4_PLEXIGLASS": {
+   "density_g_cm3": 1.19,
+   "elements": {
+    "C": 0.5998410708799623,
+    "H": 0.08054184074428425,
+    "O": 0.31961708837575337
+   },
+   "lambda_int_cm": 62.67020551100774,
+   "mean_excitation_eV": 74.0,
+   "state": "solid",
+   "x0_cm": 34.0748806544489
+  },
+  "G4_PLUTONIUM_DIOXIDE": {
+   "density_g_cm3": 11.459999999999999,
+   "elements": {
+    "O": 0.11591124571998063,
+    "Pu": 0.8840887542800194
+   },
+   "lambda_int_cm": 16.291235067666157,
+   "mean_excitation_eV": 746.5,
+   "state": "solid",
+   "x0_cm": 0.5723242926731084
+  },
+  "G4_POLYACRYLONITRILE": {
+   "density_g_cm3": 1.17,
+   "elements": {
+    "C": 0.679048389774075,
+    "H": 0.05698572705539083,
+    "N": 0.26396588317053415
+   },
+   "lambda_int_cm": 64.60961694349054,
+   "mean_excitation_eV": 69.6,
+   "state": "solid",
+   "x0_cm": 35.97766465385202
+  },
+  "G4_POLYCARBONATE": {
+   "density_g_cm3": 1.1999999999999997,
+   "elements": {
+    "C": 0.7557453702034369,
+    "H": 0.055494369081123034,
+    "O": 0.1887602607154401
+   },
+   "lambda_int_cm": 63.34951933677253,
+   "mean_excitation_eV": 73.1,
+   "state": "solid",
+   "x0_cm": 34.58733616081071
+  },
+  "G4_POLYCHLOROSTYRENE": {
+   "density_g_cm3": 1.3,
+   "elements": {
+    "C": 0.693290161027735,
+    "Cl": 0.2558015547891576,
+    "H": 0.050908284183107486
+   },
+   "lambda_int_cm": 62.39307568670468,
+   "mean_excitation_eV": 81.7,
+   "state": "solid",
+   "x0_cm": 25.37545853684864
+  },
+  "G4_POLYETHYLENE": {
+   "density_g_cm3": 0.9399999999999998,
+   "elements": {
+    "C": 0.8562817122551982,
+    "H": 0.14371828774480183
+   },
+   "lambda_int_cm": 71.93284686512966,
+   "mean_excitation_eV": 57.4,
+   "state": "solid",
+   "x0_cm": 47.63169020189047
+  },
+  "G4_POLYOXYMETHYLENE": {
+   "density_g_cm3": 1.425,
+   "elements": {
+    "C": 0.4000110924324206,
+    "H": 0.0671378454783368,
+    "O": 0.5328510620892426
+   },
+   "lambda_int_cm": 54.18696463183386,
+   "mean_excitation_eV": 77.4,
+   "state": "solid",
+   "x0_cm": 26.994058898436975
+  },
+  "G4_POLYPROPYLENE": {
+   "density_g_cm3": 0.9,
+   "elements": {
+    "C": 0.8562817122551982,
+    "H": 0.14371828774480183
+   },
+   "lambda_int_cm": 75.12986228135762,
+   "mean_excitation_eV": 56.5,
+   "state": "solid",
+   "x0_cm": 49.748654210863364
+  },
+  "G4_POLYSTYRENE": {
+   "density_g_cm3": 1.06,
+   "elements": {
+    "C": 0.9225773292943783,
+    "H": 0.07742267070562171
+   },
+   "lambda_int_cm": 68.74987866600631,
+   "mean_excitation_eV": 68.7,
+   "state": "solid",
+   "x0_cm": 41.31250562655691
+  },
+  "G4_POLYTRIFLUOROCHLOROETHYLENE": {
+   "density_g_cm3": 2.1,
+   "elements": {
+    "C": 0.20624734470248418,
+    "Cl": 0.3043942892125953,
+    "F": 0.48935836608492056
+   },
+   "lambda_int_cm": 45.52315051879463,
+   "mean_excitation_eV": 120.7,
+   "state": "solid",
+   "x0_cm": 13.421177418832812
+  },
+  "G4_POLYVINYLIDENE_CHLORIDE": {
+   "density_g_cm3": 1.6999999999999997,
+   "elements": {
+    "C": 0.24779093272837832,
+    "Cl": 0.7314144572380744,
+    "H": 0.020794610033547243
+   },
+   "lambda_int_cm": 58.549073344957414,
+   "mean_excitation_eV": 134.3,
+   "state": "solid",
+   "x0_cm": 13.346691281076051
+  },
+  "G4_POLYVINYLIDENE_FLUORIDE": {
+   "density_g_cm3": 1.7599999999999998,
+   "elements": {
+    "C": 0.37513531701324954,
+    "F": 0.5933833348146902,
+    "H": 0.031481348172060275
+   },
+   "lambda_int_cm": 47.61282315255946,
+   "mean_excitation_eV": 88.8,
+   "state": "solid",
+   "x0_cm": 20.80895405388273
+  },
+  "G4_POLYVINYL_ACETATE": {
+   "density_g_cm3": 1.19,
+   "elements": {
+    "C": 0.5580589687343572,
+    "H": 0.07024844595469011,
+    "O": 0.3716925853109526
+   },
+   "lambda_int_cm": 63.73927616545551,
+   "mean_excitation_eV": 73.7,
+   "state": "solid",
+   "x0_cm": 33.55896109210525
+  },
+  "G4_POLYVINYL_ALCOHOL": {
+   "density_g_cm3": 1.3,
+   "elements": {
+    "C": 0.5452903684094166,
+    "H": 0.09152151324724009,
+    "O": 0.3631881183433433
+   },
+   "lambda_int_cm": 56.82837960288971,
+   "mean_excitation_eV": 69.7,
+   "state": "liquid",
+   "x0_cm": 30.97917003458395
+  },
+  "G4_POLYVINYL_BUTYRAL": {
+   "density_g_cm3": 1.1199999999999999,
+   "elements": {
+    "C": 0.6757292577526509,
+    "H": 0.0992375747364344,
+    "O": 0.22503316751091473
+   },
+   "lambda_int_cm": 64.61857025232312,
+   "mean_excitation_eV": 67.2,
+   "state": "solid",
+   "x0_cm": 37.24452841191446
+  },
+  "G4_POLYVINYL_CHLORIDE": {
+   "density_g_cm3": 1.3,
+   "elements": {
+    "C": 0.38435667276427204,
+    "Cl": 0.5672605209970953,
+    "H": 0.048382806238632496
+   },
+   "lambda_int_cm": 69.23012564401321,
+   "mean_excitation_eV": 108.2,
+   "state": "solid",
+   "x0_cm": 19.62597138929261
+  },
+  "G4_POLYVINYL_PYRROLIDONE": {
+   "density_g_cm3": 1.2499999999999998,
+   "elements": {
+    "C": 0.6483992502822714,
+    "H": 0.08162047783913964,
+    "N": 0.1260258350695867,
+    "O": 0.1439544368090022
+   },
+   "lambda_int_cm": 59.0516806099169,
+   "mean_excitation_eV": 67.7,
+   "state": "solid",
+   "x0_cm": 33.329543299397685
+  },
+  "G4_POTASSIUM_IODIDE": {
+   "density_g_cm3": 3.1299999999999994,
+   "elements": {
+    "I": 0.764471367131602,
+    "K": 0.23552863286839798
+   },
+   "lambda_int_cm": 50.47896727308943,
+   "mean_excitation_eV": 431.9,
+   "state": "solid",
+   "x0_cm": 3.0794662291889336
+  },
+  "G4_POTASSIUM_OXIDE": {
+   "density_g_cm3": 2.32,
+   "elements": {
+    "K": 0.8301478368205829,
+    "O": 0.16985216317941704
+   },
+   "lambda_int_cm": 48.3539578259133,
+   "mean_excitation_eV": 189.9,
+   "state": "solid",
+   "x0_cm": 8.147388973431172
+  },
+  "G4_PROPANE": {
+   "density_g_cm3": 0.00187939,
+   "elements": {
+    "C": 0.8171359204734588,
+    "H": 0.18286407952654118
+   },
+   "lambda_int_cm": 34507.94673556717,
+   "mean_excitation_eV": 47.1,
+   "state": "gas",
+   "x0_cm": 24143.434389200236
+  },
+  "G4_PYRIDINE": {
+   "density_g_cm3": 0.9818999999999999,
+   "elements": {
+    "C": 0.7592106764642262,
+    "H": 0.06371294452361985,
+    "N": 0.17707637901215387
+   },
+   "lambda_int_cm": 76.05288171269552,
+   "mean_excitation_eV": 66.2,
+   "state": "solid",
+   "x0_cm": 43.42385193265006
+  },
+  "G4_Pa": {
+   "density_g_cm3": 15.37,
+   "elements": {
+    "Pa": 1.0
+   },
+   "lambda_int_cm": 13.97292830362172,
+   "mean_excitation_eV": 878.0,
+   "state": "solid",
+   "x0_cm": 0.38606953380246434
+  },
+  "G4_Pb": {
+   "density_g_cm3": 11.35,
+   "elements": {
+    "Pb": 1.0
+   },
+   "lambda_int_cm": 18.247947030988122,
+   "mean_excitation_eV": 823.0,
+   "state": "solid",
+   "x0_cm": 0.5612532627800235
+  },
+  "G4_PbWO4": {
+   "density_g_cm3": 8.28,
+   "elements": {
+    "O": 0.14063661945907333,
+    "Pb": 0.4553657612232324,
+    "W": 0.40399761931769407
+   },
+   "lambda_int_cm": 20.739742714937144,
+   "mean_excitation_eV": 542.7414900863326,
+   "state": "solid",
+   "x0_cm": 0.8924531918881137
+  },
+  "G4_Pd": {
+   "density_g_cm3": 12.02,
+   "elements": {
+    "Pd": 1.0
+   },
+   "lambda_int_cm": 13.79848745859139,
+   "mean_excitation_eV": 470.0,
+   "state": "solid",
+   "x0_cm": 0.7657167657251924
+  },
+  "G4_Pm": {
+   "density_g_cm3": 7.22,
+   "elements": {
+    "Pm": 1.0
+   },
+   "lambda_int_cm": 25.462438755553386,
+   "mean_excitation_eV": 560.0,
+   "state": "solid",
+   "x0_cm": 1.0408459864881665
+  },
+  "G4_Po": {
+   "density_g_cm3": 9.319999999999999,
+   "elements": {
+    "Po": 1.0
+   },
+   "lambda_int_cm": 22.285469800542607,
+   "mean_excitation_eV": 830.0,
+   "state": "solid",
+   "x0_cm": 0.6610916001059747
+  },
+  "G4_Pr": {
+   "density_g_cm3": 6.709999999999999,
+   "elements": {
+    "Pr": 1.0
+   },
+   "lambda_int_cm": 27.142974744592493,
+   "mean_excitation_eV": 535.0,
+   "state": "solid",
+   "x0_cm": 1.1562026576386653
+  },
+  "G4_Pt": {
+   "density_g_cm3": 21.449999999999996,
+   "elements": {
+    "Pt": 1.0
+   },
+   "lambda_int_cm": 9.463320527837856,
+   "mean_excitation_eV": 790.0,
+   "state": "solid",
+   "x0_cm": 0.30505327062987936
+  },
+  "G4_Pu": {
+   "density_g_cm3": 19.839999999999996,
+   "elements": {
+    "Pu": 1.0
+   },
+   "lambda_int_cm": 11.024552914401854,
+   "mean_excitation_eV": 921.0,
+   "state": "solid",
+   "x0_cm": 0.29890487039572056
+  },
+  "G4_Pyrex_Glass": {
+   "density_g_cm3": 2.23,
+   "elements": {
+    "Al": 0.011643976712046577,
+    "B": 0.04006391987216026,
+    "K": 0.003320993358013284,
+    "Na": 0.028190943618112762,
+    "O": 0.5395609208781582,
+    "Si": 0.3772192455615088
+   },
+   "lambda_int_cm": 42.291063512422305,
+   "mean_excitation_eV": 134.0,
+   "state": "solid",
+   "x0_cm": 12.632537569340332
+  },
+  "G4_RUBBER_BUTYL": {
+   "density_g_cm3": 0.9199999999999998,
+   "elements": {
+    "C": 0.856289,
+    "H": 0.143711
+   },
+   "lambda_int_cm": 73.49718734245049,
+   "mean_excitation_eV": 56.5,
+   "state": "solid",
+   "x0_cm": 48.66704169438453
+  },
+  "G4_RUBBER_NATURAL": {
+   "density_g_cm3": 0.9199999999999998,
+   "elements": {
+    "C": 0.881629,
+    "H": 0.118371
+   },
+   "lambda_int_cm": 75.58160006207214,
+   "mean_excitation_eV": 59.8,
+   "state": "solid",
+   "x0_cm": 48.253226202428486
+  },
+  "G4_RUBBER_NEOPRENE": {
+   "density_g_cm3": 1.23,
+   "elements": {
+    "C": 0.542646,
+    "Cl": 0.400434,
+    "H": 0.05692
+   },
+   "lambda_int_cm": 68.44068764852273,
+   "mean_excitation_eV": 93.0,
+   "state": "solid",
+   "x0_cm": 23.645274420066034
+  },
+  "G4_Ra": {
+   "density_g_cm3": 4.999999999999999,
+   "elements": {
+    "Ra": 1.0
+   },
+   "lambda_int_cm": 42.639971017937384,
+   "mean_excitation_eV": 826.0,
+   "state": "solid",
+   "x0_cm": 1.229865874927095
+  },
+  "G4_Rb": {
+   "density_g_cm3": 1.5319999999999998,
+   "elements": {
+    "Rb": 1.0
+   },
+   "lambda_int_cm": 100.6336626650503,
+   "mean_excitation_eV": 363.0,
+   "state": "solid",
+   "x0_cm": 7.197740750649712
+  },
+  "G4_Re": {
+   "density_g_cm3": 21.02,
+   "elements": {
+    "Re": 1.0
+   },
+   "lambda_int_cm": 9.5082503276084,
+   "mean_excitation_eV": 736.0,
+   "state": "solid",
+   "x0_cm": 0.3182831922204493
+  },
+  "G4_Rh": {
+   "density_g_cm3": 12.41,
+   "elements": {
+    "Rh": 1.0
+   },
+   "lambda_int_cm": 13.216299246084816,
+   "mean_excitation_eV": 449.0,
+   "state": "solid",
+   "x0_cm": 0.7466192395498285
+  },
+  "G4_Rn": {
+   "density_g_cm3": 0.00900662,
+   "elements": {
+    "Rn": 1.0
+   },
+   "lambda_int_cm": 23530.742690003208,
+   "mean_excitation_eV": 794.0,
+   "state": "gas",
+   "x0_cm": 697.7766671691064
+  },
+  "G4_Ru": {
+   "density_g_cm3": 12.41,
+   "elements": {
+    "Ru": 1.0
+   },
+   "lambda_int_cm": 13.137002974464096,
+   "mean_excitation_eV": 441.0,
+   "state": "solid",
+   "x0_cm": 0.7640666773755735
+  },
+  "G4_S": {
+   "density_g_cm3": 2.0,
+   "elements": {
+    "S": 1.0
+   },
+   "lambda_int_cm": 55.59727792320573,
+   "mean_excitation_eV": 180.0,
+   "state": "solid",
+   "x0_cm": 9.748293136503305
+  },
+  "G4_SILICON_DIOXIDE": {
+   "density_g_cm3": 2.32,
+   "elements": {
+    "O": 0.532566158208473,
+    "Si": 0.4674338417915269
+   },
+   "lambda_int_cm": 41.3174239288693,
+   "mean_excitation_eV": 139.2,
+   "state": "solid",
+   "x0_cm": 11.657727664524243
+  },
+  "G4_SILVER_BROMIDE": {
+   "density_g_cm3": 6.472999999999998,
+   "elements": {
+    "Ag": 0.5744646322267702,
+    "Br": 0.4255353677732298
+   },
+   "lambda_int_cm": 24.63620037526182,
+   "mean_excitation_eV": 486.6,
+   "state": "solid",
+   "x0_cm": 1.5250930816126018
+  },
+  "G4_SILVER_CHLORIDE": {
+   "density_g_cm3": 5.559999999999999,
+   "elements": {
+    "Ag": 0.7526348231895847,
+    "Cl": 0.24736517681041528
+   },
+   "lambda_int_cm": 26.96993242377822,
+   "mean_excitation_eV": 398.4,
+   "state": "solid",
+   "x0_cm": 1.8592358479270896
+  },
+  "G4_SILVER_HALIDES": {
+   "density_g_cm3": 6.47,
+   "elements": {
+    "Ag": 0.573748,
+    "Br": 0.422895,
+    "I": 0.003357
+   },
+   "lambda_int_cm": 24.658357733340846,
+   "mean_excitation_eV": 487.1,
+   "state": "solid",
+   "x0_cm": 1.5245239630301843
+  },
+  "G4_SILVER_IODIDE": {
+   "density_g_cm3": 6.01,
+   "elements": {
+    "Ag": 0.45945904502670715,
+    "I": 0.5405409549732928
+   },
+   "lambda_int_cm": 28.53538551451799,
+   "mean_excitation_eV": 543.5,
+   "state": "solid",
+   "x0_cm": 1.4473505292326496
+  },
+  "G4_SKIN_ICRP": {
+   "density_g_cm3": 1.09,
+   "elements": {
+    "C": 0.204,
+    "Cl": 0.003,
+    "H": 0.1,
+    "K": 0.001,
+    "N": 0.042,
+    "Na": 0.002,
+    "O": 0.645,
+    "P": 0.001,
+    "S": 0.002
+   },
+   "lambda_int_cm": 69.00454497207129,
+   "mean_excitation_eV": 72.7,
+   "state": "solid",
+   "x0_cm": 34.304795767615914
+  },
+  "G4_SODIUM_CARBONATE": {
+   "density_g_cm3": 2.532,
+   "elements": {
+    "C": 0.11332111990721931,
+    "Na": 0.43381684519879377,
+    "O": 0.45286203489398685
+   },
+   "lambda_int_cm": 36.20776425131565,
+   "mean_excitation_eV": 125.00000000000001,
+   "state": "solid",
+   "x0_cm": 12.529300120330484
+  },
+  "G4_SODIUM_IODIDE": {
+   "density_g_cm3": 3.6669999999999994,
+   "elements": {
+    "I": 0.846626077929841,
+    "Na": 0.153373922070159
+   },
+   "lambda_int_cm": 42.91369353704018,
+   "mean_excitation_eV": 452.0,
+   "state": "solid",
+   "x0_cm": 2.588221276948291
+  },
+  "G4_SODIUM_MONOXIDE": {
+   "density_g_cm3": 2.2699999999999996,
+   "elements": {
+    "Na": 0.7418578407795355,
+    "O": 0.25814215922046446
+   },
+   "lambda_int_cm": 42.43476691917607,
+   "mean_excitation_eV": 148.8,
+   "state": "solid",
+   "x0_cm": 12.848469609948722
+  },
+  "G4_SODIUM_NITRATE": {
+   "density_g_cm3": 2.261,
+   "elements": {
+    "N": 0.16479571474887064,
+    "Na": 0.2704849729265176,
+    "O": 0.5647193123246118
+   },
+   "lambda_int_cm": 39.93750532681347,
+   "mean_excitation_eV": 114.6,
+   "state": "solid",
+   "x0_cm": 14.461232418645391
+  },
+  "G4_STAINLESS-STEEL": {
+   "density_g_cm3": 8.0,
+   "elements": {
+    "Cr": 0.169,
+    "Fe": 0.7462,
+    "Ni": 0.0848
+   },
+   "lambda_int_cm": 16.678061322977854,
+   "mean_excitation_eV": 282.97730669887414,
+   "state": "solid",
+   "x0_cm": 1.738064705356809
+  },
+  "G4_STILBENE": {
+   "density_g_cm3": 0.9707,
+   "elements": {
+    "C": 0.9328955095571203,
+    "H": 0.0671044904428797
+   },
+   "lambda_int_cm": 75.99429439100264,
+   "mean_excitation_eV": 67.7,
+   "state": "solid",
+   "x0_cm": 44.95951417812605
+  },
+  "G4_SUCROSE": {
+   "density_g_cm3": 1.5804999999999998,
+   "elements": {
+    "C": 0.42106389811984324,
+    "H": 0.06478206856763045,
+    "O": 0.5141540333125264
+   },
+   "lambda_int_cm": 48.91859976915796,
+   "mean_excitation_eV": 77.5,
+   "state": "solid",
+   "x0_cm": 24.423116224468593
+  },
+  "G4_Sb": {
+   "density_g_cm3": 6.690999999999999,
+   "elements": {
+    "Sb": 1.0
+   },
+   "lambda_int_cm": 25.92656760216433,
+   "mean_excitation_eV": 487.0,
+   "state": "solid",
+   "x0_cm": 1.3040127627584577
+  },
+  "G4_Sc": {
+   "density_g_cm3": 2.9889999999999994,
+   "elements": {
+    "Sc": 1.0
+   },
+   "lambda_int_cm": 41.63619779320806,
+   "mean_excitation_eV": 216.0,
+   "state": "solid",
+   "x0_cm": 5.5354470593713785
+  },
+  "G4_Se": {
+   "density_g_cm3": 4.5,
+   "elements": {
+    "Se": 1.0
+   },
+   "lambda_int_cm": 33.36748417889206,
+   "mean_excitation_eV": 348.0,
+   "state": "solid",
+   "x0_cm": 2.646251765154023
+  },
+  "G4_Si": {
+   "density_g_cm3": 2.3299999999999996,
+   "elements": {
+    "Si": 1.0
+   },
+   "lambda_int_cm": 45.66030737006614,
+   "mean_excitation_eV": 173.0,
+   "state": "solid",
+   "x0_cm": 9.366070292178723
+  },
+  "G4_Sm": {
+   "density_g_cm3": 7.459999999999998,
+   "elements": {
+    "Sm": 1.0
+   },
+   "lambda_int_cm": 24.948598222363678,
+   "mean_excitation_eV": 574.0,
+   "state": "solid",
+   "x0_cm": 1.0152448223024158
+  },
+  "G4_Sn": {
+   "density_g_cm3": 7.31,
+   "elements": {
+    "Sn": 1.0
+   },
+   "lambda_int_cm": 23.531337842129634,
+   "mean_excitation_eV": 488.0,
+   "state": "solid",
+   "x0_cm": 1.2063713057612557
+  },
+  "G4_Sr": {
+   "density_g_cm3": 2.5399999999999996,
+   "elements": {
+    "Sr": 1.0
+   },
+   "lambda_int_cm": 61.20166347888194,
+   "mean_excitation_eV": 366.0,
+   "state": "solid",
+   "x0_cm": 4.236998971266013
+  },
+  "G4_TEFLON": {
+   "density_g_cm3": 2.2,
+   "elements": {
+    "C": 0.2401785260671943,
+    "F": 0.7598214739328056
+   },
+   "lambda_int_cm": 40.831056133057125,
+   "mean_excitation_eV": 99.1,
+   "state": "solid",
+   "x0_cm": 15.83850142616239
+  },
+  "G4_TERPHENYL": {
+   "density_g_cm3": 1.2399999999999998,
+   "elements": {
+    "C": 0.9387281832982871,
+    "H": 0.061271816701712854
+   },
+   "lambda_int_cm": 59.90490679349252,
+   "mean_excitation_eV": 71.7,
+   "state": "solid",
+   "x0_cm": 35.12773400028616
+  },
+  "G4_TESTIS_ICRP": {
+   "density_g_cm3": 1.0399999999999998,
+   "elements": {
+    "C": 0.099,
+    "Cl": 0.002,
+    "H": 0.106,
+    "K": 0.002,
+    "N": 0.02,
+    "Na": 0.002,
+    "O": 0.766,
+    "P": 0.001,
+    "S": 0.002
+   },
+   "lambda_int_cm": 72.47255137996368,
+   "mean_excitation_eV": 75.0,
+   "state": "solid",
+   "x0_cm": 35.16922764220788
+  },
+  "G4_TETRACHLOROETHYLENE": {
+   "density_g_cm3": 1.6250000000000002,
+   "elements": {
+    "C": 0.14485447081262098,
+    "Cl": 0.8551455291873791
+   },
+   "lambda_int_cm": 66.5667034183158,
+   "mean_excitation_eV": 159.2,
+   "state": "solid",
+   "x0_cm": 12.887363466331788
+  },
+  "G4_THALLIUM_CHLORIDE": {
+   "density_g_cm3": 7.003999999999999,
+   "elements": {
+    "Cl": 0.14782037258189262,
+    "Tl": 0.8521796274181074
+   },
+   "lambda_int_cm": 26.346711416740312,
+   "mean_excitation_eV": 690.3,
+   "state": "solid",
+   "x0_cm": 1.016671398613373
+  },
+  "G4_THYMINE": {
+   "density_g_cm3": 1.48,
+   "elements": {
+    "C": 0.47618702817420594,
+    "H": 0.047953926860289875,
+    "N": 0.2221293174493973,
+    "O": 0.2537297275161068
+   },
+   "lambda_int_cm": 52.70137190345711,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 26.842976840966077
+  },
+  "G4_TISSUE-METHANE": {
+   "density_g_cm3": 0.0010640899999999997,
+   "elements": {
+    "C": 0.456179,
+    "H": 0.101869,
+    "N": 0.035172,
+    "O": 0.40678
+   },
+   "lambda_int_cm": 68943.17759816036,
+   "mean_excitation_eV": 61.2,
+   "state": "gas",
+   "x0_cm": 37431.026090517356
+  },
+  "G4_TISSUE-PROPANE": {
+   "density_g_cm3": 0.00182628,
+   "elements": {
+    "C": 0.56894,
+    "H": 0.102672,
+    "N": 0.035022,
+    "O": 0.293366
+   },
+   "lambda_int_cm": 39755.88709306811,
+   "mean_excitation_eV": 59.5,
+   "state": "gas",
+   "x0_cm": 22400.67779762632
+  },
+  "G4_TISSUE_SOFT_ICRP": {
+   "density_g_cm3": 1.0299999999999998,
+   "elements": {
+    "C": 0.256,
+    "Cl": 0.002,
+    "H": 0.105,
+    "K": 0.002,
+    "N": 0.027,
+    "Na": 0.001,
+    "O": 0.602,
+    "P": 0.002,
+    "S": 0.003
+   },
+   "lambda_int_cm": 72.29548588270187,
+   "mean_excitation_eV": 72.3,
+   "state": "solid",
+   "x0_cm": 36.69459201819622
+  },
+  "G4_TISSUE_SOFT_ICRU-4": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "C": 0.111,
+    "H": 0.101,
+    "N": 0.026,
+    "O": 0.762
+   },
+   "lambda_int_cm": 75.64967252905869,
+   "mean_excitation_eV": 74.9,
+   "state": "solid",
+   "x0_cm": 36.84314527973154
+  },
+  "G4_TITANIUM_DIOXIDE": {
+   "density_g_cm3": 4.26,
+   "elements": {
+    "O": 0.400658376425574,
+    "Ti": 0.599341623574426
+   },
+   "lambda_int_cm": 25.352313812044553,
+   "mean_excitation_eV": 179.5,
+   "state": "solid",
+   "x0_cm": 4.812006636316157
+  },
+  "G4_TOLUENE": {
+   "density_g_cm3": 0.8668999999999999,
+   "elements": {
+    "C": 0.9124848981807072,
+    "H": 0.0875151018192928
+   },
+   "lambda_int_cm": 83.08025853905947,
+   "mean_excitation_eV": 62.50000000000001,
+   "state": "solid",
+   "x0_cm": 50.68409120086918
+  },
+  "G4_TRICHLOROETHYLENE": {
+   "density_g_cm3": 1.4599999999999997,
+   "elements": {
+    "C": 0.18282971917580113,
+    "Cl": 0.8094987476673112,
+    "H": 0.007671533156887641
+   },
+   "lambda_int_cm": 71.79127930095899,
+   "mean_excitation_eV": 148.1,
+   "state": "solid",
+   "x0_cm": 14.763267727570758
+  },
+  "G4_TRIETHYL_PHOSPHATE": {
+   "density_g_cm3": 1.07,
+   "elements": {
+    "C": 0.39562164814639006,
+    "H": 0.08300140165995712,
+    "O": 0.35133594940814494,
+    "P": 0.17004100078550796
+   },
+   "lambda_int_cm": 72.7982710675216,
+   "mean_excitation_eV": 81.2,
+   "state": "solid",
+   "x0_cm": 32.380200555827756
+  },
+  "G4_TUNGSTEN_HEXAFLUORIDE": {
+   "density_g_cm3": 2.3999999999999995,
+   "elements": {
+    "F": 0.3827338773961872,
+    "W": 0.6172661226038128
+   },
+   "lambda_int_cm": 57.87200275678923,
+   "mean_excitation_eV": 354.4,
+   "state": "solid",
+   "x0_cm": 4.04952755128654
+  },
+  "G4_Ta": {
+   "density_g_cm3": 16.654,
+   "elements": {
+    "Ta": 1.0
+   },
+   "lambda_int_cm": 11.886865586816377,
+   "mean_excitation_eV": 718.0,
+   "state": "solid",
+   "x0_cm": 0.4093920369554446
+  },
+  "G4_Tb": {
+   "density_g_cm3": 8.228999999999997,
+   "elements": {
+    "Tb": 1.0
+   },
+   "lambda_int_cm": 23.038370428016066,
+   "mean_excitation_eV": 614.0,
+   "state": "solid",
+   "x0_cm": 0.8939773235020458
+  },
+  "G4_Tc": {
+   "density_g_cm3": 11.5,
+   "elements": {
+    "Tc": 1.0
+   },
+   "lambda_int_cm": 14.027333281365348,
+   "mean_excitation_eV": 428.0,
+   "state": "solid",
+   "x0_cm": 0.8331486452877929
+  },
+  "G4_Te": {
+   "density_g_cm3": 6.239999999999999,
+   "elements": {
+    "Te": 1.0
+   },
+   "lambda_int_cm": 28.238193765841874,
+   "mean_excitation_eV": 485.0,
+   "state": "solid",
+   "x0_cm": 1.4145736790286594
+  },
+  "G4_Th": {
+   "density_g_cm3": 11.72,
+   "elements": {
+    "Th": 1.0
+   },
+   "lambda_int_cm": 18.351018456834396,
+   "mean_excitation_eV": 847.0,
+   "state": "solid",
+   "x0_cm": 0.5182303174086902
+  },
+  "G4_Ti": {
+   "density_g_cm3": 4.539999999999999,
+   "elements": {
+    "Ti": 1.0
+   },
+   "lambda_int_cm": 27.991324003007048,
+   "mean_excitation_eV": 233.0,
+   "state": "solid",
+   "x0_cm": 3.56019769306413
+  },
+  "G4_Tl": {
+   "density_g_cm3": 11.72,
+   "elements": {
+    "Tl": 1.0
+   },
+   "lambda_int_cm": 17.590924884530814,
+   "mean_excitation_eV": 810.0,
+   "state": "solid",
+   "x0_cm": 0.5476649213483042
+  },
+  "G4_Tm": {
+   "density_g_cm3": 9.321,
+   "elements": {
+    "Tm": 1.0
+   },
+   "lambda_int_cm": 20.757637640512268,
+   "mean_excitation_eV": 674.0,
+   "state": "solid",
+   "x0_cm": 0.7544283052704992
+  },
+  "G4_U": {
+   "density_g_cm3": 18.95,
+   "elements": {
+    "U": 1.0
+   },
+   "lambda_int_cm": 11.446399532570826,
+   "mean_excitation_eV": 890.0,
+   "state": "solid",
+   "x0_cm": 0.3166296192921087
+  },
+  "G4_URACIL": {
+   "density_g_cm3": 1.32,
+   "elements": {
+    "C": 0.4286218190364861,
+    "H": 0.03596993433372963,
+    "N": 0.24992667395714627,
+    "O": 0.28548157267263796
+   },
+   "lambda_int_cm": 60.24692238927163,
+   "mean_excitation_eV": 72.0,
+   "state": "solid",
+   "x0_cm": 29.678096459786502
+  },
+  "G4_URANIUM_DICARBIDE": {
+   "density_g_cm3": 11.279999999999998,
+   "elements": {
+    "C": 0.09166730621522017,
+    "U": 0.9083326937847799
+   },
+   "lambda_int_cm": 16.628813760183423,
+   "mean_excitation_eV": 752.0,
+   "state": "solid",
+   "x0_cm": 0.5774187445040002
+  },
+  "G4_URANIUM_MONOCARBIDE": {
+   "density_g_cm3": 13.63,
+   "elements": {
+    "C": 0.04803528573071668,
+    "U": 0.9519647142692832
+   },
+   "lambda_int_cm": 14.708646281405532,
+   "mean_excitation_eV": 862.0,
+   "state": "solid",
+   "x0_cm": 0.4591719671276149
+  },
+  "G4_URANIUM_OXIDE": {
+   "density_g_cm3": 10.96,
+   "elements": {
+    "O": 0.11850175353047106,
+    "U": 0.881498246469529
+   },
+   "lambda_int_cm": 16.87283190031661,
+   "mean_excitation_eV": 720.6,
+   "state": "solid",
+   "x0_cm": 0.6067585858967537
+  },
+  "G4_UREA": {
+   "density_g_cm3": 1.3229999999999997,
+   "elements": {
+    "C": 0.19999418596544297,
+    "H": 0.06713403207028366,
+    "N": 0.46646138380421825,
+    "O": 0.2664103981600551
+   },
+   "lambda_int_cm": 58.30955507705251,
+   "mean_excitation_eV": 72.8,
+   "state": "solid",
+   "x0_cm": 29.28642840390583
+  },
+  "G4_V": {
+   "density_g_cm3": 6.109999999999999,
+   "elements": {
+    "V": 1.0
+   },
+   "lambda_int_cm": 21.234928416205065,
+   "mean_excitation_eV": 245.0,
+   "state": "solid",
+   "x0_cm": 2.592854073195487
+  },
+  "G4_VALINE": {
+   "density_g_cm3": 1.23,
+   "elements": {
+    "C": 0.5126370903856569,
+    "H": 0.09464508723154996,
+    "N": 0.11956617909481636,
+    "O": 0.2731516432879769
+   },
+   "lambda_int_cm": 59.717724578825404,
+   "mean_excitation_eV": 67.7,
+   "state": "solid",
+   "x0_cm": 33.004690825209835
+  },
+  "G4_VITON": {
+   "density_g_cm3": 1.8,
+   "elements": {
+    "C": 0.280555,
+    "F": 0.710028,
+    "H": 0.009417
+   },
+   "lambda_int_cm": 48.85305891725386,
+   "mean_excitation_eV": 98.6,
+   "state": "solid",
+   "x0_cm": 19.64363669793702
+  },
+  "G4_W": {
+   "density_g_cm3": 19.3,
+   "elements": {
+    "W": 1.0
+   },
+   "lambda_int_cm": 10.311583789300657,
+   "mean_excitation_eV": 727.0,
+   "state": "solid",
+   "x0_cm": 0.3504180177249157
+  },
+  "G4_WATER": {
+   "density_g_cm3": 1.0,
+   "elements": {
+    "H": 0.11189847784106703,
+    "O": 0.8881015221589329
+   },
+   "lambda_int_cm": 75.37478941212066,
+   "mean_excitation_eV": 78.0,
+   "state": "liquid",
+   "x0_cm": 36.08297746402232
+  },
+  "G4_WATER_VAPOR": {
+   "density_g_cm3": 0.0007561819999999999,
+   "elements": {
+    "H": 0.11189847784106703,
+    "O": 0.8881015221589329
+   },
+   "lambda_int_cm": 99678.10581595523,
+   "mean_excitation_eV": 71.6,
+   "state": "gas",
+   "x0_cm": 47717.31866669971
+  },
+  "G4_XYLENE": {
+   "density_g_cm3": 0.8699999999999999,
+   "elements": {
+    "C": 0.9050593022132982,
+    "H": 0.09494069778670168
+   },
+   "lambda_int_cm": 82.0777032084963,
+   "mean_excitation_eV": 61.8,
+   "state": "solid",
+   "x0_cm": 50.62835082792144
+  },
+  "G4_Xe": {
+   "density_g_cm3": 0.005485359999999999,
+   "elements": {
+    "Xe": 1.0
+   },
+   "lambda_int_cm": 32429.69467492947,
+   "mean_excitation_eV": 482.0,
+   "state": "gas",
+   "x0_cm": 1546.2047849965525
+  },
+  "G4_Y": {
+   "density_g_cm3": 4.468999999999999,
+   "elements": {
+    "Y": 1.0
+   },
+   "lambda_int_cm": 34.95433863045739,
+   "mean_excitation_eV": 379.0,
+   "state": "solid",
+   "x0_cm": 2.329426357321979
+  },
+  "G4_Yb": {
+   "density_g_cm3": 6.7299999999999995,
+   "elements": {
+    "Yb": 1.0
+   },
+   "lambda_int_cm": 28.98009962686683,
+   "mean_excitation_eV": 684.0,
+   "state": "solid",
+   "x0_cm": 1.0433231210517413
+  },
+  "G4_Zn": {
+   "density_g_cm3": 7.132999999999999,
+   "elements": {
+    "Zn": 1.0
+   },
+   "lambda_int_cm": 19.768719000204253,
+   "mean_excitation_eV": 330.0,
+   "state": "solid",
+   "x0_cm": 1.7428596191062589
+  },
+  "G4_Zr": {
+   "density_g_cm3": 6.505999999999999,
+   "elements": {
+    "Zr": 1.0
+   },
+   "lambda_int_cm": 24.217155975213878,
+   "mean_excitation_eV": 393.0,
+   "state": "solid",
+   "x0_cm": 1.5670742707133407
+  },
+  "G4_lAr": {
+   "density_g_cm3": 1.396,
+   "elements": {
+    "Ar": 1.0
+   },
+   "lambda_int_cm": 85.7063953866567,
+   "mean_excitation_eV": 188.0,
+   "state": "liquid",
+   "x0_cm": 14.00343868497192
+  },
+  "G4_lBr": {
+   "density_g_cm3": 3.1028000000000002,
+   "elements": {
+    "Br": 1.0
+   },
+   "lambda_int_cm": 48.58508003047417,
+   "mean_excitation_eV": 343.0,
+   "state": "liquid",
+   "x0_cm": 3.6812743698946555
+  },
+  "G4_lH2": {
+   "density_g_cm3": 0.0708,
+   "elements": {
+    "H": 1.0
+   },
+   "lambda_int_cm": 494.3503221504026,
+   "mean_excitation_eV": 21.8,
+   "state": "liquid",
+   "x0_cm": 890.4450429698921
+  },
+  "G4_lKr": {
+   "density_g_cm3": 2.4179999999999997,
+   "elements": {
+    "Kr": 1.0
+   },
+   "lambda_int_cm": 63.34202497924643,
+   "mean_excitation_eV": 352.0,
+   "state": "liquid",
+   "x0_cm": 4.703124903600525
+  },
+  "G4_lN2": {
+   "density_g_cm3": 0.807,
+   "elements": {
+    "N": 1.0
+   },
+   "lambda_int_cm": 104.54594666109645,
+   "mean_excitation_eV": 82.0,
+   "state": "liquid",
+   "x0_cm": 47.07326423987665
+  },
+  "G4_lO2": {
+   "density_g_cm3": 1.141,
+   "elements": {
+    "O": 1.0
+   },
+   "lambda_int_cm": 77.29479448296863,
+   "mean_excitation_eV": 95.0,
+   "state": "liquid",
+   "x0_cm": 30.007128119197926
+  },
+  "G4_lPROPANE": {
+   "density_g_cm3": 0.43000000000000005,
+   "elements": {
+    "C": 0.8171359204734588,
+    "H": 0.18286407952654118
+   },
+   "lambda_int_cm": 150.8230000357153,
+   "mean_excitation_eV": 52.0,
+   "state": "liquid",
+   "x0_cm": 105.52309106213724
+  },
+  "G4_lXe": {
+   "density_g_cm3": 2.9529999999999994,
+   "elements": {
+    "Xe": 1.0
+   },
+   "lambda_int_cm": 60.23994242535427,
+   "mean_excitation_eV": 482.0,
+   "state": "liquid",
+   "x0_cm": 2.872160473900674
+  }
+ }
+}

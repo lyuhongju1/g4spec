@@ -1,0 +1,83 @@
+{
+ "spec_version": 1,
+ "name": "pb_long",
+ "description": "",
+ "materials": {},
+ "world": {
+  "material": "G4_Galactic",
+  "size": [
+   "1000.0 mm",
+   "1000.0 mm",
+   "1000.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "slice",
+   "shape": {
+    "type": "box",
+    "size": [
+     "400.0 mm",
+     "400.0 mm",
+     "2.806 mm"
+    ]
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "1.403 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     80
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "2.806 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "e-",
+  "energy": "1000.0 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-50.0 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": "0.7 mm"
+ },
+ "run": {
+  "events": 1000,
+  "seed": 12
+ }
+}

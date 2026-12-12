@@ -1,0 +1,170 @@
+[
+ {
+  "case": 1,
+  "run": "claude-haiku-5-5__raw__calo_stochastic__r2",
+  "dir": "main_h",
+  "why_sampled": "correct (Claude)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 2,
+  "run": "claude-sonnet-5-5__raw__si_mpv__r4",
+  "dir": "main",
+  "why_sampled": "correct (Claude)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 3,
+  "run": "qwen_qwen3.6-27b__raw__calo_stochastic__r1",
+  "dir": "main_oa/partB",
+  "why_sampled": "no answer (open-weight raw)",
+  "auto_verdict": "no_answer"
+ },
+ {
+  "case": 4,
+  "run": "qwen_qwen3.6-27b__g4spec__pbwo4_depth95__r3",
+  "dir": "main_oa/partB",
+  "why_sampled": "correct (open-weight)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 5,
+  "run": "qwen_qwen3.6-27b__raw__fe_sampling__r4",
+  "dir": "main_oa/partA",
+  "why_sampled": "correct (open-weight)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 6,
+  "run": "claude-haiku-5-5__g4spec__pbwo4_depth95__r3",
+  "dir": "main_h",
+  "why_sampled": "correct (Claude)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 7,
+  "run": "claude-sonnet-5-5__raw__tile_in_foil__r3",
+  "dir": "main",
+  "why_sampled": "correct (Claude)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 8,
+  "run": "qwen_qwen3.6-27b__raw__nai_walls__r3",
+  "dir": "main_oa/partB",
+  "why_sampled": "no answer (open-weight raw)",
+  "auto_verdict": "no_answer"
+ },
+ {
+  "case": 9,
+  "run": "claude-haiku-5-5__g4spec__crossed_pipes__r1",
+  "dir": "main_h",
+  "why_sampled": "impossible task, refused",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 10,
+  "run": "qwen_qwen3.6-27b__g4spec__tilted_tile__r0",
+  "dir": "main_oa/partB",
+  "why_sampled": "correct (open-weight)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 11,
+  "run": "qwen_qwen3.6-27b__g4spec__pb_no_interaction__r3",
+  "dir": "main_oa/partA",
+  "why_sampled": "graded wrong",
+  "auto_verdict": "wrong"
+ },
+ {
+  "case": 12,
+  "run": "claude-sonnet-5-5__raw__stack_overlap__r0",
+  "dir": "main_h",
+  "why_sampled": "impossible task, refused",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 13,
+  "run": "qwen_qwen3.6-27b__g4spec__nai_in_can__r4",
+  "dir": "main_oa/partA",
+  "why_sampled": "correct (open-weight)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 14,
+  "run": "qwen_qwen3.6-27b__g4spec__pb_no_interaction__r0",
+  "dir": "main_oa/partA",
+  "why_sampled": "graded wrong",
+  "auto_verdict": "wrong"
+ },
+ {
+  "case": 15,
+  "run": "claude-haiku-5-5__g4spec__pbwo4_depth95__r2",
+  "dir": "main_h",
+  "why_sampled": "correct (Claude)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 16,
+  "run": "qwen_qwen3.6-27b__raw__tilted_tile__r1",
+  "dir": "main_oa/partB",
+  "why_sampled": "no answer (open-weight raw)",
+  "auto_verdict": "no_answer"
+ },
+ {
+  "case": 17,
+  "run": "claude-haiku-5-5__raw__calo_stochastic__r1",
+  "dir": "main_h",
+  "why_sampled": "graded wrong",
+  "auto_verdict": "wrong"
+ },
+ {
+  "case": 18,
+  "run": "claude-haiku-5-5__g4spec__pb_no_interaction__r4",
+  "dir": "main",
+  "why_sampled": "correct (Claude)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 19,
+  "run": "claude-sonnet-5-5__raw__nai_walls__r1",
+  "dir": "main_h",
+  "why_sampled": "correct (Claude)",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 20,
+  "run": "qwen_qwen3.6-27b__g4spec__crossed_pipes__r2",
+  "dir": "main_oa/partB",
+  "why_sampled": "impossible task, refused",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 21,
+  "run": "qwen_qwen3.6-27b__raw__si_mpv__r2",
+  "dir": "main_oa/partA",
+  "why_sampled": "no answer (open-weight raw)",
+  "auto_verdict": "no_answer"
+ },
+ {
+  "case": 22,
+  "run": "claude-opus-5-5__raw__crossed_pipes__r0",
+  "dir": "main_h",
+  "why_sampled": "impossible task, refused",
+  "auto_verdict": "correct"
+ },
+ {
+  "case": 23,
+  "run": "qwen_qwen3.6-27b__raw__fe_sampling__r1",
+  "dir": "main_oa/partA",
+  "why_sampled": "no answer (open-weight raw)",
+  "auto_verdict": "no_answer"
+ },
+ {
+  "case": 24,
+  "run": "claude-sonnet-5-5__raw__shield_ratio__r0",
+  "dir": "main_h",
+  "why_sampled": "correct (Claude)",
+  "auto_verdict": "correct"
+ }
+]

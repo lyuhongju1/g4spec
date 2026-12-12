@@ -1,0 +1,156 @@
+{
+ "ok": false,
+ "n_errors": 1,
+ "n_warnings": 0,
+ "issues": [
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "path": "volumes[1].parent",
+   "message": "'sensor' copy 0 lies inside 'plane' copy 0, but both have parent 'world', so they overlap (6 overlapping pairs in total).",
+   "hint": "In Geant4 a volume placed inside another must be its daughter. Set parent: plane on 'sensor' and give its position relative to the centre of 'plane'.",
+   "data": {
+    "volumes": [
+     "plane",
+     "sensor"
+    ],
+    "copies": [
+     0,
+     0
+    ],
+    "overlap_mm": 0.5,
+    "pairs": 6,
+    "parent": "world"
+   }
+  }
+ ],
+ "summary": {
+  "name": "silicon_telescope",
+  "spec_hash": "476844d1378fc9b6a7bb0c8f6b5dfefbdc3419cae18b52b363416530d34f740a",
+  "geometry_hash": "712aa9820556649df97d0cc6d8be57becf27c8b4aa12d24b5c299be166520c21",
+  "world": {
+   "size_mm": [
+    200.0,
+    200.0,
+    600.0
+   ],
+   "material": "G4_AIR"
+  },
+  "volumes": [
+   {
+    "name": "plane",
+    "shape": "box",
+    "material": "G4_AIR",
+    "parent": "world",
+    "copies": 6,
+    "instances": 6,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -20.0,
+      -20.0,
+      -125.5
+     ],
+     "max": [
+      20.0,
+      20.0,
+      125.5
+     ]
+    },
+    "volume_cm3": 1.6,
+    "mass_kg": 1.04094e-05
+   },
+   {
+    "name": "sensor",
+    "shape": "box",
+    "material": "G4_Si",
+    "parent": "world",
+    "copies": 6,
+    "instances": 6,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -10.0,
+      -10.0,
+      -125.3
+     ],
+     "max": [
+      10.0,
+      10.0,
+      125.0
+     ]
+    },
+    "volume_cm3": 0.12,
+    "mass_kg": 0.0016776,
+    "scoring": {
+     "index_volume": "sensor",
+     "n_index": 6,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      6
+     ]
+    }
+   },
+   {
+    "name": "backing",
+    "shape": "box",
+    "material": "G4_KAPTON",
+    "parent": "plane",
+    "copies": 1,
+    "instances": 6,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -20.0,
+      -20.0,
+      -125.0
+     ],
+     "max": [
+      20.0,
+      20.0,
+      125.1
+     ]
+    },
+    "volume_cm3": 0.16,
+    "mass_kg": 0.0013632
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_AIR",
+    "density_g_cm3": 0.00120479,
+    "x0_cm": 30392.1,
+    "lambda_int_cm": 71009.5,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Si",
+    "density_g_cm3": 2.33,
+    "x0_cm": 9.36607,
+    "lambda_int_cm": 45.6603,
+    "state": "solid",
+    "source": "nist"
+   },
+   {
+    "name": "G4_KAPTON",
+    "density_g_cm3": 1.42,
+    "x0_cm": 28.5748,
+    "lambda_int_cm": 55.8169,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 0.00305121,
+  "n_placements": 18,
+  "source": {
+   "particle": "pi-",
+   "energy_MeV": 10000.0
+  },
+  "physics_list": "FTFP_BERT_EMZ",
+  "events": 3000,
+  "seed": 23
+ }
+}

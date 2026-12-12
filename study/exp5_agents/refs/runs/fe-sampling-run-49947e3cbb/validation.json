@@ -1,0 +1,748 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "fe_sampling",
+  "spec_hash": "c73b92188ae910e92cc985aafef6a49258ee551a7f9b5f9c81206d5f029cb56b",
+  "geometry_hash": "52adb6aac35e39da05729d780b5dba482e5ef1a300fae6607acd3dd9c1ffe9bf",
+  "world": {
+   "size_mm": [
+    2000.0,
+    2000.0,
+    3000.0
+   ],
+   "material": "G4_AIR"
+  },
+  "volumes": [
+   {
+    "name": "iron",
+    "shape": "box",
+    "material": "G4_Fe",
+    "parent": "world",
+    "copies": 40,
+    "instances": 40,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -150.0,
+      -150.0,
+      0.0
+     ],
+     "max": [
+      150.0,
+      150.0,
+      995.0
+     ]
+    },
+    "volume_cm3": 1800.0,
+    "mass_kg": 566.928
+   },
+   {
+    "name": "scint",
+    "shape": "box",
+    "material": "G4_POLYSTYRENE",
+    "parent": "world",
+    "copies": 40,
+    "instances": 40,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -150.0,
+      -150.0,
+      20.0
+     ],
+     "max": [
+      150.0,
+      150.0,
+      1000.0
+     ]
+    },
+    "volume_cm3": 450.0,
+    "mass_kg": 19.08,
+    "scoring": {
+     "index_volume": "scint",
+     "n_index": 40,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      40
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_AIR",
+    "density_g_cm3": 0.00120479,
+    "x0_cm": 30392.1,
+    "lambda_int_cm": 71009.5,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Fe",
+    "density_g_cm3": 7.874,
+    "x0_cm": 1.75749,
+    "lambda_int_cm": 16.9903,
+    "state": "solid",
+    "source": "nist"
+   },
+   {
+    "name": "G4_POLYSTYRENE",
+    "density_g_cm3": 1.06,
+    "x0_cm": 41.3125,
+    "lambda_int_cm": 68.7499,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 586.008,
+  "n_placements": 80,
+  "source": {
+   "particle": "e-",
+   "energy_MeV": 2000.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 10000,
+  "seed": 501,
+  "beam_axis": {
+   "path_mm": 1600.0,
+   "total_x0": 46.0055,
+   "total_lambda_int": 5.00032,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_AIR",
+     "length_mm": 600.0,
+     "x0": 0.0019742,
+     "lambda_int": 0.000844957,
+     "crossings": 2
+    },
+    {
+     "volume": "iron",
+     "material": "G4_Fe",
+     "length_mm": 800.0,
+     "x0": 45.5194,
+     "lambda_int": 4.70857,
+     "crossings": 40
+    },
+    {
+     "volume": "scint",
+     "material": "G4_POLYSTYRENE",
+     "length_mm": 200.0,
+     "x0": 0.484115,
+     "lambda_int": 0.29091,
+     "crossings": 40
+    }
+   ],
+   "first_sensitive_at_mm": 120.0,
+   "n_segments": 82,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 0.0,
+     "to_mm": 100.0,
+     "length_mm": 100.0,
+     "x0": 0.000329033,
+     "lambda_int": 0.000140826
+    },
+    {
+     "volume": "iron",
+     "copy": 0,
+     "material": "G4_Fe",
+     "from_mm": 100.0,
+     "to_mm": 120.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 0,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 120.0,
+     "to_mm": 125.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 1,
+     "material": "G4_Fe",
+     "from_mm": 125.0,
+     "to_mm": 145.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 1,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 145.0,
+     "to_mm": 150.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 2,
+     "material": "G4_Fe",
+     "from_mm": 150.0,
+     "to_mm": 170.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 2,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 170.0,
+     "to_mm": 175.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 3,
+     "material": "G4_Fe",
+     "from_mm": 175.0,
+     "to_mm": 195.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 3,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 195.0,
+     "to_mm": 200.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 4,
+     "material": "G4_Fe",
+     "from_mm": 200.0,
+     "to_mm": 220.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 4,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 220.0,
+     "to_mm": 225.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 5,
+     "material": "G4_Fe",
+     "from_mm": 225.0,
+     "to_mm": 245.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 5,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 245.0,
+     "to_mm": 250.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 6,
+     "material": "G4_Fe",
+     "from_mm": 250.0,
+     "to_mm": 270.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 6,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 270.0,
+     "to_mm": 275.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 7,
+     "material": "G4_Fe",
+     "from_mm": 275.0,
+     "to_mm": 295.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 7,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 295.0,
+     "to_mm": 300.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 8,
+     "material": "G4_Fe",
+     "from_mm": 300.0,
+     "to_mm": 320.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 8,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 320.0,
+     "to_mm": 325.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 9,
+     "material": "G4_Fe",
+     "from_mm": 325.0,
+     "to_mm": 345.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 9,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 345.0,
+     "to_mm": 350.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 10,
+     "material": "G4_Fe",
+     "from_mm": 350.0,
+     "to_mm": 370.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 10,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 370.0,
+     "to_mm": 375.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 11,
+     "material": "G4_Fe",
+     "from_mm": 375.0,
+     "to_mm": 395.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 11,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 395.0,
+     "to_mm": 400.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 12,
+     "material": "G4_Fe",
+     "from_mm": 400.0,
+     "to_mm": 420.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 12,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 420.0,
+     "to_mm": 425.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 13,
+     "material": "G4_Fe",
+     "from_mm": 425.0,
+     "to_mm": 445.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 13,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 445.0,
+     "to_mm": 450.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 14,
+     "material": "G4_Fe",
+     "from_mm": 450.0,
+     "to_mm": 470.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 14,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 470.0,
+     "to_mm": 475.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 15,
+     "material": "G4_Fe",
+     "from_mm": 475.0,
+     "to_mm": 495.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 15,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 495.0,
+     "to_mm": 500.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 16,
+     "material": "G4_Fe",
+     "from_mm": 500.0,
+     "to_mm": 520.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 16,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 520.0,
+     "to_mm": 525.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 17,
+     "material": "G4_Fe",
+     "from_mm": 525.0,
+     "to_mm": 545.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 17,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 545.0,
+     "to_mm": 550.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 18,
+     "material": "G4_Fe",
+     "from_mm": 550.0,
+     "to_mm": 570.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 18,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 570.0,
+     "to_mm": 575.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 19,
+     "material": "G4_Fe",
+     "from_mm": 575.0,
+     "to_mm": 595.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 19,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 595.0,
+     "to_mm": 600.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 20,
+     "material": "G4_Fe",
+     "from_mm": 600.0,
+     "to_mm": 620.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 20,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 620.0,
+     "to_mm": 625.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 21,
+     "material": "G4_Fe",
+     "from_mm": 625.0,
+     "to_mm": 645.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 21,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 645.0,
+     "to_mm": 650.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 22,
+     "material": "G4_Fe",
+     "from_mm": 650.0,
+     "to_mm": 670.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 22,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 670.0,
+     "to_mm": 675.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 23,
+     "material": "G4_Fe",
+     "from_mm": 675.0,
+     "to_mm": 695.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 23,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 695.0,
+     "to_mm": 700.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 24,
+     "material": "G4_Fe",
+     "from_mm": 700.0,
+     "to_mm": 720.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 24,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 720.0,
+     "to_mm": 725.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 25,
+     "material": "G4_Fe",
+     "from_mm": 725.0,
+     "to_mm": 745.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 25,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 745.0,
+     "to_mm": 750.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 26,
+     "material": "G4_Fe",
+     "from_mm": 750.0,
+     "to_mm": 770.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 26,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 770.0,
+     "to_mm": 775.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 27,
+     "material": "G4_Fe",
+     "from_mm": 775.0,
+     "to_mm": 795.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 27,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 795.0,
+     "to_mm": 800.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 28,
+     "material": "G4_Fe",
+     "from_mm": 800.0,
+     "to_mm": 820.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    },
+    {
+     "volume": "scint",
+     "copy": 28,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 820.0,
+     "to_mm": 825.0,
+     "length_mm": 5.0,
+     "x0": 0.0121029,
+     "lambda_int": 0.00727274
+    },
+    {
+     "volume": "iron",
+     "copy": 29,
+     "material": "G4_Fe",
+     "from_mm": 825.0,
+     "to_mm": 845.0,
+     "length_mm": 20.0,
+     "x0": 1.13798,
+     "lambda_int": 0.117714
+    }
+   ],
+   "segments_truncated": true
+  }
+ }
+}

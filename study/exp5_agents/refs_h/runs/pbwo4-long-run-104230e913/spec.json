@@ -1,0 +1,83 @@
+{
+ "spec_version": 1,
+ "name": "pbwo4_long",
+ "description": "",
+ "materials": {},
+ "world": {
+  "material": "G4_AIR",
+  "size": [
+   "1000.0 mm",
+   "1000.0 mm",
+   "2000.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "slice",
+   "shape": {
+    "type": "box",
+    "size": [
+     "300.0 mm",
+     "300.0 mm",
+     "2.0 mm"
+    ]
+   },
+   "material": "G4_PbWO4",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "1.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     250
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "2.0 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "e-",
+  "energy": "10000.0 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-100.0 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": "0.7 mm"
+ },
+ "run": {
+  "events": 2000,
+  "seed": 611
+ }
+}

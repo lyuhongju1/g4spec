@@ -1,0 +1,15 @@
+{
+ "run_id": "nai-walls-run-93615733ef",
+ "mode": "run",
+ "state": "completed",
+ "pid": 17836,
+ "events_requested": 1500000,
+ "events_done": 1500000,
+ "started_at": "2026-12-10T02:02:44+00:00",
+ "updated_at": "2026-12-10T02:03:23+00:00",
+ "init_s": 0.32,
+ "elapsed_s": 37.01,
+ "rate_hz": 41316.263,
+ "eta_s": 0,
+ "finished_at": "2026-12-10T02:03:23+00:00"
+}

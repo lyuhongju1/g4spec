@@ -1,0 +1,15 @@
+{
+ "run_id": "si-mpv-run-034a7a09ed",
+ "mode": "run",
+ "state": "completed",
+ "pid": 20168,
+ "events_requested": 200000,
+ "events_done": 200000,
+ "started_at": "2026-12-09T18:12:44+00:00",
+ "updated_at": "2026-12-09T18:12:51+00:00",
+ "init_s": 0.32,
+ "elapsed_s": 6.42,
+ "rate_hz": 32714.754,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T18:12:51+00:00"
+}

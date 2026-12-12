@@ -1,0 +1,145 @@
+{
+ "spec_version": 1,
+ "name": "silicon_telescope",
+ "description": "6 planes of 300 um silicon, 5 cm apart, 10 GeV pions",
+ "materials": {},
+ "world": {
+  "material": "G4_AIR",
+  "size": [
+   "200.0 mm",
+   "200.0 mm",
+   "600.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "plane",
+   "shape": {
+    "type": "box",
+    "size": [
+     "40.0 mm",
+     "40.0 mm",
+     "1.0 mm"
+    ]
+   },
+   "material": "G4_AIR",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "-125.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     6
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "50.0 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": false
+  },
+  {
+   "name": "sensor",
+   "shape": {
+    "type": "box",
+    "size": [
+     "20.0 mm",
+     "20.0 mm",
+     "0.3 mm"
+    ]
+   },
+   "material": "G4_Si",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "-125.15 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     6
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "50.0 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": true
+  },
+  {
+   "name": "backing",
+   "shape": {
+    "type": "box",
+    "size": [
+     "40.0 mm",
+     "40.0 mm",
+     "0.1 mm"
+    ]
+   },
+   "material": "G4_KAPTON",
+   "parent": "plane",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "0.05 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": false
+  }
+ ],
+ "source": {
+  "particle": "pi-",
+  "energy": "10000.0 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-250.0 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "3.0 mm",
+   "3.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0005 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT_EMZ",
+  "production_cut": "0.05 mm"
+ },
+ "run": {
+  "events": 3000,
+  "seed": 23
+ }
+}

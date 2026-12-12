@@ -1,0 +1,15 @@
+{
+ "run_id": "pb-lat-run-764e66e46c",
+ "mode": "run",
+ "state": "completed",
+ "pid": 26096,
+ "events_requested": 300,
+ "events_done": 300,
+ "started_at": "2026-12-09T17:35:30+00:00",
+ "updated_at": "2026-12-09T17:36:07+00:00",
+ "init_s": 0.38,
+ "elapsed_s": 35.1,
+ "rate_hz": 8.799,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T17:36:07+00:00"
+}

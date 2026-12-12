@@ -1,0 +1,5 @@
+{'task': 'b4a_gap', 'value': 14.311404723288343, 'stat': 0.02756604754580648, 'events': 40000, 'run_dir': 'C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp9_external\\refs\\runs\\b4a-run-6cc3542a63'}
+{'task': 'testem2_containment', 'value': 94.73819457745127, 'stat': 0.010440723531627186, 'events': 20000, 'run_dir': 'C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp9_external\\refs\\runs\\testem2-run-40c4c125d8'}
+{'task': 'testem3_lar', 'value': 213.8536345707675, 'stat': 0.11236277396314043, 'events': 20000, 'run_dir': 'C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp9_external\\refs\\runs\\testem3-run-07fa5bae7e'}
+{'task': 'testem11_si', 'value': 447.310074274413, 'stat': 0.16748506460625226, 'events': 400000, 'run_dir': 'C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp9_external\\refs\\runs\\testem11-run-4c5f1bc3f0'}
+refs done Fri, Dec 11, 2026  3:41:16 PM

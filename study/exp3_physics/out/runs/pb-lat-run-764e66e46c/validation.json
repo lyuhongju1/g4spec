@@ -1,0 +1,798 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "pb_lat",
+  "spec_hash": "c2150324365b2cbdf634fe7abffac1408f466f231a39b7eee167de8f0d1dd53e",
+  "geometry_hash": "052c0aa61ebd65f9747357f24de4b43e475d2171566b0a640e66d575c5a41515",
+  "world": {
+   "size_mm": [
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "material": "G4_Galactic"
+  },
+  "volumes": [
+   {
+    "name": "ring00",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -4.005,
+      -4.005,
+      0.0
+     ],
+     "max": [
+      4.005,
+      4.005,
+      224.48
+     ]
+    },
+    "volume_cm3": 11.3118,
+    "mass_kg": 0.128389,
+    "scoring": {
+     "index_volume": "ring00",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring01",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -8.01,
+      -8.01,
+      0.0
+     ],
+     "max": [
+      8.01,
+      8.01,
+      224.48
+     ]
+    },
+    "volume_cm3": 33.9355,
+    "mass_kg": 0.385168,
+    "scoring": {
+     "index_volume": "ring01",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring02",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -12.015,
+      -12.015,
+      0.0
+     ],
+     "max": [
+      12.015,
+      12.015,
+      224.48
+     ]
+    },
+    "volume_cm3": 56.5591,
+    "mass_kg": 0.641946,
+    "scoring": {
+     "index_volume": "ring02",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring03",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -16.02,
+      -16.02,
+      0.0
+     ],
+     "max": [
+      16.02,
+      16.02,
+      224.48
+     ]
+    },
+    "volume_cm3": 79.1828,
+    "mass_kg": 0.898724,
+    "scoring": {
+     "index_volume": "ring03",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring04",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -20.025,
+      -20.025,
+      0.0
+     ],
+     "max": [
+      20.025,
+      20.025,
+      224.48
+     ]
+    },
+    "volume_cm3": 101.806,
+    "mass_kg": 1.1555,
+    "scoring": {
+     "index_volume": "ring04",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring05",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -24.03,
+      -24.03,
+      0.0
+     ],
+     "max": [
+      24.03,
+      24.03,
+      224.48
+     ]
+    },
+    "volume_cm3": 124.43,
+    "mass_kg": 1.41228,
+    "scoring": {
+     "index_volume": "ring05",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring06",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -28.035,
+      -28.035,
+      0.0
+     ],
+     "max": [
+      28.035,
+      28.035,
+      224.48
+     ]
+    },
+    "volume_cm3": 147.054,
+    "mass_kg": 1.66906,
+    "scoring": {
+     "index_volume": "ring06",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring07",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -32.04,
+      -32.04,
+      0.0
+     ],
+     "max": [
+      32.04,
+      32.04,
+      224.48
+     ]
+    },
+    "volume_cm3": 169.677,
+    "mass_kg": 1.92584,
+    "scoring": {
+     "index_volume": "ring07",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring08",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -36.045,
+      -36.045,
+      0.0
+     ],
+     "max": [
+      36.045,
+      36.045,
+      224.48
+     ]
+    },
+    "volume_cm3": 192.301,
+    "mass_kg": 2.18262,
+    "scoring": {
+     "index_volume": "ring08",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring09",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -40.05,
+      -40.05,
+      0.0
+     ],
+     "max": [
+      40.05,
+      40.05,
+      224.48
+     ]
+    },
+    "volume_cm3": 214.925,
+    "mass_kg": 2.43939,
+    "scoring": {
+     "index_volume": "ring09",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring10",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -44.055,
+      -44.055,
+      0.0
+     ],
+     "max": [
+      44.055,
+      44.055,
+      224.48
+     ]
+    },
+    "volume_cm3": 237.548,
+    "mass_kg": 2.69617,
+    "scoring": {
+     "index_volume": "ring10",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring11",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -48.06,
+      -48.06,
+      0.0
+     ],
+     "max": [
+      48.06,
+      48.06,
+      224.48
+     ]
+    },
+    "volume_cm3": 260.172,
+    "mass_kg": 2.95295,
+    "scoring": {
+     "index_volume": "ring11",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring12",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -52.065,
+      -52.065,
+      0.0
+     ],
+     "max": [
+      52.065,
+      52.065,
+      224.48
+     ]
+    },
+    "volume_cm3": 282.796,
+    "mass_kg": 3.20973,
+    "scoring": {
+     "index_volume": "ring12",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring13",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -56.07,
+      -56.07,
+      0.0
+     ],
+     "max": [
+      56.07,
+      56.07,
+      224.48
+     ]
+    },
+    "volume_cm3": 305.419,
+    "mass_kg": 3.46651,
+    "scoring": {
+     "index_volume": "ring13",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring14",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -60.075,
+      -60.075,
+      0.0
+     ],
+     "max": [
+      60.075,
+      60.075,
+      224.48
+     ]
+    },
+    "volume_cm3": 328.043,
+    "mass_kg": 3.72329,
+    "scoring": {
+     "index_volume": "ring14",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring15",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -64.08,
+      -64.08,
+      0.0
+     ],
+     "max": [
+      64.08,
+      64.08,
+      224.48
+     ]
+    },
+    "volume_cm3": 350.666,
+    "mass_kg": 3.98006,
+    "scoring": {
+     "index_volume": "ring15",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring16",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -68.085,
+      -68.085,
+      0.0
+     ],
+     "max": [
+      68.085,
+      68.085,
+      224.48
+     ]
+    },
+    "volume_cm3": 373.29,
+    "mass_kg": 4.23684,
+    "scoring": {
+     "index_volume": "ring16",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring17",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -72.09,
+      -72.09,
+      0.0
+     ],
+     "max": [
+      72.09,
+      72.09,
+      224.48
+     ]
+    },
+    "volume_cm3": 395.914,
+    "mass_kg": 4.49362,
+    "scoring": {
+     "index_volume": "ring17",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring18",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -76.095,
+      -76.095,
+      0.0
+     ],
+     "max": [
+      76.095,
+      76.095,
+      224.48
+     ]
+    },
+    "volume_cm3": 418.537,
+    "mass_kg": 4.7504,
+    "scoring": {
+     "index_volume": "ring18",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "ring19",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -80.1,
+      -80.1,
+      0.0
+     ],
+     "max": [
+      80.1,
+      80.1,
+      224.48
+     ]
+    },
+    "volume_cm3": 441.161,
+    "mass_kg": 5.00718,
+    "scoring": {
+     "index_volume": "ring19",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "name": "outer",
+    "shape": "tube",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -400.0,
+      -400.0,
+      0.0
+     ],
+     "max": [
+      400.0,
+      400.0,
+      224.48
+     ]
+    },
+    "volume_cm3": 108311.0,
+    "mass_kg": 1229.33,
+    "scoring": {
+     "index_volume": "outer",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_Galactic",
+    "density_g_cm3": 1e-25,
+    "x0_cm": 6.30435e+26,
+    "lambda_int_cm": 1e+22,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Pb",
+    "density_g_cm3": 11.35,
+    "x0_cm": 0.561253,
+    "lambda_int_cm": 18.2479,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 1280.69,
+  "n_placements": 21,
+  "source": {
+   "particle": "e-",
+   "energy_MeV": 10000.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 300,
+  "seed": 13,
+  "beam_axis": {
+   "path_mm": 550.0,
+   "total_x0": 39.9962,
+   "total_lambda_int": 1.23017,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_Galactic",
+     "length_mm": 325.52,
+     "x0": 5.16342e-26,
+     "lambda_int": 3.2552e-21,
+     "crossings": 2
+    },
+    {
+     "volume": "ring00",
+     "material": "G4_Pb",
+     "length_mm": 224.48,
+     "x0": 39.9962,
+     "lambda_int": 1.23017,
+     "crossings": 1
+    }
+   ],
+   "first_sensitive_at_mm": 50.0,
+   "n_segments": 3,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 0.0,
+     "to_mm": 50.0,
+     "length_mm": 50.0,
+     "x0": 7.93103e-27,
+     "lambda_int": 5e-22
+    },
+    {
+     "volume": "ring00",
+     "copy": 0,
+     "material": "G4_Pb",
+     "from_mm": 50.0,
+     "to_mm": 274.48,
+     "length_mm": 224.48,
+     "x0": 39.9962,
+     "lambda_int": 1.23017
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 274.48,
+     "to_mm": 550.0,
+     "length_mm": 275.52,
+     "x0": 4.37032e-26,
+     "lambda_int": 2.7552e-21
+    }
+   ]
+  }
+ }
+}

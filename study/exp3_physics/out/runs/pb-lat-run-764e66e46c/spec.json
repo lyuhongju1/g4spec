@@ -1,0 +1,571 @@
+{
+ "spec_version": 1,
+ "name": "pb_lat",
+ "description": "",
+ "materials": {},
+ "world": {
+  "material": "G4_Galactic",
+  "size": [
+   "1000.0 mm",
+   "1000.0 mm",
+   "1000.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "ring00",
+   "shape": {
+    "type": "tube",
+    "rmax": "4.005 mm",
+    "rmin": "0.0 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring01",
+   "shape": {
+    "type": "tube",
+    "rmax": "8.01 mm",
+    "rmin": "4.005 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring02",
+   "shape": {
+    "type": "tube",
+    "rmax": "12.015 mm",
+    "rmin": "8.01 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring03",
+   "shape": {
+    "type": "tube",
+    "rmax": "16.02 mm",
+    "rmin": "12.015 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring04",
+   "shape": {
+    "type": "tube",
+    "rmax": "20.025 mm",
+    "rmin": "16.02 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring05",
+   "shape": {
+    "type": "tube",
+    "rmax": "24.03 mm",
+    "rmin": "20.025 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring06",
+   "shape": {
+    "type": "tube",
+    "rmax": "28.035 mm",
+    "rmin": "24.03 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring07",
+   "shape": {
+    "type": "tube",
+    "rmax": "32.04 mm",
+    "rmin": "28.035 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring08",
+   "shape": {
+    "type": "tube",
+    "rmax": "36.045 mm",
+    "rmin": "32.04 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring09",
+   "shape": {
+    "type": "tube",
+    "rmax": "40.05 mm",
+    "rmin": "36.045 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring10",
+   "shape": {
+    "type": "tube",
+    "rmax": "44.055 mm",
+    "rmin": "40.05 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring11",
+   "shape": {
+    "type": "tube",
+    "rmax": "48.06 mm",
+    "rmin": "44.055 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring12",
+   "shape": {
+    "type": "tube",
+    "rmax": "52.065 mm",
+    "rmin": "48.06 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring13",
+   "shape": {
+    "type": "tube",
+    "rmax": "56.07 mm",
+    "rmin": "52.065 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring14",
+   "shape": {
+    "type": "tube",
+    "rmax": "60.074999999999996 mm",
+    "rmin": "56.07 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring15",
+   "shape": {
+    "type": "tube",
+    "rmax": "64.08 mm",
+    "rmin": "60.074999999999996 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring16",
+   "shape": {
+    "type": "tube",
+    "rmax": "68.085 mm",
+    "rmin": "64.08 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring17",
+   "shape": {
+    "type": "tube",
+    "rmax": "72.09 mm",
+    "rmin": "68.085 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring18",
+   "shape": {
+    "type": "tube",
+    "rmax": "76.095 mm",
+    "rmin": "72.09 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "ring19",
+   "shape": {
+    "type": "tube",
+    "rmax": "80.1 mm",
+    "rmin": "76.095 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  },
+  {
+   "name": "outer",
+   "shape": {
+    "type": "tube",
+    "rmax": "400.0 mm",
+    "rmin": "80.1 mm",
+    "length": "224.48000000000002 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "112.24000000000001 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "e-",
+  "energy": "10000.0 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-50.0 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": "0.7 mm"
+ },
+ "run": {
+  "events": 300,
+  "seed": 13
+ }
+}

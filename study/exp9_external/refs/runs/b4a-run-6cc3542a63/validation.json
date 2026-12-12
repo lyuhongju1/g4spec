@@ -1,0 +1,367 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "b4a",
+  "spec_hash": "3d9b2b7e216ec5a4a2121512b5af93320e5c86ef24f24d21c164f3835257b560",
+  "geometry_hash": "1107b95b65a686db464740dd025c9edf9fb1b5ea5cee57904f1802652e57f48b",
+  "world": {
+   "size_mm": [
+    120.0,
+    120.0,
+    180.0
+   ],
+   "material": "G4_Galactic"
+  },
+  "volumes": [
+   {
+    "name": "absorber",
+    "shape": "box",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 10,
+    "instances": 10,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -50.0,
+      -50.0,
+      -75.0
+     ],
+     "max": [
+      50.0,
+      50.0,
+      70.0
+     ]
+    },
+    "volume_cm3": 100.0,
+    "mass_kg": 11.35
+   },
+   {
+    "name": "gap",
+    "shape": "box",
+    "material": "liquidArgon",
+    "parent": "world",
+    "copies": 10,
+    "instances": 10,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -50.0,
+      -50.0,
+      -65.0
+     ],
+     "max": [
+      50.0,
+      50.0,
+      75.0
+     ]
+    },
+    "volume_cm3": 50.0,
+    "mass_kg": 0.695,
+    "scoring": {
+     "index_volume": "gap",
+     "n_index": 10,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      10
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "liquidArgon",
+    "density_g_cm3": 1.39,
+    "x0_cm": 14.0639,
+    "lambda_int_cm": 86.0764,
+    "state": "liquid",
+    "source": "custom"
+   },
+   {
+    "name": "G4_Galactic",
+    "density_g_cm3": 1e-25,
+    "x0_cm": 6.30435e+26,
+    "lambda_int_cm": 1e+22,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Pb",
+    "density_g_cm3": 11.35,
+    "x0_cm": 0.561253,
+    "lambda_int_cm": 18.2479,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 12.045,
+  "n_placements": 20,
+  "source": {
+   "particle": "e-",
+   "energy_MeV": 300.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 40000,
+  "seed": 9501,
+  "beam_axis": {
+   "path_mm": 179.99,
+   "total_x0": 18.1728,
+   "total_lambda_int": 0.606095,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_Galactic",
+     "length_mm": 29.99,
+     "x0": 4.75703e-27,
+     "lambda_int": 2.999e-22,
+     "crossings": 2
+    },
+    {
+     "volume": "absorber",
+     "material": "G4_Pb",
+     "length_mm": 100.0,
+     "x0": 17.8173,
+     "lambda_int": 0.548007,
+     "crossings": 10
+    },
+    {
+     "volume": "gap",
+     "material": "liquidArgon",
+     "length_mm": 50.0,
+     "x0": 0.355521,
+     "lambda_int": 0.058088,
+     "crossings": 10
+    }
+   ],
+   "first_sensitive_at_mm": 24.99,
+   "n_segments": 22,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 0.0,
+     "to_mm": 14.99,
+     "length_mm": 14.99,
+     "x0": 2.37772e-27,
+     "lambda_int": 1.499e-22
+    },
+    {
+     "volume": "absorber",
+     "copy": 0,
+     "material": "G4_Pb",
+     "from_mm": 14.99,
+     "to_mm": 24.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 0,
+     "material": "liquidArgon",
+     "from_mm": 24.99,
+     "to_mm": 29.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "absorber",
+     "copy": 1,
+     "material": "G4_Pb",
+     "from_mm": 29.99,
+     "to_mm": 39.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 1,
+     "material": "liquidArgon",
+     "from_mm": 39.99,
+     "to_mm": 44.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "absorber",
+     "copy": 2,
+     "material": "G4_Pb",
+     "from_mm": 44.99,
+     "to_mm": 54.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 2,
+     "material": "liquidArgon",
+     "from_mm": 54.99,
+     "to_mm": 59.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "absorber",
+     "copy": 3,
+     "material": "G4_Pb",
+     "from_mm": 59.99,
+     "to_mm": 69.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 3,
+     "material": "liquidArgon",
+     "from_mm": 69.99,
+     "to_mm": 74.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "absorber",
+     "copy": 4,
+     "material": "G4_Pb",
+     "from_mm": 74.99,
+     "to_mm": 84.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 4,
+     "material": "liquidArgon",
+     "from_mm": 84.99,
+     "to_mm": 89.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "absorber",
+     "copy": 5,
+     "material": "G4_Pb",
+     "from_mm": 89.99,
+     "to_mm": 99.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 5,
+     "material": "liquidArgon",
+     "from_mm": 99.99,
+     "to_mm": 104.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "absorber",
+     "copy": 6,
+     "material": "G4_Pb",
+     "from_mm": 104.99,
+     "to_mm": 114.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 6,
+     "material": "liquidArgon",
+     "from_mm": 114.99,
+     "to_mm": 119.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "absorber",
+     "copy": 7,
+     "material": "G4_Pb",
+     "from_mm": 119.99,
+     "to_mm": 129.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 7,
+     "material": "liquidArgon",
+     "from_mm": 129.99,
+     "to_mm": 134.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "absorber",
+     "copy": 8,
+     "material": "G4_Pb",
+     "from_mm": 134.99,
+     "to_mm": 144.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 8,
+     "material": "liquidArgon",
+     "from_mm": 144.99,
+     "to_mm": 149.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "absorber",
+     "copy": 9,
+     "material": "G4_Pb",
+     "from_mm": 149.99,
+     "to_mm": 159.99,
+     "length_mm": 10.0,
+     "x0": 1.78173,
+     "lambda_int": 0.0548007
+    },
+    {
+     "volume": "gap",
+     "copy": 9,
+     "material": "liquidArgon",
+     "from_mm": 159.99,
+     "to_mm": 164.99,
+     "length_mm": 5.0,
+     "x0": 0.0355521,
+     "lambda_int": 0.0058088
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 164.99,
+     "to_mm": 179.99,
+     "length_mm": 15.0,
+     "x0": 2.37931e-27,
+     "lambda_int": 1.5e-22
+    }
+   ]
+  }
+ }
+}

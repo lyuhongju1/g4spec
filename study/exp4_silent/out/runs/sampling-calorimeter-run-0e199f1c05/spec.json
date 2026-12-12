@@ -1,0 +1,120 @@
+{
+ "spec_version": 1,
+ "name": "sampling_calorimeter",
+ "description": "50 x (2 mm Pb + 4 mm polystyrene), 20 x 20 cm, 1 GeV electrons",
+ "materials": {},
+ "world": {
+  "material": "G4_AIR",
+  "size": [
+   "1000.0 mm",
+   "1000.0 mm",
+   "1000.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "absorber",
+   "shape": {
+    "type": "box",
+    "size": [
+     "200.0 mm",
+     "200.0 mm",
+     "2.0 mm"
+    ]
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "1.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     50
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "6.0 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": false
+  },
+  {
+   "name": "scintillator",
+   "shape": {
+    "type": "box",
+    "size": [
+     "200.0 mm",
+     "200.0 mm",
+     "4.0 mm"
+    ]
+   },
+   "material": "G4_POLYSTYRENE",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "4.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     50
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "6.0 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "e-",
+  "energy": "1000.0 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-100.0 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": "0.7 mm"
+ },
+ "run": {
+  "events": 2000,
+  "seed": 21
+ }
+}

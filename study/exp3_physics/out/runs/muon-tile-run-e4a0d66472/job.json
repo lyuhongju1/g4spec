@@ -1,0 +1,61 @@
+{
+ "run_id": "muon-tile-run-e4a0d66472",
+ "mode": "run",
+ "spec_name": "muon_tile",
+ "spec_sha256": "775122018bd806dc7098f44d48e8e826fe33260a62a89410d237fc8e1d3c838c",
+ "geometry_sha256": "761e90820c5b98fd86c9fcd1f8a2dacbafd89850ccec55897c72bd4fa5c1df83",
+ "events": 20000,
+ "seed": 11,
+ "max_seconds": null,
+ "source": {
+  "particle": "mu-",
+  "energy": 1000.0,
+  "position": [
+   0.0,
+   0.0,
+   -200.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.1
+ },
+ "world_half": [
+  250.0,
+  250.0,
+  250.0
+ ],
+ "scored": [
+  {
+   "name": "tile",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "tile",
+   "material": "G4_POLYSTYRENE",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "run_physics.py C:/Users/lyuho/Downloads/g4spec-work/g4spec C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp3_physics\\out"
+}

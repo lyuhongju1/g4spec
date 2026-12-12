@@ -1,0 +1,15 @@
+{
+ "run_id": "fe-sampling-run-49947e3cbb",
+ "mode": "run",
+ "state": "completed",
+ "pid": 2104,
+ "events_requested": 10000,
+ "events_done": 10000,
+ "started_at": "2026-12-09T18:11:57+00:00",
+ "updated_at": "2026-12-09T18:12:42+00:00",
+ "init_s": 0.52,
+ "elapsed_s": 44.38,
+ "rate_hz": 228.883,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T18:12:42+00:00"
+}

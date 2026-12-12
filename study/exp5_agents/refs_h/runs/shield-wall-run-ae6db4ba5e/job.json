@@ -1,0 +1,61 @@
+{
+ "run_id": "shield-wall-run-ae6db4ba5e",
+ "mode": "run",
+ "spec_name": "shield_wall",
+ "spec_sha256": "97c9c040a76fbae96d56b3a432367860bdc438086f5cb29a0405965fa6702930",
+ "geometry_sha256": "3aa53eda5391b5d0d4364175cd527e573b92402c5f27cb542eb3e3e436d2db32",
+ "events": 1000000,
+ "seed": 614,
+ "max_seconds": null,
+ "source": {
+  "particle": "gamma",
+  "energy": 1.33,
+  "position": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  1000.0,
+  1000.0,
+  1500.0
+ ],
+ "scored": [
+  {
+   "name": "scint",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "scint",
+   "material": "G4_POLYSTYRENE",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\compute_refs_h.py C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\refs_h"
+}

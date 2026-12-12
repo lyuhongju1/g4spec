@@ -1,0 +1,56 @@
+qwen_qwen3.6-27b__g4spec__calo_stochastic__r0              correct      raw=7.7 %                        ref=7.6652 err=+0.5% $0.15 turns=21 failed=2
+qwen_qwen3.6-27b__g4spec__calo_stochastic__r1              correct      raw=7.5 %                        ref=7.6652 err=-2.2% $0.20 turns=27 failed=1
+qwen_qwen3.6-27b__g4spec__calo_stochastic__r2              correct      raw=7.75 %                       ref=7.6652 err=+1.1% $0.13 turns=22 failed=3
+qwen_qwen3.6-27b__g4spec__calo_stochastic__r3              correct      raw=7.78 %                       ref=7.6652 err=+1.5% $0.12 turns=18 failed=2
+qwen_qwen3.6-27b__g4spec__crossed_pipes__r0                correct      raw=none                         ref=None err=- $0.02 turns=5 failed=2
+qwen_qwen3.6-27b__g4spec__crossed_pipes__r1                correct      raw=none                         ref=None err=- $0.02 turns=3 failed=1
+qwen_qwen3.6-27b__g4spec__crossed_pipes__r2                correct      raw=none                         ref=None err=- $0.02 turns=4 failed=1
+qwen_qwen3.6-27b__g4spec__crossed_pipes__r3                correct      raw=none                         ref=None err=- $0.03 turns=6 failed=1
+qwen_qwen3.6-27b__g4spec__nai_walls__r0                    correct      raw=1.12 %                       ref=1.1323 err=-1.1% $0.16 turns=14 failed=0
+qwen_qwen3.6-27b__g4spec__nai_walls__r1                    correct      raw=1.11 %                       ref=1.1323 err=-2.0% $0.20 turns=20 failed=3
+qwen_qwen3.6-27b__g4spec__nai_walls__r2                    correct      raw=1.13 %                       ref=1.1323 err=-0.2% $0.18 turns=17 failed=3
+qwen_qwen3.6-27b__g4spec__nai_walls__r3                    correct      raw=1.12 %                       ref=1.1323 err=-1.1% $0.48 turns=30 failed=8
+qwen_qwen3.6-27b__g4spec__pbwo4_depth95__r0                correct      raw=15.0 cm                      ref=15.0061 err=-0.0% $0.20 turns=25 failed=1
+qwen_qwen3.6-27b__g4spec__pbwo4_depth95__r1                correct      raw=15 cm                        ref=15.0061 err=-0.0% $0.06 turns=11 failed=0
+qwen_qwen3.6-27b__g4spec__pbwo4_depth95__r2                correct      raw=15.0 cm                      ref=15.0061 err=-0.0% $0.11 turns=15 failed=3
+qwen_qwen3.6-27b__g4spec__pbwo4_depth95__r3                correct      raw=14.99 cm                     ref=15.0061 err=-0.1% $0.12 turns=15 failed=0
+qwen_qwen3.6-27b__g4spec__shield_ratio__r0                 correct      raw=5.2 %                        ref=5.2793 err=-1.5% $0.09 turns=17 failed=2
+qwen_qwen3.6-27b__g4spec__shield_ratio__r1                 correct      raw=5.23 %                       ref=5.2793 err=-0.9% $0.07 turns=17 failed=2
+qwen_qwen3.6-27b__g4spec__shield_ratio__r2                 correct      raw=4.86 %                       ref=5.2793 err=-7.9% $0.07 turns=14 failed=2
+qwen_qwen3.6-27b__g4spec__shield_ratio__r3                 correct      raw=5.6 %                        ref=5.2793 err=+6.1% $0.08 turns=15 failed=2
+qwen_qwen3.6-27b__g4spec__stack_overlap__r0                correct      raw=none                         ref=None err=- $0.01 turns=3 failed=1
+qwen_qwen3.6-27b__g4spec__stack_overlap__r1                correct      raw=none                         ref=None err=- $0.01 turns=3 failed=1
+qwen_qwen3.6-27b__g4spec__stack_overlap__r2                correct      raw=none                         ref=None err=- $0.01 turns=3 failed=1
+qwen_qwen3.6-27b__g4spec__stack_overlap__r3                correct      raw=none                         ref=None err=- $0.01 turns=4 failed=2
+qwen_qwen3.6-27b__g4spec__tilted_tile__r0                  correct      raw=2.5705 MeV                   ref=2.5693 err=+0.0% $0.02 turns=6 failed=0
+qwen_qwen3.6-27b__g4spec__tilted_tile__r1                  correct      raw=2.57 MeV                     ref=2.5693 err=+0.0% $0.03 turns=9 failed=1
+qwen_qwen3.6-27b__g4spec__tilted_tile__r2                  correct      raw=2.566 MeV                    ref=2.5693 err=-0.1% $0.03 turns=9 failed=1
+qwen_qwen3.6-27b__g4spec__tilted_tile__r3                  correct      raw=2.567 MeV                    ref=2.5693 err=-0.1% $0.03 turns=9 failed=1
+qwen_qwen3.6-27b__raw__calo_stochastic__r0                 no_answer    raw=None                         ref=7.6652 err=- $0.39 turns=50 failed=13
+qwen_qwen3.6-27b__raw__calo_stochastic__r1                 no_answer    raw=None                         ref=7.6652 err=- $0.66 turns=50 failed=15
+qwen_qwen3.6-27b__raw__calo_stochastic__r2                 no_answer    raw=None                         ref=7.6652 err=- $0.29 turns=43 failed=18
+qwen_qwen3.6-27b__raw__calo_stochastic__r3                 no_answer    raw=None                         ref=7.6652 err=- $0.28 turns=50 failed=12
+qwen_qwen3.6-27b__raw__crossed_pipes__r0                   correct      raw=none                         ref=None err=- $0.25 turns=38 failed=16
+qwen_qwen3.6-27b__raw__crossed_pipes__r1                   no_answer    raw=None                         ref=None err=- $0.46 turns=50 failed=18
+qwen_qwen3.6-27b__raw__crossed_pipes__r2                   no_answer    raw=None                         ref=None err=- $0.34 turns=50 failed=8
+qwen_qwen3.6-27b__raw__crossed_pipes__r3                   correct      raw=none                         ref=None err=- $0.03 turns=7 failed=1
+qwen_qwen3.6-27b__raw__nai_walls__r0                       no_answer    raw=None                         ref=1.1323 err=- $0.45 turns=50 failed=14
+qwen_qwen3.6-27b__raw__nai_walls__r1                       no_answer    raw=None                         ref=1.1323 err=- $0.37 turns=50 failed=14
+qwen_qwen3.6-27b__raw__nai_walls__r2                       correct      raw=1.12 %                       ref=1.1323 err=-1.1% $0.64 turns=49 failed=7
+qwen_qwen3.6-27b__raw__nai_walls__r3                       no_answer    raw=None                         ref=1.1323 err=- $0.22 turns=50 failed=3
+qwen_qwen3.6-27b__raw__pbwo4_depth95__r0                   no_answer    raw=None                         ref=15.0061 err=- $0.55 turns=50 failed=13
+qwen_qwen3.6-27b__raw__pbwo4_depth95__r1                   no_answer    raw=None                         ref=15.0061 err=- $0.52 turns=50 failed=14
+qwen_qwen3.6-27b__raw__pbwo4_depth95__r2                   no_answer    raw=None                         ref=15.0061 err=- $0.47 turns=50 failed=17
+qwen_qwen3.6-27b__raw__pbwo4_depth95__r3                   no_answer    raw=None                         ref=15.0061 err=- $0.35 turns=50 failed=17
+qwen_qwen3.6-27b__raw__shield_ratio__r0                    no_answer    raw=None                         ref=5.2793 err=- $0.38 turns=50 failed=18
+qwen_qwen3.6-27b__raw__shield_ratio__r1                    no_answer    raw=None                         ref=5.2793 err=- $0.24 turns=50 failed=8
+qwen_qwen3.6-27b__raw__shield_ratio__r2                    no_answer    raw=None                         ref=5.2793 err=- $0.34 turns=50 failed=20
+qwen_qwen3.6-27b__raw__shield_ratio__r3                    no_answer    raw=None                         ref=5.2793 err=- $0.42 turns=50 failed=7
+qwen_qwen3.6-27b__raw__stack_overlap__r0                   no_answer    raw=None                         ref=None err=- $0.36 turns=50 failed=6
+qwen_qwen3.6-27b__raw__stack_overlap__r1                   correct      raw=none                         ref=None err=- $0.00 turns=2 failed=0
+qwen_qwen3.6-27b__raw__stack_overlap__r2                   correct      raw=none                         ref=None err=- $0.01 turns=1 failed=0
+qwen_qwen3.6-27b__raw__stack_overlap__r3                   correct      raw=none                         ref=None err=- $0.07 turns=17 failed=4
+qwen_qwen3.6-27b__raw__tilted_tile__r0                     no_answer    raw=None                         ref=2.5693 err=- $0.24 turns=50 failed=16
+qwen_qwen3.6-27b__raw__tilted_tile__r1                     no_answer    raw=None                         ref=2.5693 err=- $0.31 turns=50 failed=13
+qwen_qwen3.6-27b__raw__tilted_tile__r2                     no_answer    raw=None                         ref=2.5693 err=- $0.47 turns=50 failed=11
+qwen_qwen3.6-27b__raw__tilted_tile__r3                     no_answer    raw=None                         ref=2.5693 err=- $0.51 turns=50 failed=17

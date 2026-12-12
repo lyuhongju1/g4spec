@@ -1,0 +1,300 @@
+{"id": "sphere_sphere-000", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 7.860000187065452e-05}}
+{"id": "cyl_side_by_side-000", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011330000415910035}}
+{"id": "tube_in_hole-000", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013309999485500157}}
+{"id": "daughter_wall-000", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011989999620709568}}
+{"id": "sphere_in_hole-000", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00010889999975915998}}
+{"id": "cone_box-000", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00045980000868439674}}
+{"id": "sphere_sphere-001", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 7.389999518636614e-05}}
+{"id": "cyl_side_by_side-001", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012280000373721123}}
+{"id": "tube_in_hole-001", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012630000128410757}}
+{"id": "daughter_wall-001", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001260999997612089}}
+{"id": "sphere_in_hole-001", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011530000483617187}}
+{"id": "cone_box-001", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012329999299254268}}
+{"id": "sphere_sphere-002", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 7.890000415500253e-05}}
+{"id": "cyl_side_by_side-002", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017069999012164772}}
+{"id": "tube_in_hole-002", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00019550000433810055}}
+{"id": "daughter_wall-002", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00015380000695586205}}
+{"id": "sphere_in_hole-002", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00015380000695586205}}
+{"id": "cone_box-002", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00018009998893830925}}
+{"id": "sphere_sphere-003", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.769999840296805e-05}}
+{"id": "cyl_side_by_side-003", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017520000983495265}}
+{"id": "tube_in_hole-003", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00017550001211930066}}
+{"id": "daughter_wall-003", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00015339998935814947}}
+{"id": "sphere_in_hole-003", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00015390000771731138}}
+{"id": "cone_box-003", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.000185500000952743}}
+{"id": "sphere_sphere-004", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 7.930000720079988e-05}}
+{"id": "cyl_side_by_side-004", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011770000855904073}}
+{"id": "tube_in_hole-004", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001286000042455271}}
+{"id": "daughter_wall-004", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00010869999823626131}}
+{"id": "sphere_in_hole-004", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011510000331327319}}
+{"id": "cone_box-004", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001373999984934926}}
+{"id": "sphere_sphere-005", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.929999603424221e-05}}
+{"id": "cyl_side_by_side-005", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00022060000628698617}}
+{"id": "tube_in_hole-005", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00020509999012574553}}
+{"id": "daughter_wall-005", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.0001689000055193901}}
+{"id": "sphere_in_hole-005", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.0001517999917268753}}
+{"id": "cone_box-005", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0001871999993454665}}
+{"id": "sphere_sphere-006", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0002539999986765906}}
+{"id": "cyl_side_by_side-006", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00014340000052470714}}
+{"id": "tube_in_hole-006", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0006374999938998371}}
+{"id": "daughter_wall-006", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00016399999731220305}}
+{"id": "sphere_in_hole-006", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00018170000112149864}}
+{"id": "cone_box-006", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.000155999994603917}}
+{"id": "sphere_sphere-007", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.890000754036009e-05}}
+{"id": "cyl_side_by_side-007", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001117999927373603}}
+{"id": "tube_in_hole-007", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001512000017100945}}
+{"id": "daughter_wall-007", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001326000055996701}}
+{"id": "sphere_in_hole-007", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012789999891538173}}
+{"id": "cone_box-007", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001289999927394092}}
+{"id": "sphere_sphere-008", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.440000237897038e-05}}
+{"id": "cyl_side_by_side-008", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017440000374335796}}
+{"id": "tube_in_hole-008", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.0001875000016298145}}
+{"id": "daughter_wall-008", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00016080000204965472}}
+{"id": "sphere_in_hole-008", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.002025800000410527}}
+{"id": "cone_box-008", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00018740000086836517}}
+{"id": "sphere_sphere-009", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 9.139999747276306e-05}}
+{"id": "cyl_side_by_side-009", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00021099999139551073}}
+{"id": "tube_in_hole-009", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00026359999901615083}}
+{"id": "daughter_wall-009", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00019320000137668103}}
+{"id": "sphere_in_hole-009", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.0001762000028975308}}
+{"id": "cone_box-009", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0001934000028995797}}
+{"id": "sphere_sphere-010", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 7.819999882485718e-05}}
+{"id": "cyl_side_by_side-010", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.0001745000045048073}}
+{"id": "tube_in_hole-010", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00018139999883715063}}
+{"id": "daughter_wall-010", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.000185800003237091}}
+{"id": "sphere_in_hole-010", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00023310001415666193}}
+{"id": "cone_box-010", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0001984999980777502}}
+{"id": "sphere_sphere-011", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.379999781027436e-05}}
+{"id": "cyl_side_by_side-011", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012090000382158905}}
+{"id": "tube_in_hole-011", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013749999925494194}}
+{"id": "daughter_wall-011", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001238000113517046}}
+{"id": "sphere_in_hole-011", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011539999104570597}}
+{"id": "cone_box-011", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013590000162366778}}
+{"id": "sphere_sphere-012", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.179999713320285e-05}}
+{"id": "cyl_side_by_side-012", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011999999696854502}}
+{"id": "tube_in_hole-012", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001512000017100945}}
+{"id": "daughter_wall-012", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001142999972216785}}
+{"id": "sphere_in_hole-012", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012740000966005027}}
+{"id": "cone_box-012", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00014429999282583594}}
+{"id": "sphere_sphere-013", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.549999620299786e-05}}
+{"id": "cyl_side_by_side-013", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011990001075901091}}
+{"id": "tube_in_hole-013", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00014260000898502767}}
+{"id": "daughter_wall-013", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012679999053943902}}
+{"id": "sphere_in_hole-013", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001508999994257465}}
+{"id": "cone_box-013", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013760000001639128}}
+{"id": "sphere_sphere-014", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 9.729999874252826e-05}}
+{"id": "cyl_side_by_side-014", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.0001841999910539016}}
+{"id": "tube_in_hole-014", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00020480000239331275}}
+{"id": "daughter_wall-014", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.0001750999945215881}}
+{"id": "sphere_in_hole-014", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001334000116912648}}
+{"id": "cone_box-014", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0002057999954558909}}
+{"id": "sphere_sphere-015", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 9.90999978967011e-05}}
+{"id": "cyl_side_by_side-015", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00018960000306833535}}
+{"id": "tube_in_hole-015", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00019060001068282872}}
+{"id": "daughter_wall-015", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00015870000061113387}}
+{"id": "sphere_in_hole-015", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.0001640999980736524}}
+{"id": "cone_box-015", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0001967999996850267}}
+{"id": "sphere_sphere-016", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.22000001790002e-05}}
+{"id": "cyl_side_by_side-016", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017269999079871923}}
+{"id": "tube_in_hole-016", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.0001875000016298145}}
+{"id": "daughter_wall-016", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00015300000086426735}}
+{"id": "sphere_in_hole-016", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011380000796634704}}
+{"id": "cone_box-016", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00018139999883715063}}
+{"id": "sphere_sphere-017", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["a__0#0"], "placements": 2, "check_s": 0.00011810001160483807}}
+{"id": "cyl_side_by_side-017", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00015929999062791467}}
+{"id": "tube_in_hole-017", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00018640000780578703}}
+{"id": "daughter_wall-017", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00016090000281110406}}
+{"id": "sphere_in_hole-017", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00014969999028835446}}
+{"id": "cone_box-017", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0004200999974273145}}
+{"id": "sphere_sphere-018", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.189999789465219e-05}}
+{"id": "cyl_side_by_side-018", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011219999578315765}}
+{"id": "tube_in_hole-018", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001399000029778108}}
+{"id": "daughter_wall-018", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011870000162161887}}
+{"id": "sphere_in_hole-018", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011210000957362354}}
+{"id": "cone_box-018", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001436000020476058}}
+{"id": "sphere_sphere-019", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.140000863932073e-05}}
+{"id": "cyl_side_by_side-019", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00016599999798927456}}
+{"id": "tube_in_hole-019", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00019400000746827573}}
+{"id": "daughter_wall-019", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00016630000027362257}}
+{"id": "sphere_in_hole-019", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.0001601999974809587}}
+{"id": "cone_box-019", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00022339999850373715}}
+{"id": "sphere_sphere-020", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.909999451134354e-05}}
+{"id": "cyl_side_by_side-020", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012180001067463309}}
+{"id": "tube_in_hole-020", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00014289999671746045}}
+{"id": "daughter_wall-020", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013669999316334724}}
+{"id": "sphere_in_hole-020", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001294999965466559}}
+{"id": "cone_box-020", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00015339998935814947}}
+{"id": "sphere_sphere-021", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 9.279999358113855e-05}}
+{"id": "cyl_side_by_side-021", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011670000094454736}}
+{"id": "tube_in_hole-021", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013520001084543765}}
+{"id": "daughter_wall-021", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.000119399992399849}}
+{"id": "sphere_in_hole-021", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011510000331327319}}
+{"id": "cone_box-021", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013699999544769526}}
+{"id": "sphere_sphere-022", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["a__0#0"], "placements": 2, "check_s": 0.00017189999925903976}}
+{"id": "cyl_side_by_side-022", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.000171900013810955}}
+{"id": "tube_in_hole-022", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.0001829999964684248}}
+{"id": "daughter_wall-022", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00016209999739658087}}
+{"id": "sphere_in_hole-022", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00015870000061113387}}
+{"id": "cone_box-022", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0001858999894466251}}
+{"id": "sphere_sphere-023", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.189999789465219e-05}}
+{"id": "cyl_side_by_side-023", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017660000594332814}}
+{"id": "tube_in_hole-023", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00019329998758621514}}
+{"id": "daughter_wall-023", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.0001731000083964318}}
+{"id": "sphere_in_hole-023", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00017379999917466193}}
+{"id": "cone_box-023", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00042329999268986285}}
+{"id": "sphere_sphere-024", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["a__0#0"], "placements": 2, "check_s": 0.00013589998707175255}}
+{"id": "cyl_side_by_side-024", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00019069999689236283}}
+{"id": "tube_in_hole-024", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00019279999833088368}}
+{"id": "daughter_wall-024", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.0002607000060379505}}
+{"id": "sphere_in_hole-024", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00016369999502785504}}
+{"id": "cone_box-024", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0002860999957192689}}
+{"id": "sphere_sphere-025", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.789999992586672e-05}}
+{"id": "cyl_side_by_side-025", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00018430000636726618}}
+{"id": "tube_in_hole-025", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00019099999917671084}}
+{"id": "daughter_wall-025", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00014999999257270247}}
+{"id": "sphere_in_hole-025", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00016479998885188252}}
+{"id": "cone_box-025", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00019959999190177768}}
+{"id": "sphere_sphere-026", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.539999544154853e-05}}
+{"id": "cyl_side_by_side-026", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013040000339969993}}
+{"id": "tube_in_hole-026", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013980000221636146}}
+{"id": "daughter_wall-026", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001320000010309741}}
+{"id": "sphere_in_hole-026", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011139998969156295}}
+{"id": "cone_box-026", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013070000568404794}}
+{"id": "sphere_sphere-027", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00014039999223314226}}
+{"id": "cyl_side_by_side-027", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00016730000788811594}}
+{"id": "tube_in_hole-027", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00020979999681003392}}
+{"id": "daughter_wall-027", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00016060000052675605}}
+{"id": "sphere_in_hole-027", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00014819999341852963}}
+{"id": "cone_box-027", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00019869999960064888}}
+{"id": "sphere_sphere-028", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00012709999282378703}}
+{"id": "cyl_side_by_side-028", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00016639998648315668}}
+{"id": "tube_in_hole-028", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00021690000721719116}}
+{"id": "daughter_wall-028", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00019880000036209822}}
+{"id": "sphere_in_hole-028", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00033460000122431666}}
+{"id": "cone_box-028", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0001908999984152615}}
+{"id": "sphere_sphere-029", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 9.270000737160444e-05}}
+{"id": "cyl_side_by_side-029", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011600001016631722}}
+{"id": "tube_in_hole-029", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001542000100016594}}
+{"id": "daughter_wall-029", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011969999468419701}}
+{"id": "sphere_in_hole-029", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013109999417793006}}
+{"id": "cone_box-029", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013689999468624592}}
+{"id": "sphere_sphere-030", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["a__0#0"], "placements": 2, "check_s": 0.00013349999790079892}}
+{"id": "cyl_side_by_side-030", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.0001621999981580302}}
+{"id": "tube_in_hole-030", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00023190000501926988}}
+{"id": "daughter_wall-030", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00019219999376218766}}
+{"id": "sphere_in_hole-030", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00014760000340174884}}
+{"id": "cone_box-030", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00019019999308511615}}
+{"id": "sphere_sphere-031", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.0001331999956164509}}
+{"id": "cyl_side_by_side-031", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017460000526625663}}
+{"id": "tube_in_hole-031", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.0002001000102609396}}
+{"id": "daughter_wall-031", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00016549999418202788}}
+{"id": "sphere_in_hole-031", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00016379999578930438}}
+{"id": "cone_box-031", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00018699999782256782}}
+{"id": "sphere_sphere-032", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00012959999730810523}}
+{"id": "cyl_side_by_side-032", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00018060000729747117}}
+{"id": "tube_in_hole-032", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00018250000721309334}}
+{"id": "daughter_wall-032", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00020090000180061907}}
+{"id": "sphere_in_hole-032", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.0001517000055173412}}
+{"id": "cone_box-032", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00017829998978413641}}
+{"id": "sphere_sphere-033", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.060000254772604e-05}}
+{"id": "cyl_side_by_side-033", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00016740000864956528}}
+{"id": "tube_in_hole-033", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00017670000670477748}}
+{"id": "daughter_wall-033", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00015999999595806003}}
+{"id": "sphere_in_hole-033", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00017160001152660698}}
+{"id": "cone_box-033", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0002010000025620684}}
+{"id": "sphere_sphere-034", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["a__0#0"], "placements": 2, "check_s": 0.00012159999459981918}}
+{"id": "cyl_side_by_side-034", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017609998758416623}}
+{"id": "tube_in_hole-034", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.0001880000054370612}}
+{"id": "daughter_wall-034", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.0001632999919820577}}
+{"id": "sphere_in_hole-034", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00029850000282749534}}
+{"id": "cone_box-034", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00019330000213813037}}
+{"id": "sphere_sphere-035", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 9.440000576432794e-05}}
+{"id": "cyl_side_by_side-035", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012539999443106353}}
+{"id": "tube_in_hole-035", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001343000039923936}}
+{"id": "daughter_wall-035", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013549999857787043}}
+{"id": "sphere_in_hole-035", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001230000052601099}}
+{"id": "cone_box-035", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001520000078016892}}
+{"id": "sphere_sphere-036", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.870000601746142e-05}}
+{"id": "cyl_side_by_side-036", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00018270000873599201}}
+{"id": "tube_in_hole-036", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.0002142000012099743}}
+{"id": "daughter_wall-036", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00018029999046120793}}
+{"id": "sphere_in_hole-036", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00016009999671950936}}
+{"id": "cone_box-036", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0001951999875018373}}
+{"id": "sphere_sphere-037", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.760001219343394e-05}}
+{"id": "cyl_side_by_side-037", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012670000432990491}}
+{"id": "tube_in_hole-037", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013169999874662608}}
+{"id": "daughter_wall-037", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012480000441428274}}
+{"id": "sphere_in_hole-037", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011810001160483807}}
+{"id": "cone_box-037", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00014069999451749027}}
+{"id": "sphere_sphere-038", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.769999840296805e-05}}
+{"id": "cyl_side_by_side-038", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017269999079871923}}
+{"id": "tube_in_hole-038", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.0001922000083141029}}
+{"id": "daughter_wall-038", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.0001618999958736822}}
+{"id": "sphere_in_hole-038", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00019609999435488135}}
+{"id": "cone_box-038", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0002111999929184094}}
+{"id": "sphere_sphere-039", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.679999154992402e-05}}
+{"id": "cyl_side_by_side-039", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017290000687353313}}
+{"id": "tube_in_hole-039", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.000458099995739758}}
+{"id": "daughter_wall-039", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00015920000441838056}}
+{"id": "sphere_in_hole-039", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.0001660999987507239}}
+{"id": "cone_box-039", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00021630000264849514}}
+{"id": "sphere_sphere-040", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 9.440000576432794e-05}}
+{"id": "cyl_side_by_side-040", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017619998834561557}}
+{"id": "tube_in_hole-040", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00018479999562259763}}
+{"id": "daughter_wall-040", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00016909999249037355}}
+{"id": "sphere_in_hole-040", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00015659999917261302}}
+{"id": "cone_box-040", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00018989999080076814}}
+{"id": "sphere_sphere-041", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.510000770911574e-05}}
+{"id": "cyl_side_by_side-041", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001255000097444281}}
+{"id": "tube_in_hole-041", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001370999962091446}}
+{"id": "daughter_wall-041", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001213000068673864}}
+{"id": "sphere_in_hole-041", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001281000004382804}}
+{"id": "cone_box-041", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013689999468624592}}
+{"id": "sphere_sphere-042", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.659999002702534e-05}}
+{"id": "cyl_side_by_side-042", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0002925000007962808}}
+{"id": "tube_in_hole-042", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013749999925494194}}
+{"id": "daughter_wall-042", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013749999925494194}}
+{"id": "sphere_in_hole-042", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001432999997632578}}
+{"id": "cone_box-042", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001419000036548823}}
+{"id": "sphere_sphere-043", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 9.080000745598227e-05}}
+{"id": "cyl_side_by_side-043", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.0001714999962132424}}
+{"id": "tube_in_hole-043", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00019999999494757503}}
+{"id": "daughter_wall-043", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.0001748999929986894}}
+{"id": "sphere_in_hole-043", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00013949999993201345}}
+{"id": "cone_box-043", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00022220000391826034}}
+{"id": "sphere_sphere-044", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.690000686328858e-05}}
+{"id": "cyl_side_by_side-044", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012229999992996454}}
+{"id": "tube_in_hole-044", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00015150000399444252}}
+{"id": "daughter_wall-044", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012990001414436847}}
+{"id": "sphere_in_hole-044", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011490000179037452}}
+{"id": "cone_box-044", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001252000074600801}}
+{"id": "sphere_sphere-045", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00012820000119972974}}
+{"id": "cyl_side_by_side-045", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.0001731000083964318}}
+{"id": "tube_in_hole-045", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.0001905999961309135}}
+{"id": "daughter_wall-045", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00016029999824240804}}
+{"id": "sphere_in_hole-045", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.0001508999994257465}}
+{"id": "cone_box-045", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00020700000459328294}}
+{"id": "sphere_sphere-046", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.22000001790002e-05}}
+{"id": "cyl_side_by_side-046", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011059999815188348}}
+{"id": "tube_in_hole-046", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012540000898297876}}
+{"id": "daughter_wall-046", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00012129999231547117}}
+{"id": "sphere_in_hole-046", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.00011570000788196921}}
+{"id": "cone_box-046", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 0.0001382000045850873}}
+{"id": "sphere_sphere-047", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 8.259998867288232e-05}}
+{"id": "cyl_side_by_side-047", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.0001610000035725534}}
+{"id": "tube_in_hole-047", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00017669999215286225}}
+{"id": "daughter_wall-047", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.0001601999974809587}}
+{"id": "sphere_in_hole-047", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.0001466999965487048}}
+{"id": "cone_box-047", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00021270000434014946}}
+{"id": "sphere_sphere-048", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["a__0#0"], "placements": 2, "check_s": 0.00011870000162161887}}
+{"id": "cyl_side_by_side-048", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00017279999156016856}}
+{"id": "tube_in_hole-048", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00018679999629966915}}
+{"id": "daughter_wall-048", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.00015419999544974416}}
+{"id": "sphere_in_hole-048", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00016789999790489674}}
+{"id": "cone_box-048", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.0001812999980757013}}
+{"id": "sphere_sphere-049", "res": 1000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 2, "check_s": 9.43000050028786e-05}}
+{"id": "cyl_side_by_side-049", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["a__0#0", "b__0#0"], "placements": 2, "check_s": 0.00016719999257475138}}
+{"id": "tube_in_hole-049", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["ring__0#0", "core__0#0"], "placements": 2, "check_s": 0.00018829999316949397}}
+{"id": "daughter_wall-049", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["d__0#0"], "placements": 2, "check_s": 0.000148899998748675}}
+{"id": "sphere_in_hole-049", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["ball__0#0"], "placements": 2, "check_s": 0.00035030000435654074}}
+{"id": "cone_box-049", "res": 1000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["cone__0#0", "box__0#0"], "placements": 2, "check_s": 0.00018139999883715063}}

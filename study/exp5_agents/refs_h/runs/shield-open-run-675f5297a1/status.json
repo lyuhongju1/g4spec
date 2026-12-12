@@ -1,0 +1,15 @@
+{
+ "run_id": "shield-open-run-675f5297a1",
+ "mode": "run",
+ "state": "completed",
+ "pid": 13296,
+ "events_requested": 1000000,
+ "events_done": 1000000,
+ "started_at": "2026-12-10T02:04:29+00:00",
+ "updated_at": "2026-12-10T02:05:41+00:00",
+ "init_s": 0.34,
+ "elapsed_s": 69.77,
+ "rate_hz": 14403.433,
+ "eta_s": 0,
+ "finished_at": "2026-12-10T02:05:41+00:00"
+}

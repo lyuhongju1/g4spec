@@ -1,0 +1,83 @@
+{
+ "g4spec_version": "0.1.1",
+ "run_id": "testem3-run-07fa5bae7e",
+ "mode": "run",
+ "spec_name": "testem3",
+ "spec_sha256": "817847bd2a367b4dd86240412c09b0f186c2dc28d12188bcc0e262445c337338",
+ "geometry_sha256": "5ab5442f717f47aef7a267f81155a3680d74de7083e0e11f3d01f54f620d034c",
+ "gdml_sha256": "428f05a421b8f56b0bbf490421073f666a505cab15dab270694a5a027e5bc4f5",
+ "data_sha256": "b8d31f83e313dbe31f14b93d81ec7de3f8c940a54a5110578d54663a24cabca8",
+ "seed": 9503,
+ "events_requested": 20000,
+ "events_completed": 20000,
+ "stopped_early": null,
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 1.0
+ },
+ "random_engine": "MixMaxRng",
+ "run_manager": "Serial",
+ "versions": {
+  "geant4": "geant4-11-04-patch-01 [MT]",
+  "geant4_version_number": 1141,
+  "geant4_pybind": "0.1.3",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "pyarrow": "26.0.1",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "datasets": {
+  "G4LEDATA": "G4EMLOW8.8",
+  "G4ENSDFSTATEDATA": "G4ENSDFSTATE3.0",
+  "G4LEVELGAMMADATA": "PhotonEvaporation6.1.2",
+  "G4PARTICLEXSDATA": "G4PARTICLEXS4.2",
+  "G4NEUTRONHPDATA": "G4NDL4.7.1",
+  "G4RADIOACTIVEDATA": "RadioactiveDecay6.1.2",
+  "G4SAIDXSDATA": "G4SAIDDATA2.0",
+  "G4PIIDATA": "G4PII1.3",
+  "G4REALSURFACEDATA": "RealSurface2.2",
+  "G4ABLADATA": "G4ABLA3.3",
+  "G4INCLDATA": "G4INCL1.3",
+  "G4CHANNELINGDATA": "G4CHANNELING2.0",
+  "GEANT4_DATA_DIR": [
+   "G4ABLA3.3",
+   "G4CHANNELING2.0",
+   "G4EMLOW8.8",
+   "G4ENSDFSTATE3.0",
+   "G4INCL1.3",
+   "G4NDL4.7.1",
+   "G4PARTICLEXS4.2",
+   "G4PII1.3",
+   "G4SAIDDATA2.0",
+   "PhotonEvaporation6.1.2",
+   "RadioactiveDecay6.1.2",
+   "RealSurface2.2"
+  ]
+ },
+ "started_at": "2026-12-11T20:36:56+00:00",
+ "finished_at": "2026-12-11T20:39:42+00:00",
+ "wall_seconds": 164.633,
+ "invocation": "ref_examples.py refs 4",
+ "files": {
+  "spec.json": {
+   "sha256": "b0b5a6c0215267b3c51682717be3d455bb9c508e6dc63cd8260fb4bc137c6762",
+   "bytes": 1620
+  },
+  "geometry.gdml": {
+   "sha256": "428f05a421b8f56b0bbf490421073f666a505cab15dab270694a5a027e5bc4f5",
+   "bytes": 16552
+  },
+  "events.parquet": {
+   "sha256": "3ba3c2fcd7c55ca38b420e10e72cb0f7b5e5bb342e47e912da8b666b6c0427d0",
+   "bytes": 456166
+  },
+  "cells.parquet": {
+   "sha256": "86927231e6eb31079615ad1016ab75a222b200b47af7c42d4662ab29800ce6fa",
+   "bytes": 5636880
+  },
+  "summary.json": {
+   "sha256": "9a5db88c9643b0ff37b982e719abffaaf6d547f1283c9d49a56a9917d1b3e531",
+   "bytes": 3060
+  }
+ }
+}

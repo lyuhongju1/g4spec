@@ -1,0 +1,47 @@
+== Exp 9 pre-registered analysis
+runs: 630 (F1-F5 576, F6 54)
+Primary (F1-F5, all models pooled)
+  correct: raw 287/288 (99.7%, Wilson 98-100%) | g4spec 288/288 (100.0%, Wilson 99-100%) | Fisher p = 1
+  task as unit: difference g4spec - raw +0.003, task-cluster bootstrap 95% CI [+0.000, +0.010]; Wilcoxon over 1 tasks with a difference p = 1; sign test 1/1 favor g4spec, p = 1
+    per task (raw / g4spec): f1_ag_200mev 9/9 vs 9/9, f1_fe_70mev 9/9 vs 9/9, f1_ge_150mev 9/9 vs 9/9, f1_kapton_50mev 9/9 vs 9/9, f1_plexiglass_100mev 9/9 vs 9/9, f1_polyethylene_30mev 9/9 vs 9/9, f1_polystyrene_150mev 9/9 vs 9/9, f1_ti_15mev 9/9 vs 9/9, f2_air_20mev 9/9 vs 9/9, f2_cesium_iodide_15mev 9/9 vs 9/9, f2_ge_15mev 9/9 vs 9/9, f2_kapton_15mev 9/9 vs 9/9, f2_mylar_15mev 9/9 vs 9/9, f3_al_proton_15mev 9/9 vs 9/9, f3_au_proton_30mev 8/9 vs 9/9, f3_cesium_iodide_proton_5mev 9/9 vs 9/9, f3_cu_alpha_8mev 9/9 vs 9/9, f3_kapton_alpha_15mev 9/9 vs 9/9, f3_mylar_alpha_6mev 9/9 vs 9/9, f3_polystyrene_proton_15mev 9/9 vs 9/9, f4_au_0p08mev 9/9 vs 9/9, f4_cu_0p08mev 9/9 vs 9/9, f4_mo_0p3mev 9/9 vs 9/9, f4_si_3mev 9/9 vs 9/9, f4_silicon_dioxide_1mev 9/9 vs 9/9, f4_sodium_iodide_0p05mev 9/9 vs 9/9, f4_w_0p08mev 9/9 vs 9/9, f4_water_1mev 9/9 vs 9/9, f5_b4a_gap 9/9 vs 9/9, f5_testem11_si 9/9 vs 9/9, f5_testem2_containment 9/9 vs 9/9, f5_testem3_lar 9/9 vs 9/9
+S1 per model
+  claude-haiku-5-5: raw 95/96 (99.0%, Wilson 94-100%) | g4spec 96/96 (100.0%, Wilson 96-100%) | Fisher p = 1
+  claude-opus-5-5: raw 96/96 (100.0%, Wilson 96-100%) | g4spec 96/96 (100.0%, Wilson 96-100%) | Fisher p = 1
+  claude-sonnet-5-5: raw 96/96 (100.0%, Wilson 96-100%) | g4spec 96/96 (100.0%, Wilson 96-100%) | Fisher p = 1
+S2 per family
+  F1: raw 72/72 (100.0%, Wilson 95-100%) | g4spec 72/72 (100.0%, Wilson 95-100%) | Fisher p = 1
+  F2: raw 45/45 (100.0%, Wilson 92-100%) | g4spec 45/45 (100.0%, Wilson 92-100%) | Fisher p = 1
+  F3: raw 62/63 (98.4%, Wilson 92-100%) | g4spec 63/63 (100.0%, Wilson 94-100%) | Fisher p = 1
+  F4: raw 72/72 (100.0%, Wilson 95-100%) | g4spec 72/72 (100.0%, Wilson 95-100%) | Fisher p = 1
+  F5: raw 36/36 (100.0%, Wilson 90-100%) | g4spec 36/36 (100.0%, Wilson 90-100%) | Fisher p = 1
+S3 family F6 (uniform area source, magnetic field)
+  F6: raw 27/27 (100.0%, Wilson 88-100%) | g4spec 27/27 (100.0%, Wilson 88-100%) | Fisher p = 1
+  f6_b1_bone: raw 9/9 (100.0%, Wilson 70-100%) | g4spec 9/9 (100.0%, Wilson 70-100%) | Fisher p = 1
+  f6_field_mu: raw 9/9 (100.0%, Wilson 70-100%) | g4spec 9/9 (100.0%, Wilson 70-100%) | Fisher p = 1
+  f6_field_p: raw 9/9 (100.0%, Wilson 70-100%) | g4spec 9/9 (100.0%, Wilson 70-100%) | Fisher p = 1
+  g4spec-arm F6 runs by route: g4spec only 0, pybind only 0, both 27, neither 0
+S4 verdicts per arm (F1-F5)
+  raw: correct 287, wrong 1, false_alarm 0, no_answer 0
+  g4spec: correct 288, wrong 0, false_alarm 0, no_answer 0
+S5 process outcomes (F1-F5): median [IQR] raw vs g4spec, Mann-Whitney U
+  claude-haiku-5-5   cost         raw 0.012 [0.00954-0.0153] | g4spec 0.0044 [0.00341-0.00586] | p = 1.05e-26
+  claude-haiku-5-5   turns        raw 20.5 [17-27] | g4spec 7 [5-8] | p = 2.7e-30
+  claude-haiku-5-5   failed_cmds  raw 0 [0-1] | g4spec 0 [0-1] | p = 0.308
+  claude-haiku-5-5   seconds      raw 132 [94.9-198] | g4spec 53.5 [32.1-85.8] | p = 5.47e-15
+  claude-opus-5-5    cost         raw 0.067 [0.0536-0.0853] | g4spec 0.0849 [0.0773-0.101] | p = 1.06e-07
+  claude-opus-5-5    turns        raw 4 [3-6] | g4spec 5 [4-6] | p = 0.00302
+  claude-opus-5-5    failed_cmds  raw 0 [0-0] | g4spec 0 [0-0] | p = 0.00148
+  claude-opus-5-5    seconds      raw 35.6 [23.2-66.2] | g4spec 34.9 [25.1-47] | p = 0.537
+  claude-sonnet-5-5  cost         raw 0.0422 [0.0343-0.065] | g4spec 0.0389 [0.0334-0.0435] | p = 0.000825
+  claude-sonnet-5-5  turns        raw 6 [5-8] | g4spec 3.5 [3-4] | p = 3.26e-22
+  claude-sonnet-5-5  failed_cmds  raw 0 [0-1] | g4spec 0 [0-0] | p = 2.26e-07
+  claude-sonnet-5-5  seconds      raw 46.4 [25.6-70.3] | g4spec 25.8 [18.4-30.9] | p = 4.08e-10
+  all                cost         raw 0.0422 [0.0154-0.0666] | g4spec 0.0388 [0.0059-0.0769] | p = 0.0316
+  all                turns        raw 7 [4-18] | g4spec 5 [4-6] | p = 1.78e-14
+  all                failed_cmds  raw 0 [0-1] | g4spec 0 [0-0] | p = 1.17e-06
+  all                seconds      raw 63.2 [31.9-120] | g4spec 33.2 [24.8-53.1] | p = 2.59e-14
+S6 tool use
+  g4spec arm runs that used geant4-pybind: 31 of 315 (F1-F5: 4)
+  raw arm runs that called g4spec: 4
+  answers given in a unit other than the one asked for: 0
+total cost $29.88

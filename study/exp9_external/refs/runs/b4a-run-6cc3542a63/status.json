@@ -1,0 +1,15 @@
+{
+ "run_id": "b4a-run-6cc3542a63",
+ "mode": "run",
+ "state": "completed",
+ "pid": 15804,
+ "events_requested": 40000,
+ "events_done": 40000,
+ "started_at": "2026-12-11T20:36:56+00:00",
+ "updated_at": "2026-12-11T20:38:11+00:00",
+ "init_s": 0.67,
+ "elapsed_s": 72.47,
+ "rate_hz": 570.584,
+ "eta_s": 0,
+ "finished_at": "2026-12-11T20:38:11+00:00"
+}

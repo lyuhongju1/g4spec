@@ -1,0 +1,61 @@
+{
+ "run_id": "crystal-calorimeter-run-e5e0f153de",
+ "mode": "run",
+ "spec_name": "crystal_calorimeter",
+ "spec_sha256": "322ce1bd0fff9458535001f3c90c32109e7b72b9593936568be8bcaaefc1768d",
+ "geometry_sha256": "43574c348864b38b298ed44ba1d0bdb86c826cb5613d865648fdc8d18366df9b",
+ "events": 300,
+ "seed": 24,
+ "max_seconds": null,
+ "source": {
+  "particle": "e-",
+  "energy": 2000.0,
+  "position": [
+   0.0,
+   0.0,
+   -200.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   2.0,
+   2.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  300.0,
+  300.0,
+  500.0
+ ],
+ "scored": [
+  {
+   "name": "crystal",
+   "depth": 0,
+   "n_index": 25,
+   "grid": [
+    5,
+    5,
+    1
+   ],
+   "index_volume": "crystal",
+   "material": "G4_PbWO4",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": false,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "run_silent.py C:/Users/lyuho/Downloads/g4spec-work/g4spec C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp4_silent\\out"
+}

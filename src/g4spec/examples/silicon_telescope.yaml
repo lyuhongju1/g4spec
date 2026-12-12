@@ -1,0 +1,45 @@
+# Beam telescope: six 300 um silicon planes, each glued to a 100 um Kapton backing,
+# inside a module envelope that is repeated along the beam.
+# The production cut is lowered because the sensors are thin.
+name: silicon_telescope
+description: 6 planes of 300 um silicon, 5 cm apart, 10 GeV pions
+
+world:
+  material: G4_AIR
+  size: [20 cm, 20 cm, 60 cm]
+
+volumes:
+  - name: plane
+    shape: {type: box, size: [4 cm, 4 cm, 1 mm]}
+    material: G4_AIR                    # envelope that keeps sensor and backing together
+    position: [0, 0, -12.5 cm]
+    repeat: {count: 6, pitch: 5 cm, axis: z, anchor: first}
+
+  - name: sensor
+    shape: {type: box, size: [2 cm, 2 cm, 300 um]}
+    material: G4_Si
+    parent: plane
+    position: [0, 0, -0.15 mm]          # relative to the centre of 'plane'
+    sensitive: true                     # indexed by the copy number of 'plane'
+
+  - name: backing
+    shape: {type: box, size: [4 cm, 4 cm, 100 um]}
+    material: G4_KAPTON
+    parent: plane
+    position: [0, 0, 0.05 mm]
+
+source:
+  particle: pi-
+  energy: 10 GeV
+  position: [0, 0, -25 cm]
+  direction: [0, 0, 1]
+  position_sigma: [3 mm, 3 mm, 0]
+  angle_sigma: 0.5 mrad
+
+physics:
+  list: FTFP_BERT_EMZ                   # most precise electromagnetic option
+  production_cut: 50 um
+
+run:
+  events: 2000
+  seed: 1

@@ -1,0 +1,146 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 1,
+ "issues": [
+  {
+   "code": "PRODUCTION_CUT_COARSE",
+   "severity": "warning",
+   "path": "physics.production_cut",
+   "message": "the production cut (1 mm) is not small compared with sensitive volume 'si' (1 mm thick); energy deposits in thin layers then depend on the cut",
+   "hint": "Set physics.production_cut to about 0.2 mm or less."
+  }
+ ],
+ "summary": {
+  "name": "testem11",
+  "spec_hash": "bd2256920110c2781ce59afb68902d141c3c01760c10fdff5ea1c62c639cc433",
+  "geometry_hash": "81795e8ded4434037cd1b4477a92658f1c10f36388268acc7a8df1e24af68039",
+  "world": {
+   "size_mm": [
+    10.0,
+    10.0,
+    10.0
+   ],
+   "material": "G4_Galactic"
+  },
+  "volumes": [
+   {
+    "name": "si",
+    "shape": "box",
+    "material": "G4_Si",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -0.5,
+      -0.5,
+      0.0
+     ],
+     "max": [
+      0.5,
+      0.5,
+      1.0
+     ]
+    },
+    "volume_cm3": 0.001,
+    "mass_kg": 2.33e-06,
+    "scoring": {
+     "index_volume": "si",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_Galactic",
+    "density_g_cm3": 1e-25,
+    "x0_cm": 6.30435e+26,
+    "lambda_int_cm": 1e+22,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Si",
+    "density_g_cm3": 2.33,
+    "x0_cm": 9.36607,
+    "lambda_int_cm": 45.6603,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 2.33e-06,
+  "n_placements": 1,
+  "source": {
+   "particle": "e-",
+   "energy_MeV": 0.5
+  },
+  "physics_list": "FTFP_BERT_EMY",
+  "events": 400000,
+  "seed": 9504,
+  "beam_axis": {
+   "path_mm": 5.001,
+   "total_x0": 0.0106768,
+   "total_lambda_int": 0.00219009,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_Galactic",
+     "length_mm": 4.001,
+     "x0": 6.34641e-28,
+     "lambda_int": 4.001e-23,
+     "crossings": 2
+    },
+    {
+     "volume": "si",
+     "material": "G4_Si",
+     "length_mm": 1.0,
+     "x0": 0.0106768,
+     "lambda_int": 0.00219009,
+     "crossings": 1
+    }
+   ],
+   "first_sensitive_at_mm": 0.001,
+   "n_segments": 3,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 0.0,
+     "to_mm": 0.001,
+     "length_mm": 0.001,
+     "x0": 1.58621e-31,
+     "lambda_int": 1e-26
+    },
+    {
+     "volume": "si",
+     "copy": 0,
+     "material": "G4_Si",
+     "from_mm": 0.001,
+     "to_mm": 1.001,
+     "length_mm": 1.0,
+     "x0": 0.0106768,
+     "lambda_int": 0.00219009
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 1.001,
+     "to_mm": 5.001,
+     "length_mm": 4.0,
+     "x0": 6.34482e-28,
+     "lambda_int": 4e-23
+    }
+   ]
+  }
+ }
+}

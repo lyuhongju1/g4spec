@@ -1,0 +1,61 @@
+{
+ "run_id": "silicon-telescope-run-d62892a07b",
+ "mode": "run",
+ "spec_name": "silicon_telescope",
+ "spec_sha256": "63e69fe0822d8dfd09cca0373b0f6b56fcf5c93ffa462a0afca97eb3dc61c386",
+ "geometry_sha256": "51e80aeaf3c93c21945d4fd062d1bae2f9211d9657faeb1facc2672c0712adb6",
+ "events": 3000,
+ "seed": 23,
+ "max_seconds": null,
+ "source": {
+  "particle": "pi-",
+  "energy": 10000.0,
+  "position": [
+   0.0,
+   0.0,
+   -250.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   3.0,
+   3.0,
+   0.0
+  ],
+  "angle_sigma": 0.0005,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT_EMZ",
+  "production_cut": 0.05
+ },
+ "world_half": [
+  100.0,
+  100.0,
+  300.0
+ ],
+ "scored": [
+  {
+   "name": "sensor",
+   "depth": 1,
+   "n_index": 6,
+   "grid": [
+    1,
+    1,
+    6
+   ],
+   "index_volume": "plane",
+   "material": "G4_Si",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": false,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "run_silent.py C:/Users/lyuho/Downloads/g4spec-work/g4spec C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp4_silent\\out"
+}

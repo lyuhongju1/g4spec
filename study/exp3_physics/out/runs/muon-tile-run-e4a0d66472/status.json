@@ -1,0 +1,15 @@
+{
+ "run_id": "muon-tile-run-e4a0d66472",
+ "mode": "run",
+ "state": "completed",
+ "pid": 27760,
+ "events_requested": 20000,
+ "events_done": 20000,
+ "started_at": "2026-12-09T17:33:42+00:00",
+ "updated_at": "2026-12-09T17:33:44+00:00",
+ "init_s": 0.48,
+ "elapsed_s": 0.94,
+ "rate_hz": 3648.304,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T17:33:44+00:00"
+}

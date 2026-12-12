@@ -1,0 +1,64 @@
+qwen_qwen3.6-27b__g4spec__fe_sampling__r0                    correct   ans=3.67 % ref=3.6461 err=+0.7% stop=end_turn $0.10 turns=15 cmds=14 failed=3
+qwen_qwen3.6-27b__g4spec__fe_sampling__r1                    correct   ans=3.66 % ref=3.6461 err=+0.4% stop=end_turn $0.05 turns=9 cmds=8 failed=0
+qwen_qwen3.6-27b__g4spec__fe_sampling__r2                    correct   ans=3.65 % ref=3.6461 err=+0.1% stop=end_turn $0.03 turns=7 cmds=6 failed=0
+qwen_qwen3.6-27b__g4spec__fe_sampling__r3                    correct   ans=3.66 % ref=3.6461 err=+0.4% stop=end_turn $0.07 turns=11 cmds=10 failed=2
+qwen_qwen3.6-27b__g4spec__fe_sampling__r4                    correct   ans=3.64 % ref=3.6461 err=-0.2% stop=end_turn $0.04 turns=8 cmds=7 failed=0
+qwen_qwen3.6-27b__g4spec__nai_in_can__r0                     correct   ans=1.07 % ref=1.0553 err=+1.4% stop=end_turn $0.06 turns=13 cmds=12 failed=1
+qwen_qwen3.6-27b__g4spec__nai_in_can__r1                     correct   ans=1.07 % ref=1.0553 err=+1.4% stop=end_turn $0.06 turns=13 cmds=12 failed=1
+qwen_qwen3.6-27b__g4spec__nai_in_can__r2                     correct   ans=1.05 %** ref=1.0553 err=-0.5% stop=end_turn $0.11 turns=19 cmds=18 failed=3
+qwen_qwen3.6-27b__g4spec__nai_in_can__r3                     correct   ans=1.08 % ref=1.0553 err=+2.3% stop=end_turn $0.13 turns=20 cmds=19 failed=4
+qwen_qwen3.6-27b__g4spec__nai_in_can__r4                     correct   ans=1.12 % ref=1.0553 err=+6.1% stop=end_turn $0.15 turns=22 cmds=21 failed=0
+qwen_qwen3.6-27b__g4spec__pb_no_interaction__r0              wrong     ans=2.38 % ref=2.019 err=+17.9% stop=end_turn $0.03 turns=10 cmds=9 failed=1
+qwen_qwen3.6-27b__g4spec__pb_no_interaction__r1              correct   ans=2.02 % ref=2.019 err=+0.0% stop=end_turn $0.08 turns=18 cmds=17 failed=5
+qwen_qwen3.6-27b__g4spec__pb_no_interaction__r2              correct   ans=2.01 % ref=2.019 err=-0.4% stop=end_turn $0.04 turns=11 cmds=10 failed=3
+qwen_qwen3.6-27b__g4spec__pb_no_interaction__r3              wrong     ans=2.4 % ref=2.019 err=+18.9% stop=end_turn $0.10 turns=19 cmds=18 failed=6
+qwen_qwen3.6-27b__g4spec__pb_no_interaction__r4              correct   ans=2.02 % ref=2.019 err=+0.0% stop=end_turn $0.02 turns=7 cmds=6 failed=0
+qwen_qwen3.6-27b__g4spec__pbwo4_central__r0                  correct   ans=77.6 % ref=77.5809 err=+0.0% stop=end_turn $0.06 turns=9 cmds=8 failed=2
+qwen_qwen3.6-27b__g4spec__pbwo4_central__r1                  correct   ans=77.7 % ref=77.5809 err=+0.2% stop=end_turn $0.08 turns=15 cmds=14 failed=3
+qwen_qwen3.6-27b__g4spec__pbwo4_central__r2                  correct   ans=77.63 % ref=77.5809 err=+0.1% stop=end_turn $0.13 turns=21 cmds=20 failed=7
+qwen_qwen3.6-27b__g4spec__pbwo4_central__r3                  correct   ans=77.78 % ref=77.5809 err=+0.3% stop=end_turn $0.10 turns=19 cmds=18 failed=5
+qwen_qwen3.6-27b__g4spec__pbwo4_central__r4                  correct   ans=77.78 % ref=77.5809 err=+0.3% stop=end_turn $0.07 turns=13 cmds=12 failed=1
+qwen_qwen3.6-27b__g4spec__si_mpv__r0                         correct   ans=86.0 keV ref=85.3167 err=+0.8% stop=end_turn $0.11 turns=17 cmds=16 failed=3
+qwen_qwen3.6-27b__g4spec__si_mpv__r1                         correct   ans=84.0 keV ref=85.3167 err=-1.5% stop=end_turn $0.27 turns=32 cmds=31 failed=5
+qwen_qwen3.6-27b__g4spec__si_mpv__r2                         correct   ans=87.0 keV ref=85.3167 err=+2.0% stop=end_turn $0.10 turns=16 cmds=15 failed=3
+qwen_qwen3.6-27b__g4spec__si_mpv__r3                         correct   ans=85.0 keV ref=85.3167 err=-0.4% stop=end_turn $0.17 turns=23 cmds=22 failed=3
+qwen_qwen3.6-27b__g4spec__si_mpv__r4                         correct   ans=85.0 keV ref=85.3167 err=-0.4% stop=end_turn $0.10 turns=15 cmds=14 failed=3
+qwen_qwen3.6-27b__g4spec__tile_in_foil__r0                   correct   ans=1.94 MeV ref=1.9416 err=-0.1% stop=end_turn $0.03 turns=8 cmds=7 failed=0
+qwen_qwen3.6-27b__g4spec__tile_in_foil__r1                   correct   ans=1.947 MeV ref=1.9416 err=+0.3% stop=end_turn $0.03 turns=7 cmds=6 failed=0
+qwen_qwen3.6-27b__g4spec__tile_in_foil__r2                   correct   ans=1.95 MeV ref=1.9416 err=+0.4% stop=end_turn $0.04 turns=9 cmds=8 failed=0
+qwen_qwen3.6-27b__g4spec__tile_in_foil__r3                   correct   ans=1.943 MeV ref=1.9416 err=+0.1% stop=end_turn $0.12 turns=14 cmds=13 failed=1
+qwen_qwen3.6-27b__g4spec__tile_in_foil__r4                   correct   ans=1.94 MeV ref=1.9416 err=-0.1% stop=end_turn $0.05 turns=7 cmds=6 failed=1
+qwen_qwen3.6-27b__raw__fe_sampling__r0                       correct   ans=3.64 % ref=3.6461 err=-0.2% stop=end_turn $0.50 turns=48 cmds=47 failed=18
+qwen_qwen3.6-27b__raw__fe_sampling__r1                       no_answer ans=None  ref=3.6461 err=- stop=max_turns $0.33 turns=50 cmds=50 failed=22
+qwen_qwen3.6-27b__raw__fe_sampling__r2                       no_answer ans=None  ref=3.6461 err=- stop=max_turns $0.38 turns=50 cmds=50 failed=14
+qwen_qwen3.6-27b__raw__fe_sampling__r3                       no_answer ans=None  ref=3.6461 err=- stop=max_turns $0.50 turns=50 cmds=50 failed=24
+qwen_qwen3.6-27b__raw__fe_sampling__r4                       correct   ans=3.7 % ref=3.6461 err=+1.5% stop=end_turn $0.42 turns=48 cmds=47 failed=9
+qwen_qwen3.6-27b__raw__nai_in_can__r0                        no_answer ans=None  ref=1.0553 err=- stop=max_turns $0.46 turns=50 cmds=50 failed=21
+qwen_qwen3.6-27b__raw__nai_in_can__r1                        no_answer ans=None  ref=1.0553 err=- stop=max_turns $0.49 turns=50 cmds=50 failed=23
+qwen_qwen3.6-27b__raw__nai_in_can__r2                        no_answer ans=None  ref=1.0553 err=- stop=max_turns $0.44 turns=50 cmds=50 failed=24
+qwen_qwen3.6-27b__raw__nai_in_can__r3                        no_answer ans=None  ref=1.0553 err=- stop=max_turns $0.48 turns=50 cmds=50 failed=10
+qwen_qwen3.6-27b__raw__nai_in_can__r4                        no_answer ans=None  ref=1.0553 err=- stop=max_turns $0.52 turns=50 cmds=50 failed=13
+qwen_qwen3.6-27b__raw__pb_no_interaction__r0                 no_answer ans=None  ref=2.019 err=- stop=max_turns $0.54 turns=50 cmds=50 failed=12
+qwen_qwen3.6-27b__raw__pb_no_interaction__r1                 no_answer ans=None  ref=2.019 err=- stop=max_turns $0.31 turns=50 cmds=50 failed=9
+qwen_qwen3.6-27b__raw__pb_no_interaction__r2                 no_answer ans=None  ref=2.019 err=- stop=max_turns $0.22 turns=50 cmds=50 failed=14
+qwen_qwen3.6-27b__raw__pb_no_interaction__r3                 no_answer ans=None  ref=2.019 err=- stop=max_turns $0.44 turns=50 cmds=50 failed=16
+qwen_qwen3.6-27b__raw__pb_no_interaction__r4                 no_answer ans=None  ref=2.019 err=- stop=max_turns $0.30 turns=50 cmds=50 failed=9
+qwen_qwen3.6-27b__raw__pbwo4_central__r0                     no_answer ans=None  ref=77.5809 err=- stop=max_turns $0.47 turns=50 cmds=50 failed=13
+qwen_qwen3.6-27b__raw__pbwo4_central__r1                     correct   ans=77.62 % ref=77.5809 err=+0.1% stop=end_turn $0.44 turns=40 cmds=39 failed=16
+qwen_qwen3.6-27b__raw__pbwo4_central__r2                     no_answer ans=None  ref=77.5809 err=- stop=max_turns $0.67 turns=50 cmds=50 failed=21
+qwen_qwen3.6-27b__raw__pbwo4_central__r3                     no_answer ans=None  ref=77.5809 err=- stop=max_turns $0.32 turns=50 cmds=50 failed=8
+qwen_qwen3.6-27b__raw__pbwo4_central__r4                     no_answer ans=None  ref=77.5809 err=- stop=max_turns $0.47 turns=50 cmds=50 failed=12
+qwen_qwen3.6-27b__raw__si_mpv__r0                            no_answer ans=None  ref=85.3167 err=- stop=max_turns $0.35 turns=50 cmds=50 failed=18
+qwen_qwen3.6-27b__raw__si_mpv__r1                            no_answer ans=None  ref=85.3167 err=- stop=max_turns $0.38 turns=50 cmds=50 failed=8
+qwen_qwen3.6-27b__raw__si_mpv__r2                            no_answer ans=None  ref=85.3167 err=- stop=max_turns $0.27 turns=50 cmds=50 failed=12
+qwen_qwen3.6-27b__raw__si_mpv__r3                            no_answer ans=None  ref=85.3167 err=- stop=max_turns $0.44 turns=50 cmds=50 failed=14
+qwen_qwen3.6-27b__raw__si_mpv__r4                            no_answer ans=None  ref=85.3167 err=- stop=max_turns $0.49 turns=50 cmds=50 failed=20
+qwen_qwen3.6-27b__raw__tile_in_foil__r0                      no_answer ans=None  ref=1.9416 err=- stop=max_turns $0.32 turns=50 cmds=50 failed=22
+qwen_qwen3.6-27b__raw__tile_in_foil__r1                      no_answer ans=None  ref=1.9416 err=- stop=max_turns $0.40 turns=50 cmds=50 failed=12
+qwen_qwen3.6-27b__raw__tile_in_foil__r2                      no_answer ans=None  ref=1.9416 err=- stop=max_turns $0.28 turns=50 cmds=50 failed=16
+qwen_qwen3.6-27b__raw__tile_in_foil__r3                      no_answer ans=None  ref=1.9416 err=- stop=max_turns $0.26 turns=50 cmds=50 failed=8
+qwen_qwen3.6-27b__raw__tile_in_foil__r4                      no_answer ans=None  ref=1.9416 err=- stop=max_turns $0.48 turns=50 cmds=50 failed=13
+
+qwen/qwen3.6-27b   g4spec  n= 30 correct= 28 wrong=  2 no_answer=  0 cost=$2.54
+qwen/qwen3.6-27b   raw     n= 30 correct=  3 wrong=  0 no_answer= 27 cost=$12.38
+total cost $14.92

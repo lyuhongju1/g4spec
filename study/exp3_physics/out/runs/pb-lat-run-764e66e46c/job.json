@@ -1,0 +1,321 @@
+{
+ "run_id": "pb-lat-run-764e66e46c",
+ "mode": "run",
+ "spec_name": "pb_lat",
+ "spec_sha256": "c2150324365b2cbdf634fe7abffac1408f466f231a39b7eee167de8f0d1dd53e",
+ "geometry_sha256": "052c0aa61ebd65f9747357f24de4b43e475d2171566b0a640e66d575c5a41515",
+ "events": 300,
+ "seed": 13,
+ "max_seconds": null,
+ "source": {
+  "particle": "e-",
+  "energy": 10000.0,
+  "position": [
+   0.0,
+   0.0,
+   -50.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  500.0,
+  500.0,
+  500.0
+ ],
+ "scored": [
+  {
+   "name": "ring00",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring00",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring01",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring01",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring02",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring02",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring03",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring03",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring04",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring04",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring05",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring05",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring06",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring06",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring07",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring07",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring08",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring08",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring09",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring09",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring10",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring10",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring11",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring11",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring12",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring12",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring13",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring13",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring14",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring14",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring15",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring15",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring16",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring16",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring17",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring17",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring18",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring18",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "ring19",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ring19",
+   "material": "G4_Pb",
+   "sensitive": true
+  },
+  {
+   "name": "outer",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "outer",
+   "material": "G4_Pb",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "run_physics.py C:/Users/lyuho/Downloads/g4spec-work/g4spec C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp3_physics\\out"
+}

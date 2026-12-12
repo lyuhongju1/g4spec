@@ -1,0 +1,15 @@
+{
+ "run_id": "shield-wall-run-ae6db4ba5e",
+ "mode": "run",
+ "state": "completed",
+ "pid": 26984,
+ "events_requested": 1000000,
+ "events_done": 1000000,
+ "started_at": "2026-12-10T02:03:29+00:00",
+ "updated_at": "2026-12-10T02:04:29+00:00",
+ "init_s": 0.31,
+ "elapsed_s": 57.78,
+ "rate_hz": 17726.875,
+ "eta_s": 0,
+ "finished_at": "2026-12-10T02:04:29+00:00"
+}

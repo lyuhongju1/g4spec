@@ -1,0 +1,15 @@
+{
+ "run_id": "pb-long-run-34d0042a74",
+ "mode": "run",
+ "state": "completed",
+ "pid": 2456,
+ "events_requested": 1000,
+ "events_done": 1000,
+ "started_at": "2026-12-09T17:33:49+00:00",
+ "updated_at": "2026-12-09T17:34:21+00:00",
+ "init_s": 1.13,
+ "elapsed_s": 28.42,
+ "rate_hz": 75.483,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T17:34:21+00:00"
+}

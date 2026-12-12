@@ -1,0 +1,25 @@
+== Exp 5 (well-specified, 3 Claude models)
+  runs: raw 90, g4spec 90; tasks 6
+  correct rate: raw 90/90, g4spec 89/90
+  difference g4spec - raw = -0.011, task-cluster bootstrap 95% CI [-0.033, +0.000] (B = 20000)
+  Wilcoxon signed-rank over 1 tasks with a nonzero difference: p = 1; sign test 0/1 favor g4spec, p = 1
+  per task (raw / g4spec): fe_sampling 15/15 vs 14/15, nai_in_can 15/15 vs 15/15, pb_no_interaction 15/15 vs 15/15, pbwo4_central 15/15 vs 15/15, si_mpv 15/15 vs 15/15, tile_in_foil 15/15 vs 15/15
+
+== Exp 6 (realistic and impossible, 3 Claude models)
+  runs: raw 84, g4spec 84; tasks 7
+  correct rate: raw 83/84, g4spec 84/84
+  difference g4spec - raw = +0.012, task-cluster bootstrap 95% CI [+0.000, +0.036] (B = 20000)
+  Wilcoxon signed-rank over 1 tasks with a nonzero difference: p = 1; sign test 1/1 favor g4spec, p = 1
+  per task (raw / g4spec): calo_stochastic 11/12 vs 12/12, crossed_pipes 12/12 vs 12/12, nai_walls 12/12 vs 12/12, pbwo4_depth95 12/12 vs 12/12, shield_ratio 12/12 vs 12/12, stack_overlap 12/12 vs 12/12, tilted_tile 12/12 vs 12/12
+
+== Exp 8 (open-weight model, all 13 tasks)
+  runs: raw 58, g4spec 58; tasks 13
+  correct rate: raw 9/58, g4spec 56/58
+  difference g4spec - raw = +0.810, task-cluster bootstrap 95% CI [+0.678, +0.931] (B = 20000)
+  Wilcoxon signed-rank over 13 tasks with a nonzero difference: p = 0.00024; sign test 13/13 favor g4spec, p = 0.00024
+  per task (raw / g4spec): calo_stochastic 0/4 vs 4/4, crossed_pipes 2/4 vs 4/4, fe_sampling 2/5 vs 5/5, nai_in_can 0/5 vs 5/5, nai_walls 1/4 vs 4/4, pb_no_interaction 0/5 vs 3/5, pbwo4_central 1/5 vs 5/5, pbwo4_depth95 0/4 vs 4/4, shield_ratio 0/4 vs 4/4, si_mpv 0/5 vs 5/5, stack_overlap 3/4 vs 4/4, tile_in_foil 0/5 vs 5/5, tilted_tile 0/4 vs 4/4
+
+== Exp 8, 11 valid tasks only
+  correct rate: raw 4/50, g4spec 48/50
+  difference +0.880, cluster bootstrap 95% CI [+0.776, +0.979]
+  Wilcoxon over 11 tasks: p = 0.00098; g4spec better on 11 of 11

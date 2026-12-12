@@ -1,0 +1,709 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "pb_long",
+  "spec_hash": "145f5897700080563eb7f89f1d63dcadf2ee448c2d8fe8eb903cd143d2b64462",
+  "geometry_hash": "72ae3d726d7f90f462c3cde63b4b5cc9ddc7ab1c650ba4ba32b4d9ecefd6ae9b",
+  "world": {
+   "size_mm": [
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "material": "G4_Galactic"
+  },
+  "volumes": [
+   {
+    "name": "slice",
+    "shape": "box",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 80,
+    "instances": 80,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -200.0,
+      -200.0,
+      0.0
+     ],
+     "max": [
+      200.0,
+      200.0,
+      224.48
+     ]
+    },
+    "volume_cm3": 448.96,
+    "mass_kg": 407.656,
+    "scoring": {
+     "index_volume": "slice",
+     "n_index": 80,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      80
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_Galactic",
+    "density_g_cm3": 1e-25,
+    "x0_cm": 6.30435e+26,
+    "lambda_int_cm": 1e+22,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Pb",
+    "density_g_cm3": 11.35,
+    "x0_cm": 0.561253,
+    "lambda_int_cm": 18.2479,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 407.656,
+  "n_placements": 80,
+  "source": {
+   "particle": "e-",
+   "energy_MeV": 10000.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 300,
+  "seed": 12,
+  "beam_axis": {
+   "path_mm": 550.0,
+   "total_x0": 39.9962,
+   "total_lambda_int": 1.23017,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_Galactic",
+     "length_mm": 325.52,
+     "x0": 5.16342e-26,
+     "lambda_int": 3.2552e-21,
+     "crossings": 2
+    },
+    {
+     "volume": "slice",
+     "material": "G4_Pb",
+     "length_mm": 224.48,
+     "x0": 39.9962,
+     "lambda_int": 1.23017,
+     "crossings": 80
+    }
+   ],
+   "first_sensitive_at_mm": 50.0,
+   "n_segments": 82,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 0.0,
+     "to_mm": 50.0,
+     "length_mm": 50.0,
+     "x0": 7.93103e-27,
+     "lambda_int": 5e-22
+    },
+    {
+     "volume": "slice",
+     "copy": 0,
+     "material": "G4_Pb",
+     "from_mm": 50.0,
+     "to_mm": 52.806,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 1,
+     "material": "G4_Pb",
+     "from_mm": 52.806,
+     "to_mm": 55.612,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 2,
+     "material": "G4_Pb",
+     "from_mm": 55.612,
+     "to_mm": 58.418,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 3,
+     "material": "G4_Pb",
+     "from_mm": 58.418,
+     "to_mm": 61.224,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 4,
+     "material": "G4_Pb",
+     "from_mm": 61.224,
+     "to_mm": 64.03,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 5,
+     "material": "G4_Pb",
+     "from_mm": 64.03,
+     "to_mm": 66.836,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 6,
+     "material": "G4_Pb",
+     "from_mm": 66.836,
+     "to_mm": 69.642,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 7,
+     "material": "G4_Pb",
+     "from_mm": 69.642,
+     "to_mm": 72.448,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 8,
+     "material": "G4_Pb",
+     "from_mm": 72.448,
+     "to_mm": 75.254,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 9,
+     "material": "G4_Pb",
+     "from_mm": 75.254,
+     "to_mm": 78.06,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 10,
+     "material": "G4_Pb",
+     "from_mm": 78.06,
+     "to_mm": 80.866,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 11,
+     "material": "G4_Pb",
+     "from_mm": 80.866,
+     "to_mm": 83.672,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 12,
+     "material": "G4_Pb",
+     "from_mm": 83.672,
+     "to_mm": 86.478,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 13,
+     "material": "G4_Pb",
+     "from_mm": 86.478,
+     "to_mm": 89.284,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 14,
+     "material": "G4_Pb",
+     "from_mm": 89.284,
+     "to_mm": 92.09,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 15,
+     "material": "G4_Pb",
+     "from_mm": 92.09,
+     "to_mm": 94.896,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 16,
+     "material": "G4_Pb",
+     "from_mm": 94.896,
+     "to_mm": 97.702,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 17,
+     "material": "G4_Pb",
+     "from_mm": 97.702,
+     "to_mm": 100.508,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 18,
+     "material": "G4_Pb",
+     "from_mm": 100.508,
+     "to_mm": 103.314,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 19,
+     "material": "G4_Pb",
+     "from_mm": 103.314,
+     "to_mm": 106.12,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 20,
+     "material": "G4_Pb",
+     "from_mm": 106.12,
+     "to_mm": 108.926,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 21,
+     "material": "G4_Pb",
+     "from_mm": 108.926,
+     "to_mm": 111.732,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 22,
+     "material": "G4_Pb",
+     "from_mm": 111.732,
+     "to_mm": 114.538,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 23,
+     "material": "G4_Pb",
+     "from_mm": 114.538,
+     "to_mm": 117.344,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 24,
+     "material": "G4_Pb",
+     "from_mm": 117.344,
+     "to_mm": 120.15,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 25,
+     "material": "G4_Pb",
+     "from_mm": 120.15,
+     "to_mm": 122.956,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 26,
+     "material": "G4_Pb",
+     "from_mm": 122.956,
+     "to_mm": 125.762,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 27,
+     "material": "G4_Pb",
+     "from_mm": 125.762,
+     "to_mm": 128.568,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 28,
+     "material": "G4_Pb",
+     "from_mm": 128.568,
+     "to_mm": 131.374,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 29,
+     "material": "G4_Pb",
+     "from_mm": 131.374,
+     "to_mm": 134.18,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 30,
+     "material": "G4_Pb",
+     "from_mm": 134.18,
+     "to_mm": 136.986,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 31,
+     "material": "G4_Pb",
+     "from_mm": 136.986,
+     "to_mm": 139.792,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 32,
+     "material": "G4_Pb",
+     "from_mm": 139.792,
+     "to_mm": 142.598,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 33,
+     "material": "G4_Pb",
+     "from_mm": 142.598,
+     "to_mm": 145.404,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 34,
+     "material": "G4_Pb",
+     "from_mm": 145.404,
+     "to_mm": 148.21,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 35,
+     "material": "G4_Pb",
+     "from_mm": 148.21,
+     "to_mm": 151.016,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 36,
+     "material": "G4_Pb",
+     "from_mm": 151.016,
+     "to_mm": 153.822,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 37,
+     "material": "G4_Pb",
+     "from_mm": 153.822,
+     "to_mm": 156.628,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 38,
+     "material": "G4_Pb",
+     "from_mm": 156.628,
+     "to_mm": 159.434,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 39,
+     "material": "G4_Pb",
+     "from_mm": 159.434,
+     "to_mm": 162.24,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 40,
+     "material": "G4_Pb",
+     "from_mm": 162.24,
+     "to_mm": 165.046,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 41,
+     "material": "G4_Pb",
+     "from_mm": 165.046,
+     "to_mm": 167.852,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 42,
+     "material": "G4_Pb",
+     "from_mm": 167.852,
+     "to_mm": 170.658,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 43,
+     "material": "G4_Pb",
+     "from_mm": 170.658,
+     "to_mm": 173.464,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 44,
+     "material": "G4_Pb",
+     "from_mm": 173.464,
+     "to_mm": 176.27,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 45,
+     "material": "G4_Pb",
+     "from_mm": 176.27,
+     "to_mm": 179.076,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 46,
+     "material": "G4_Pb",
+     "from_mm": 179.076,
+     "to_mm": 181.882,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 47,
+     "material": "G4_Pb",
+     "from_mm": 181.882,
+     "to_mm": 184.688,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 48,
+     "material": "G4_Pb",
+     "from_mm": 184.688,
+     "to_mm": 187.494,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 49,
+     "material": "G4_Pb",
+     "from_mm": 187.494,
+     "to_mm": 190.3,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 50,
+     "material": "G4_Pb",
+     "from_mm": 190.3,
+     "to_mm": 193.106,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 51,
+     "material": "G4_Pb",
+     "from_mm": 193.106,
+     "to_mm": 195.912,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 52,
+     "material": "G4_Pb",
+     "from_mm": 195.912,
+     "to_mm": 198.718,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 53,
+     "material": "G4_Pb",
+     "from_mm": 198.718,
+     "to_mm": 201.524,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 54,
+     "material": "G4_Pb",
+     "from_mm": 201.524,
+     "to_mm": 204.33,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 55,
+     "material": "G4_Pb",
+     "from_mm": 204.33,
+     "to_mm": 207.136,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 56,
+     "material": "G4_Pb",
+     "from_mm": 207.136,
+     "to_mm": 209.942,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 57,
+     "material": "G4_Pb",
+     "from_mm": 209.942,
+     "to_mm": 212.748,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    },
+    {
+     "volume": "slice",
+     "copy": 58,
+     "material": "G4_Pb",
+     "from_mm": 212.748,
+     "to_mm": 215.554,
+     "length_mm": 2.806,
+     "x0": 0.499953,
+     "lambda_int": 0.0153771
+    }
+   ],
+   "segments_truncated": true
+  }
+ }
+}

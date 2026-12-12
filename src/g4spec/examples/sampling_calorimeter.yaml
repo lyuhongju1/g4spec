@@ -1,0 +1,36 @@
+# Lead / plastic-scintillator sampling calorimeter.
+# 50 layers of 2 mm lead + 4 mm scintillator, 20 cm x 20 cm, hit by 1 GeV electrons.
+# Total depth: about 18 radiation lengths.
+name: sampling_calorimeter
+description: 50 x (2 mm Pb + 4 mm polystyrene), 20 x 20 cm, 1 GeV electrons
+
+world:
+  material: G4_AIR
+  size: [1 m, 1 m, 1 m]
+
+volumes:
+  - name: absorber
+    shape: {type: box, size: [20 cm, 20 cm, 2 mm]}
+    material: G4_Pb
+    position: [0, 0, 1 mm]              # centre of the first plate; its front face is at z = 0
+    repeat: {count: 50, pitch: 6 mm, axis: z, anchor: first}
+
+  - name: scintillator
+    shape: {type: box, size: [20 cm, 20 cm, 4 mm]}
+    material: G4_POLYSTYRENE
+    position: [0, 0, 4 mm]              # directly behind the first plate
+    repeat: {count: 50, pitch: 6 mm, axis: z, anchor: first}
+    sensitive: true                     # per-event energy deposit, per layer
+
+source:
+  particle: e-
+  energy: 1 GeV
+  position: [0, 0, -10 cm]
+  direction: [0, 0, 1]
+
+physics:
+  list: FTFP_BERT
+
+run:
+  events: 500
+  seed: 1

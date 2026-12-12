@@ -1,0 +1,15 @@
+{
+ "run_id": "sampling-calorimeter-run-a77135a36e",
+ "mode": "run",
+ "state": "completed",
+ "pid": 20788,
+ "events_requested": 2000,
+ "events_done": 2000,
+ "started_at": "2026-12-09T17:56:28+00:00",
+ "updated_at": "2026-12-09T17:56:55+00:00",
+ "init_s": 0.37,
+ "elapsed_s": 25.93,
+ "rate_hz": 80.878,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T17:56:55+00:00"
+}

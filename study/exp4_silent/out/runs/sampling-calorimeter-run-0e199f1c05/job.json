@@ -1,0 +1,61 @@
+{
+ "run_id": "sampling-calorimeter-run-0e199f1c05",
+ "mode": "run",
+ "spec_name": "sampling_calorimeter",
+ "spec_sha256": "96ab517b0e06cff45263e245333e5d829275f8e43c8695eacc58b7fc322154b0",
+ "geometry_sha256": "47ea164873b69dc1f063b71e3314ee510f840685305c5e6ee73168ff53e4b227",
+ "events": 2000,
+ "seed": 21,
+ "max_seconds": null,
+ "source": {
+  "particle": "e-",
+  "energy": 1000.0,
+  "position": [
+   0.0,
+   0.0,
+   -100.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  500.0,
+  500.0,
+  500.0
+ ],
+ "scored": [
+  {
+   "name": "scintillator",
+   "depth": 0,
+   "n_index": 50,
+   "grid": [
+    1,
+    1,
+    50
+   ],
+   "index_volume": "scintillator",
+   "material": "G4_POLYSTYRENE",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": false,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "run_silent.py C:/Users/lyuho/Downloads/g4spec-work/g4spec C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp4_silent\\out"
+}

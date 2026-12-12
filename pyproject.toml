@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g4spec"
+version = "0.1.1"
+description = "Declarative, validated Geant4 simulations for AI agents and people: spec in, checked simulation out."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Hong Joo Ryoo" }]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["geant4", "gdml", "detector simulation", "high-energy physics", "mcp", "ai agents"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pydantic>=2.6",
+    "pyyaml>=6",
+    "pyarrow>=14",
+    "geant4-pybind>=0.1.2",
+    "mcp>=1.2",
+]
+
+[project.urls]
+Repository = "https://github.com/lyuhongju1/g4spec"
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pandas>=2"]
+
+[project.scripts]
+g4spec = "g4spec.cli:main"
+g4spec-mcp = "g4spec.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+g4spec = ["guide.md", "data/*.json", "examples/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "geant4: needs geant4-pybind (transport only, no physics datasets)",
+    "physics: needs the Geant4 physics datasets (run `g4spec setup-data`)",
+    "slow: takes more than a few seconds",
+]
+addopts = "-ra"

@@ -1,0 +1,15 @@
+{
+ "run_id": "calo-run-e8fe9f5a59",
+ "mode": "run",
+ "state": "completed",
+ "pid": 14412,
+ "events_requested": 6000,
+ "events_done": 6000,
+ "started_at": "2026-12-10T01:55:24+00:00",
+ "updated_at": "2026-12-10T01:59:44+00:00",
+ "init_s": 0.36,
+ "elapsed_s": 259.18,
+ "rate_hz": 23.26,
+ "eta_s": 0,
+ "finished_at": "2026-12-10T01:59:44+00:00"
+}

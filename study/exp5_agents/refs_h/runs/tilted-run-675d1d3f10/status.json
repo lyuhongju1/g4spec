@@ -1,0 +1,15 @@
+{
+ "run_id": "tilted-run-675d1d3f10",
+ "mode": "run",
+ "state": "completed",
+ "pid": 2940,
+ "events_requested": 100000,
+ "events_done": 100000,
+ "started_at": "2026-12-10T02:03:23+00:00",
+ "updated_at": "2026-12-10T02:03:29+00:00",
+ "init_s": 0.33,
+ "elapsed_s": 4.95,
+ "rate_hz": 21442.154,
+ "eta_s": 0,
+ "finished_at": "2026-12-10T02:03:29+00:00"
+}

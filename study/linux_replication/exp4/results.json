@@ -1,0 +1,122 @@
+{
+ "A_scint_into_lead": {
+  "validation_errors": [
+   "VOLUME_OVERLAP"
+  ],
+  "validation_first": "[VOLUME_OVERLAP] 'absorber' copy 0 and 'scintillator' copy 0 overlap by 1 mm along z (50 overlapping pairs in total). | hint: Separate them by at least 1 mm along z, e.g. shift 'scintillator' by +1 mm in z. If one is meant to sit inside the other, make it a daughter with 'parent'.",
+  "correct": {
+   "mean": 170.05551866024024,
+   "sem": 0.2936459570067351,
+   "n": 2000,
+   "res68": 0.07688090894992199,
+   "photopeak_frac": 1.0,
+   "hit_frac": 1.0,
+   "g4exception_warnings": 0,
+   "g4exception_errors": 0,
+   "stuck_track_msgs": 0
+  },
+  "mistake": {
+   "mean": 139.5471234668537,
+   "sem": 0.2504421965008886,
+   "n": 2000,
+   "res68": 0.07914487387534466,
+   "photopeak_frac": 1.0,
+   "hit_frac": 1.0,
+   "g4exception_warnings": 0,
+   "g4exception_errors": 0,
+   "stuck_track_msgs": 0
+  },
+  "mean_shift_pct": -17.940255884515178,
+  "mean_shift_sigma": -79.04969796705984
+ },
+ "B_crystal_sibling_of_can": {
+  "validation_errors": [
+   "VOLUME_OVERLAP"
+  ],
+  "validation_first": "[VOLUME_OVERLAP] 'crystal' lies inside 'can', but both have parent 'world', so they overlap. | hint: In Geant4 a volume placed inside another must be its daughter. Set parent: can on 'crystal' and give its position relative to the centre of 'can': position: [0 mm, 0 mm, 0 mm].",
+  "correct": {
+   "mean": 0.0046569648596771285,
+   "sem": 0.00036815338398498543,
+   "n": 20000,
+   "res68": null,
+   "photopeak_frac": 0.00525,
+   "hit_frac": 0.00935,
+   "g4exception_warnings": 0,
+   "g4exception_errors": 0,
+   "stuck_track_msgs": 0
+  },
+  "mistake": {
+   "mean": 0.0,
+   "sem": 0.0,
+   "n": 20000,
+   "res68": null,
+   "photopeak_frac": 0.0,
+   "hit_frac": 0.0,
+   "g4exception_warnings": 0,
+   "g4exception_errors": 0,
+   "stuck_track_msgs": 0
+  },
+  "mean_shift_pct": -100.0,
+  "mean_shift_sigma": -12.64952343848904
+ },
+ "C_sensor_sibling_of_envelope": {
+  "validation_errors": [
+   "VOLUME_OVERLAP"
+  ],
+  "validation_first": "[VOLUME_OVERLAP] 'sensor' copy 0 lies inside 'plane' copy 0, but both have parent 'world', so they overlap (6 overlapping pairs in total). | hint: In Geant4 a volume placed inside another must be its daughter. Set parent: plane on 'sensor' and give its position relative to the centre of 'plane'.",
+  "correct": {
+   "mean": 0.689629705364285,
+   "sem": 0.02100055843840877,
+   "n": 3000,
+   "res68": 0.1872265619914254,
+   "photopeak_frac": 0.3393333333333333,
+   "hit_frac": 0.9993333333333333,
+   "g4exception_warnings": 0,
+   "g4exception_errors": 0,
+   "stuck_track_msgs": 0
+  },
+  "mistake": {
+   "mean": 0.0,
+   "sem": 0.0,
+   "n": 3000,
+   "res68": null,
+   "photopeak_frac": 0.0,
+   "hit_frac": 0.0,
+   "g4exception_warnings": 0,
+   "g4exception_errors": 0,
+   "stuck_track_msgs": 0
+  },
+  "mean_shift_pct": -100.0,
+  "mean_shift_sigma": -32.83863652420754
+ },
+ "D_pitch_below_size": {
+  "validation_errors": [
+   "VOLUME_OVERLAP"
+  ],
+  "validation_first": "[VOLUME_OVERLAP] copies of 'crystal' overlap each other: copy 0 and copy 5 by 0.5 mm along y (72 overlapping pairs in total). | hint: repeat.pitch along y is 21.5 mm but the volume is 22 mm wide in that direction. Use a pitch of at least 22 mm, or make the volume thinner.",
+  "correct": {
+   "mean": 1945.3362925482802,
+   "sem": 1.0594550918268757,
+   "n": 300,
+   "res68": 0.008535451168273322,
+   "photopeak_frac": 1.0,
+   "hit_frac": 1.0,
+   "g4exception_warnings": 0,
+   "g4exception_errors": 0,
+   "stuck_track_msgs": 0
+  },
+  "mistake": {
+   "mean": 1946.262662042895,
+   "sem": 1.4149459880072446,
+   "n": 300,
+   "res68": 0.007574609368072983,
+   "photopeak_frac": 1.0,
+   "hit_frac": 1.0,
+   "g4exception_warnings": 0,
+   "g4exception_errors": 0,
+   "stuck_track_msgs": 0
+  },
+  "mean_shift_pct": 0.04762001809988092,
+  "mean_shift_sigma": 0.5240742030664007
+ }
+}

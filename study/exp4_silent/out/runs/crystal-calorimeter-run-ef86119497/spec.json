@@ -1,0 +1,83 @@
+{
+ "spec_version": 1,
+ "name": "crystal_calorimeter",
+ "description": "5 x 5 PbWO4 crystal matrix, 2 GeV electrons into the central crystal",
+ "materials": {},
+ "world": {
+  "material": "G4_AIR",
+  "size": [
+   "600.0 mm",
+   "600.0 mm",
+   "1000.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "crystal",
+   "shape": {
+    "type": "box",
+    "size": [
+     "22.0 mm",
+     "22.0 mm",
+     "230.0 mm"
+    ]
+   },
+   "material": "G4_PbWO4",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "115.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     5,
+     5,
+     1
+    ],
+    "pitch": [
+     "21.5 mm",
+     "21.5 mm",
+     "0.0 mm"
+    ],
+    "anchor": "center"
+   },
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "e-",
+  "energy": "2000.0 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-200.0 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "2.0 mm",
+   "2.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": "0.7 mm"
+ },
+ "run": {
+  "events": 300,
+  "seed": 24
+ }
+}

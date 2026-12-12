@@ -1,0 +1,61 @@
+{
+ "run_id": "si-mpv-run-034a7a09ed",
+ "mode": "run",
+ "spec_name": "si_mpv",
+ "spec_sha256": "b64b192d9c189793bacf5302dc40b84c618ec05653bf45733ea46a238e713906",
+ "geometry_sha256": "e7686114cc976073c53628d713ec3855615e964235f8ef1bbab23cd05367b359",
+ "events": 200000,
+ "seed": 502,
+ "max_seconds": null,
+ "source": {
+  "particle": "mu-",
+  "energy": 10000.0,
+  "position": [
+   0.0,
+   0.0,
+   -50.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  100.0,
+  100.0,
+  100.0
+ ],
+ "scored": [
+  {
+   "name": "si",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "si",
+   "material": "G4_Si",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "compute_refs.py C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\refs"
+}

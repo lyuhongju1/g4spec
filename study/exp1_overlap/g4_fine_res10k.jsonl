@@ -1,0 +1,300 @@
+{"id": "crystal_calorimeter-000", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.004817599998204969}}
+{"id": "crystal_calorimeter-001", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0055342999985441566}}
+{"id": "crystal_calorimeter-002", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005487599992193282}}
+{"id": "crystal_calorimeter-003", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0048454999923706055}}
+{"id": "crystal_calorimeter-004", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005672099985531531}}
+{"id": "crystal_calorimeter-005", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.004931999996188097}}
+{"id": "crystal_calorimeter-006", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0048894999927142635}}
+{"id": "crystal_calorimeter-007", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.004864199989242479}}
+{"id": "crystal_calorimeter-008", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.004779299997608177}}
+{"id": "crystal_calorimeter-009", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0051826000126311556}}
+{"id": "crystal_calorimeter-010", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0070284999965224415}}
+{"id": "crystal_calorimeter-011", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.006037299986928701}}
+{"id": "crystal_calorimeter-012", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005135600003995933}}
+{"id": "crystal_calorimeter-013", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005103100003907457}}
+{"id": "crystal_calorimeter-014", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005756899990956299}}
+{"id": "crystal_calorimeter-015", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0049079000018537045}}
+{"id": "crystal_calorimeter-016", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005426100004115142}}
+{"id": "crystal_calorimeter-017", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.00514790001034271}}
+{"id": "crystal_calorimeter-018", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005103499992401339}}
+{"id": "crystal_calorimeter-019", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.006015499995555729}}
+{"id": "crystal_calorimeter-020", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.00518559999181889}}
+{"id": "crystal_calorimeter-021", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.00524270000460092}}
+{"id": "crystal_calorimeter-022", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005123900002217852}}
+{"id": "crystal_calorimeter-023", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 25, "bad": ["crystal__0#0", "crystal__1#1", "crystal__2#2", "crystal__3#3", "crystal__4#4", "crystal__5#5", "crystal__6#6", "crystal__7#7", "crystal__8#8", "crystal__9#9"], "placements": 25, "check_s": 0.005962299997918308}}
+{"id": "crystal_calorimeter-024", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005008699998143129}}
+{"id": "crystal_calorimeter-025", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.00529159999859985}}
+{"id": "crystal_calorimeter-026", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005708600001526065}}
+{"id": "crystal_calorimeter-027", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.007124700001440942}}
+{"id": "crystal_calorimeter-028", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005116799991810694}}
+{"id": "crystal_calorimeter-029", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005182799999602139}}
+{"id": "crystal_calorimeter-030", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005313399989972822}}
+{"id": "crystal_calorimeter-031", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.004969699992216192}}
+{"id": "crystal_calorimeter-032", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005388000005041249}}
+{"id": "crystal_calorimeter-033", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.004860000000917353}}
+{"id": "crystal_calorimeter-034", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005082299991045147}}
+{"id": "crystal_calorimeter-035", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005065699995611794}}
+{"id": "crystal_calorimeter-036", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005797799996798858}}
+{"id": "crystal_calorimeter-037", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005419900000561029}}
+{"id": "crystal_calorimeter-038", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005126799995196052}}
+{"id": "crystal_calorimeter-039", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.00483600000734441}}
+{"id": "crystal_calorimeter-040", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.00491229999170173}}
+{"id": "crystal_calorimeter-041", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005010299995774403}}
+{"id": "crystal_calorimeter-042", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005074199987575412}}
+{"id": "crystal_calorimeter-043", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0052537000010488555}}
+{"id": "crystal_calorimeter-044", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.004905599998892285}}
+{"id": "crystal_calorimeter-045", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005070300001534633}}
+{"id": "crystal_calorimeter-046", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.004927700007101521}}
+{"id": "crystal_calorimeter-047", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005093900006613694}}
+{"id": "crystal_calorimeter-048", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.007347899998421781}}
+{"id": "crystal_calorimeter-049", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.00567899999441579}}
+{"id": "crystal_calorimeter-050", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.00553819999913685}}
+{"id": "crystal_calorimeter-051", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005264600011287257}}
+{"id": "crystal_calorimeter-052", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.004926500012516044}}
+{"id": "crystal_calorimeter-053", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0048359000065829605}}
+{"id": "crystal_calorimeter-054", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0054509000037796795}}
+{"id": "crystal_calorimeter-055", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0057696000003488734}}
+{"id": "crystal_calorimeter-056", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0049808000039774925}}
+{"id": "crystal_calorimeter-057", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005283000005874783}}
+{"id": "crystal_calorimeter-058", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.0052496999996947125}}
+{"id": "crystal_calorimeter-059", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 25, "check_s": 0.005188799987081438}}
+{"id": "sampling_calorimeter-000", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.021749300009105355}}
+{"id": "sampling_calorimeter-001", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.02254039999388624}}
+{"id": "sampling_calorimeter-002", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.015264800007571466}}
+{"id": "sampling_calorimeter-003", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.0221670000028098}}
+{"id": "sampling_calorimeter-004", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.021762799995485693}}
+{"id": "sampling_calorimeter-005", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.01564440000220202}}
+{"id": "sampling_calorimeter-006", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.0228279000002658}}
+{"id": "sampling_calorimeter-007", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.021047300004283898}}
+{"id": "sampling_calorimeter-008", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.01481900000362657}}
+{"id": "sampling_calorimeter-009", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.022672399994917214}}
+{"id": "sampling_calorimeter-010", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.02208049999899231}}
+{"id": "sampling_calorimeter-011", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.022262200000113808}}
+{"id": "sampling_calorimeter-012", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.015695900001446716}}
+{"id": "sampling_calorimeter-013", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.0159060000005411}}
+{"id": "sampling_calorimeter-014", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.021747499995399266}}
+{"id": "sampling_calorimeter-015", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.023859499997342937}}
+{"id": "sampling_calorimeter-016", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.015236899998853914}}
+{"id": "sampling_calorimeter-017", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.02351460000500083}}
+{"id": "sampling_calorimeter-018", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.014874000000418164}}
+{"id": "sampling_calorimeter-019", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.014794199989410117}}
+{"id": "sampling_calorimeter-020", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.01476419999380596}}
+{"id": "sampling_calorimeter-021", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.015294900003937073}}
+{"id": "sampling_calorimeter-022", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.019131499997456558}}
+{"id": "sampling_calorimeter-023", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.024841799997375347}}
+{"id": "sampling_calorimeter-024", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.016247599996859208}}
+{"id": "sampling_calorimeter-025", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.016378500004066154}}
+{"id": "sampling_calorimeter-026", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.02290779999748338}}
+{"id": "sampling_calorimeter-027", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.02244639999116771}}
+{"id": "sampling_calorimeter-028", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.015376600000308827}}
+{"id": "sampling_calorimeter-029", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.02732960000867024}}
+{"id": "sampling_calorimeter-030", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.015689599997131154}}
+{"id": "sampling_calorimeter-031", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.02909110000473447}}
+{"id": "sampling_calorimeter-032", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.017465099997934885}}
+{"id": "sampling_calorimeter-033", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.025213900007656775}}
+{"id": "sampling_calorimeter-034", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.016896100001758896}}
+{"id": "sampling_calorimeter-035", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.03310030000284314}}
+{"id": "sampling_calorimeter-036", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.032284999993862584}}
+{"id": "sampling_calorimeter-037", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.0278526000038255}}
+{"id": "sampling_calorimeter-038", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.01778530000592582}}
+{"id": "sampling_calorimeter-039", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.023722099998849444}}
+{"id": "sampling_calorimeter-040", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.02527699999336619}}
+{"id": "sampling_calorimeter-041", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.025379099999554455}}
+{"id": "sampling_calorimeter-042", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.0244751999998698}}
+{"id": "sampling_calorimeter-043", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.02583759999834001}}
+{"id": "sampling_calorimeter-044", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.02282030000060331}}
+{"id": "sampling_calorimeter-045", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.01603080000495538}}
+{"id": "sampling_calorimeter-046", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.02354399999603629}}
+{"id": "sampling_calorimeter-047", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.023725399994873442}}
+{"id": "sampling_calorimeter-048", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.016069799996330403}}
+{"id": "sampling_calorimeter-049", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.015214900005958043}}
+{"id": "sampling_calorimeter-050", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 97, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.02265800000168383}}
+{"id": "sampling_calorimeter-051", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.01582659999257885}}
+{"id": "sampling_calorimeter-052", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.024235800010501407}}
+{"id": "sampling_calorimeter-053", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.022957699999096803}}
+{"id": "sampling_calorimeter-054", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.01602939999429509}}
+{"id": "sampling_calorimeter-055", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.022707900003297254}}
+{"id": "sampling_calorimeter-056", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 98, "bad": ["absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9", "absorber__10#10"], "placements": 100, "check_s": 0.024941299998317845}}
+{"id": "sampling_calorimeter-057", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.01560050000261981}}
+{"id": "sampling_calorimeter-058", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 100, "check_s": 0.015144599994528107}}
+{"id": "sampling_calorimeter-059", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 100, "bad": ["absorber__0#0", "absorber__1#1", "absorber__2#2", "absorber__3#3", "absorber__4#4", "absorber__5#5", "absorber__6#6", "absorber__7#7", "absorber__8#8", "absorber__9#9"], "placements": 100, "check_s": 0.022659100010059774}}
+{"id": "shielded_scintillator-000", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.001563400001032278}}
+{"id": "shielded_scintillator-001", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014597999979741871}}
+{"id": "shielded_scintillator-002", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.001469299997552298}}
+{"id": "shielded_scintillator-003", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013189000019337982}}
+{"id": "shielded_scintillator-004", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0039806999993743375}}
+{"id": "shielded_scintillator-005", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014626000047428533}}
+{"id": "shielded_scintillator-006", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013198999949963763}}
+{"id": "shielded_scintillator-007", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012983000051463023}}
+{"id": "shielded_scintillator-008", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013150000013411045}}
+{"id": "shielded_scintillator-009", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013039000041317195}}
+{"id": "shielded_scintillator-010", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012863000010838732}}
+{"id": "shielded_scintillator-011", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.001281000004382804}}
+{"id": "shielded_scintillator-012", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014314000000013039}}
+{"id": "shielded_scintillator-013", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013337999989744276}}
+{"id": "shielded_scintillator-014", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0015232999867293984}}
+{"id": "shielded_scintillator-015", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012808000028599054}}
+{"id": "shielded_scintillator-016", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012575999862747267}}
+{"id": "shielded_scintillator-017", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012740999954985455}}
+{"id": "shielded_scintillator-018", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012865000026067719}}
+{"id": "shielded_scintillator-019", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.001263199999812059}}
+{"id": "shielded_scintillator-020", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013514000020222738}}
+{"id": "shielded_scintillator-021", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0015030000067781657}}
+{"id": "shielded_scintillator-022", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014795999886700884}}
+{"id": "shielded_scintillator-023", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014984000008553267}}
+{"id": "shielded_scintillator-024", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.001451499992981553}}
+{"id": "shielded_scintillator-025", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014048999873921275}}
+{"id": "shielded_scintillator-026", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013971000007586554}}
+{"id": "shielded_scintillator-027", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014019999944139272}}
+{"id": "shielded_scintillator-028", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013048999971942976}}
+{"id": "shielded_scintillator-029", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.001264699996681884}}
+{"id": "shielded_scintillator-030", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.001297999988310039}}
+{"id": "shielded_scintillator-031", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013508999982150272}}
+{"id": "shielded_scintillator-032", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014144999877316877}}
+{"id": "shielded_scintillator-033", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012602000060724095}}
+{"id": "shielded_scintillator-034", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011703000054694712}}
+{"id": "shielded_scintillator-035", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011569999915082008}}
+{"id": "shielded_scintillator-036", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0018650999991223216}}
+{"id": "shielded_scintillator-037", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011636999988695607}}
+{"id": "shielded_scintillator-038", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.001399700006004423}}
+{"id": "shielded_scintillator-039", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011840000079246238}}
+{"id": "shielded_scintillator-040", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0013850000104866922}}
+{"id": "shielded_scintillator-041", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012138000020058826}}
+{"id": "shielded_scintillator-042", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011559999984456226}}
+{"id": "shielded_scintillator-043", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011566000030143186}}
+{"id": "shielded_scintillator-044", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011386999976821244}}
+{"id": "shielded_scintillator-045", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012325999996392056}}
+{"id": "shielded_scintillator-046", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012534999987110496}}
+{"id": "shielded_scintillator-047", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.00122969999210909}}
+{"id": "shielded_scintillator-048", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011965000012423843}}
+{"id": "shielded_scintillator-049", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014799000055063516}}
+{"id": "shielded_scintillator-050", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012355999933788553}}
+{"id": "shielded_scintillator-051", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011980999988736585}}
+{"id": "shielded_scintillator-052", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011832999880425632}}
+{"id": "shielded_scintillator-053", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012388000031933188}}
+{"id": "shielded_scintillator-054", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0012061000015819445}}
+{"id": "shielded_scintillator-055", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0015324999985750765}}
+{"id": "shielded_scintillator-056", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0016123999957926571}}
+{"id": "shielded_scintillator-057", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014079000102356076}}
+{"id": "shielded_scintillator-058", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0011627999920165166}}
+{"id": "shielded_scintillator-059", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 3, "check_s": 0.0014282000047387555}}
+{"id": "silicon_telescope-000", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0015817999956198037}}
+{"id": "silicon_telescope-001", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["sensor__0#0", "backing__0#0"], "placements": 8, "check_s": 0.0017979999975068495}}
+{"id": "silicon_telescope-002", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0017301000043516979}}
+{"id": "silicon_telescope-003", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0013264000008348376}}
+{"id": "silicon_telescope-004", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0016949999990174547}}
+{"id": "silicon_telescope-005", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0012405999877955765}}
+{"id": "silicon_telescope-006", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0012904000031994656}}
+{"id": "silicon_telescope-007", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.001249300010385923}}
+{"id": "silicon_telescope-008", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["sensor__0#0", "backing__0#0"], "placements": 8, "check_s": 0.0015948999935062602}}
+{"id": "silicon_telescope-009", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0014888000005157664}}
+{"id": "silicon_telescope-010", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0014303999923868105}}
+{"id": "silicon_telescope-011", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0016103999951155856}}
+{"id": "silicon_telescope-012", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.001370800004224293}}
+{"id": "silicon_telescope-013", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0012412000069161877}}
+{"id": "silicon_telescope-014", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["sensor__0#0", "backing__0#0"], "placements": 8, "check_s": 0.0021511000086320564}}
+{"id": "silicon_telescope-015", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0017152999935206026}}
+{"id": "silicon_telescope-016", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0012789000029442832}}
+{"id": "silicon_telescope-017", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["sensor__0#0", "backing__0#0"], "placements": 8, "check_s": 0.0014072999911149964}}
+{"id": "silicon_telescope-018", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0012750000023515895}}
+{"id": "silicon_telescope-019", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.00130899999930989}}
+{"id": "silicon_telescope-020", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0013098000054014847}}
+{"id": "silicon_telescope-021", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0013591000024462119}}
+{"id": "silicon_telescope-022", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.00138899999728892}}
+{"id": "silicon_telescope-023", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0014224999904399738}}
+{"id": "silicon_telescope-024", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0013814999983878806}}
+{"id": "silicon_telescope-025", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0014687999937450513}}
+{"id": "silicon_telescope-026", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0016324000025633723}}
+{"id": "silicon_telescope-027", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["sensor__0#0"], "placements": 8, "check_s": 0.0014536999951815233}}
+{"id": "silicon_telescope-028", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.001348999998299405}}
+{"id": "silicon_telescope-029", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.001618499998585321}}
+{"id": "silicon_telescope-030", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.001633200008654967}}
+{"id": "silicon_telescope-031", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["sensor__0#0", "backing__0#0"], "placements": 8, "check_s": 0.0014488000015262514}}
+{"id": "silicon_telescope-032", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["sensor__0#0", "backing__0#0"], "placements": 8, "check_s": 0.001517900003818795}}
+{"id": "silicon_telescope-033", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0013657999952556565}}
+{"id": "silicon_telescope-034", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["sensor__0#0", "backing__0#0"], "placements": 8, "check_s": 0.0015708999999333173}}
+{"id": "silicon_telescope-035", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0014205000043148175}}
+{"id": "silicon_telescope-036", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0015087999927345663}}
+{"id": "silicon_telescope-037", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0014347999967867509}}
+{"id": "silicon_telescope-038", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0013905999949201941}}
+{"id": "silicon_telescope-039", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0017941999976756051}}
+{"id": "silicon_telescope-040", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.001371700011077337}}
+{"id": "silicon_telescope-041", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0013017999881412834}}
+{"id": "silicon_telescope-042", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0016404000052716583}}
+{"id": "silicon_telescope-043", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.001297599999816157}}
+{"id": "silicon_telescope-044", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0013245000009192154}}
+{"id": "silicon_telescope-045", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0012984999921172857}}
+{"id": "silicon_telescope-046", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0012700999941444024}}
+{"id": "silicon_telescope-047", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.001527100001112558}}
+{"id": "silicon_telescope-048", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0013981000083731487}}
+{"id": "silicon_telescope-049", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0017090000037569553}}
+{"id": "silicon_telescope-050", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0012702999956673011}}
+{"id": "silicon_telescope-051", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0015904000028967857}}
+{"id": "silicon_telescope-052", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.0012461000005714595}}
+{"id": "silicon_telescope-053", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["sensor__0#0", "backing__0#0"], "placements": 8, "check_s": 0.001463400010834448}}
+{"id": "silicon_telescope-054", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 2, "bad": ["sensor__0#0", "backing__0#0"], "placements": 8, "check_s": 0.0018856999959098175}}
+{"id": "silicon_telescope-055", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 8, "check_s": 0.001245000006747432}}
+{"id": "silicon_telescope-056", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0013063999940641224}}
+{"id": "silicon_telescope-057", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0015260000072885305}}
+{"id": "silicon_telescope-058", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.00144009999348782}}
+{"id": "silicon_telescope-059", "res": 10000, "g4": {"g4_overlap": true, "n_bad": 1, "bad": ["backing__0#0"], "placements": 8, "check_s": 0.0014060999965295196}}
+{"id": "zoo-000", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015686400001868606}}
+{"id": "zoo-001", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.017612399999052286}}
+{"id": "zoo-002", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.018116399995051324}}
+{"id": "zoo-003", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01825019999523647}}
+{"id": "zoo-004", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01681119999557268}}
+{"id": "zoo-005", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.017331700000795536}}
+{"id": "zoo-006", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016444799999590032}}
+{"id": "zoo-007", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.017113800000515766}}
+{"id": "zoo-008", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016790699999546632}}
+{"id": "zoo-009", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016047199998865835}}
+{"id": "zoo-010", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015658099990105256}}
+{"id": "zoo-011", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016800999990664423}}
+{"id": "zoo-012", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01733079999394249}}
+{"id": "zoo-013", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.023429299995768815}}
+{"id": "zoo-014", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.019897199992556125}}
+{"id": "zoo-015", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01804009999614209}}
+{"id": "zoo-016", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.020858399991993792}}
+{"id": "zoo-017", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01734819999546744}}
+{"id": "zoo-018", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015972699999110773}}
+{"id": "zoo-019", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016920599999139085}}
+{"id": "zoo-020", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015786499992827885}}
+{"id": "zoo-021", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01563999999780208}}
+{"id": "zoo-022", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016012100008083507}}
+{"id": "zoo-023", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015460700000403449}}
+{"id": "zoo-024", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015403900004457682}}
+{"id": "zoo-025", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015536599996266887}}
+{"id": "zoo-026", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01597369999217335}}
+{"id": "zoo-027", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015841500004171394}}
+{"id": "zoo-028", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015856099998927675}}
+{"id": "zoo-029", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015998100003344007}}
+{"id": "zoo-030", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.026944299999740906}}
+{"id": "zoo-031", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.017665899998974055}}
+{"id": "zoo-032", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016029799997340888}}
+{"id": "zoo-033", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016303500000503846}}
+{"id": "zoo-034", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01550870000210125}}
+{"id": "zoo-035", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01820979999320116}}
+{"id": "zoo-036", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015818699990632012}}
+{"id": "zoo-037", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01737840000714641}}
+{"id": "zoo-038", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.018316899993806146}}
+{"id": "zoo-039", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016740200007916428}}
+{"id": "zoo-040", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.017065300009562634}}
+{"id": "zoo-041", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015585300003294833}}
+{"id": "zoo-042", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015804300011950545}}
+{"id": "zoo-043", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015871600000537}}
+{"id": "zoo-044", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01743789999454748}}
+{"id": "zoo-045", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01657970000815112}}
+{"id": "zoo-046", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01620129999355413}}
+{"id": "zoo-047", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01641850000305567}}
+{"id": "zoo-048", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015560200001345947}}
+{"id": "zoo-049", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01542189999599941}}
+{"id": "zoo-050", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01554210000904277}}
+{"id": "zoo-051", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016662499998346902}}
+{"id": "zoo-052", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01660210000409279}}
+{"id": "zoo-053", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.016478700010338798}}
+{"id": "zoo-054", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015672499997890554}}
+{"id": "zoo-055", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015747199999168515}}
+{"id": "zoo-056", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.015814899990800768}}
+{"id": "zoo-057", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.01631940000515897}}
+{"id": "zoo-058", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.017128599996794946}}
+{"id": "zoo-059", "res": 10000, "g4": {"g4_overlap": false, "n_bad": 0, "bad": [], "placements": 63, "check_s": 0.017169099999591708}}

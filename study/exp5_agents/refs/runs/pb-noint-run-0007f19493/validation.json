@@ -1,0 +1,138 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "pb_noint",
+  "spec_hash": "e7897c489e8306dee5c8a3f5c79aabd497023f33802cb86c9dbf09a2f6c2e633",
+  "geometry_hash": "91446d1f44ae3328548176163afa9b5acba3b1f4850626ea0069cefd680493c5",
+  "world": {
+   "size_mm": [
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "material": "G4_AIR"
+  },
+  "volumes": [
+   {
+    "name": "pb",
+    "shape": "box",
+    "material": "G4_Pb",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -250.0,
+      -250.0,
+      -25.0
+     ],
+     "max": [
+      250.0,
+      250.0,
+      25.0
+     ]
+    },
+    "volume_cm3": 12500.0,
+    "mass_kg": 141.875,
+    "scoring": {
+     "index_volume": "pb",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_AIR",
+    "density_g_cm3": 0.00120479,
+    "x0_cm": 30392.1,
+    "lambda_int_cm": 71009.5,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Pb",
+    "density_g_cm3": 11.35,
+    "x0_cm": 0.561253,
+    "lambda_int_cm": 18.2479,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 141.875,
+  "n_placements": 1,
+  "source": {
+   "particle": "gamma",
+   "energy_MeV": 1.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 400000,
+  "seed": 503,
+  "beam_axis": {
+   "path_mm": 700.0,
+   "total_x0": 8.91077,
+   "total_lambda_int": 0.274919,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_AIR",
+     "length_mm": 650.0,
+     "x0": 0.00213872,
+     "lambda_int": 0.00091537,
+     "crossings": 2
+    },
+    {
+     "volume": "pb",
+     "material": "G4_Pb",
+     "length_mm": 50.0,
+     "x0": 8.90863,
+     "lambda_int": 0.274003,
+     "crossings": 1
+    }
+   ],
+   "first_sensitive_at_mm": 175.0,
+   "n_segments": 3,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 0.0,
+     "to_mm": 175.0,
+     "length_mm": 175.0,
+     "x0": 0.000575808,
+     "lambda_int": 0.000246446
+    },
+    {
+     "volume": "pb",
+     "copy": 0,
+     "material": "G4_Pb",
+     "from_mm": 175.0,
+     "to_mm": 225.0,
+     "length_mm": 50.0,
+     "x0": 8.90863,
+     "lambda_int": 0.274003
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 225.0,
+     "to_mm": 700.0,
+     "length_mm": 475.0,
+     "x0": 0.00156291,
+     "lambda_int": 0.000668925
+    }
+   ]
+  }
+ }
+}

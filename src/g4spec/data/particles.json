@@ -1,0 +1,692 @@
+{
+ "_meta": {
+  "geant4_version": "geant4-11-04-patch-01 [MT]",
+  "geant4_version_number": 1141
+ },
+ "data": {
+  "B+": {
+   "charge": 1.0,
+   "mass_MeV": 5279.29,
+   "pdg": 521,
+   "type": "meson"
+  },
+  "B-": {
+   "charge": -1.0,
+   "mass_MeV": 5279.29,
+   "pdg": -521,
+   "type": "meson"
+  },
+  "B0": {
+   "charge": 0.0,
+   "mass_MeV": 5279.61,
+   "pdg": 511,
+   "type": "meson"
+  },
+  "Bc+": {
+   "charge": 1.0,
+   "mass_MeV": 6274.9,
+   "pdg": 541,
+   "type": "meson"
+  },
+  "Bc-": {
+   "charge": -1.0,
+   "mass_MeV": 6274.9,
+   "pdg": -541,
+   "type": "meson"
+  },
+  "Bs0": {
+   "charge": 0.0,
+   "mass_MeV": 5366.93,
+   "pdg": 531,
+   "type": "meson"
+  },
+  "D+": {
+   "charge": 1.0,
+   "mass_MeV": 1869.58,
+   "pdg": 411,
+   "type": "meson"
+  },
+  "D-": {
+   "charge": -1.0,
+   "mass_MeV": 1869.58,
+   "pdg": -411,
+   "type": "meson"
+  },
+  "D0": {
+   "charge": 0.0,
+   "mass_MeV": 1864.8400000000001,
+   "pdg": 421,
+   "type": "meson"
+  },
+  "Ds+": {
+   "charge": 1.0,
+   "mass_MeV": 1968.27,
+   "pdg": 431,
+   "type": "meson"
+  },
+  "Ds-": {
+   "charge": -1.0,
+   "mass_MeV": 1968.27,
+   "pdg": -431,
+   "type": "meson"
+  },
+  "GenericIon": {
+   "charge": 1.0,
+   "mass_MeV": 938.2723,
+   "pdg": 0,
+   "type": "nucleus"
+  },
+  "GenericMuonicAtom": {
+   "charge": 1.0,
+   "mass_MeV": 938.2723,
+   "pdg": 0,
+   "type": "MuonicAtom"
+  },
+  "He3": {
+   "charge": 2.0,
+   "mass_MeV": 2808.391,
+   "pdg": 1000020030,
+   "type": "nucleus"
+  },
+  "J/psi": {
+   "charge": 0.0,
+   "mass_MeV": 3096.9,
+   "pdg": 443,
+   "type": "meson"
+  },
+  "Upsilon": {
+   "charge": 0.0,
+   "mass_MeV": 9460.4,
+   "pdg": 553,
+   "type": "meson"
+  },
+  "adj_GenericIon": {
+   "charge": -1.0,
+   "mass_MeV": 938.2723,
+   "pdg": 0,
+   "type": "adjoint_nucleus"
+  },
+  "adj_He3": {
+   "charge": -2.0,
+   "mass_MeV": 2809.23,
+   "pdg": 1000020030,
+   "type": "adjoint_nucleus"
+  },
+  "adj_alpha": {
+   "charge": -2.0,
+   "mass_MeV": 3727.417,
+   "pdg": 1000020040,
+   "type": "adjoint_nucleus"
+  },
+  "adj_deuteron": {
+   "charge": -1.0,
+   "mass_MeV": 1875.613,
+   "pdg": 1000010020,
+   "type": "adjoint_nucleus"
+  },
+  "adj_e+": {
+   "charge": -1.0,
+   "mass_MeV": 0.51099891,
+   "pdg": -10000011,
+   "type": "adjoint"
+  },
+  "adj_e-": {
+   "charge": 1.0,
+   "mass_MeV": 0.51099891,
+   "pdg": 10000011,
+   "type": "adjoint"
+  },
+  "adj_e-_FI": {
+   "charge": 1.0,
+   "mass_MeV": 0.51099891,
+   "pdg": 90000011,
+   "type": "adjoint"
+  },
+  "adj_gamma": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 10000022,
+   "type": "adjoint"
+  },
+  "adj_proton": {
+   "charge": -1.0,
+   "mass_MeV": 938.272013,
+   "pdg": 100002212,
+   "type": "adjoint"
+  },
+  "adj_triton": {
+   "charge": -1.0,
+   "mass_MeV": 2809.25,
+   "pdg": 1000010030,
+   "type": "adjoint_nucleus"
+  },
+  "alpha": {
+   "charge": 2.0,
+   "mass_MeV": 3727.379,
+   "pdg": 1000020040,
+   "type": "nucleus"
+  },
+  "anti_B0": {
+   "charge": 0.0,
+   "mass_MeV": 5279.61,
+   "pdg": -511,
+   "type": "meson"
+  },
+  "anti_Bs0": {
+   "charge": 0.0,
+   "mass_MeV": 5366.93,
+   "pdg": -531,
+   "type": "meson"
+  },
+  "anti_D0": {
+   "charge": 0.0,
+   "mass_MeV": 1864.8400000000001,
+   "pdg": -421,
+   "type": "meson"
+  },
+  "anti_He3": {
+   "charge": -2.0,
+   "mass_MeV": 2808.391,
+   "pdg": -1000020030,
+   "type": "anti_nucleus"
+  },
+  "anti_alpha": {
+   "charge": -2.0,
+   "mass_MeV": 3727.379,
+   "pdg": -1000020040,
+   "type": "anti_nucleus"
+  },
+  "anti_deuteron": {
+   "charge": -1.0,
+   "mass_MeV": 1875.613,
+   "pdg": -1000010020,
+   "type": "anti_nucleus"
+  },
+  "anti_kaon0": {
+   "charge": 0.0,
+   "mass_MeV": 497.614,
+   "pdg": -311,
+   "type": "meson"
+  },
+  "anti_lambda": {
+   "charge": 0.0,
+   "mass_MeV": 1115.683,
+   "pdg": -3122,
+   "type": "baryon"
+  },
+  "anti_lambda_b": {
+   "charge": 0.0,
+   "mass_MeV": 5619.58,
+   "pdg": -5122,
+   "type": "baryon"
+  },
+  "anti_lambda_c+": {
+   "charge": -1.0,
+   "mass_MeV": 2286.46,
+   "pdg": -4122,
+   "type": "baryon"
+  },
+  "anti_neutron": {
+   "charge": 0.0,
+   "mass_MeV": 939.56536,
+   "pdg": -2112,
+   "type": "baryon"
+  },
+  "anti_nu_e": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": -12,
+   "type": "lepton"
+  },
+  "anti_nu_mu": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": -14,
+   "type": "lepton"
+  },
+  "anti_nu_tau": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": -16,
+   "type": "lepton"
+  },
+  "anti_omega-": {
+   "charge": 1.0,
+   "mass_MeV": 1672.45,
+   "pdg": -3334,
+   "type": "baryon"
+  },
+  "anti_omega_b-": {
+   "charge": 1.0,
+   "mass_MeV": 6046.1,
+   "pdg": -5332,
+   "type": "baryon"
+  },
+  "anti_omega_c0": {
+   "charge": 0.0,
+   "mass_MeV": 2695.2,
+   "pdg": -4332,
+   "type": "baryon"
+  },
+  "anti_proton": {
+   "charge": -1.0,
+   "mass_MeV": 938.272013,
+   "pdg": -2212,
+   "type": "baryon"
+  },
+  "anti_sigma+": {
+   "charge": -1.0,
+   "mass_MeV": 1189.3700000000001,
+   "pdg": -3222,
+   "type": "baryon"
+  },
+  "anti_sigma-": {
+   "charge": 1.0,
+   "mass_MeV": 1197.449,
+   "pdg": -3112,
+   "type": "baryon"
+  },
+  "anti_sigma0": {
+   "charge": 0.0,
+   "mass_MeV": 1192.642,
+   "pdg": -3212,
+   "type": "baryon"
+  },
+  "anti_sigma_b+": {
+   "charge": -1.0,
+   "mass_MeV": 5810.5599999999995,
+   "pdg": -5222,
+   "type": "baryon"
+  },
+  "anti_sigma_b-": {
+   "charge": 1.0,
+   "mass_MeV": 5810.5599999999995,
+   "pdg": -5112,
+   "type": "baryon"
+  },
+  "anti_sigma_b0": {
+   "charge": 0.0,
+   "mass_MeV": 5807.8,
+   "pdg": -5212,
+   "type": "baryon"
+  },
+  "anti_sigma_c+": {
+   "charge": -1.0,
+   "mass_MeV": 2452.65,
+   "pdg": -4212,
+   "type": "baryon"
+  },
+  "anti_sigma_c++": {
+   "charge": -2.0,
+   "mass_MeV": 2453.97,
+   "pdg": -4222,
+   "type": "baryon"
+  },
+  "anti_sigma_c0": {
+   "charge": 0.0,
+   "mass_MeV": 2453.75,
+   "pdg": -4112,
+   "type": "baryon"
+  },
+  "anti_triton": {
+   "charge": -1.0,
+   "mass_MeV": 2808.921,
+   "pdg": -1000010030,
+   "type": "anti_nucleus"
+  },
+  "anti_xi-": {
+   "charge": 1.0,
+   "mass_MeV": 1321.71,
+   "pdg": -3312,
+   "type": "baryon"
+  },
+  "anti_xi0": {
+   "charge": 0.0,
+   "mass_MeV": 1314.86,
+   "pdg": -3322,
+   "type": "baryon"
+  },
+  "anti_xi_b-": {
+   "charge": 1.0,
+   "mass_MeV": 5794.5,
+   "pdg": -5132,
+   "type": "baryon"
+  },
+  "anti_xi_b0": {
+   "charge": 0.0,
+   "mass_MeV": 5791.9,
+   "pdg": -5232,
+   "type": "baryon"
+  },
+  "anti_xi_c+": {
+   "charge": -1.0,
+   "mass_MeV": 2467.71,
+   "pdg": -4232,
+   "type": "baryon"
+  },
+  "anti_xi_c0": {
+   "charge": 0.0,
+   "mass_MeV": 2470.44,
+   "pdg": -4132,
+   "type": "baryon"
+  },
+  "chargedgeantino": {
+   "charge": 1.0,
+   "mass_MeV": 0.0,
+   "pdg": 0,
+   "type": "geantino"
+  },
+  "deuteron": {
+   "charge": 1.0,
+   "mass_MeV": 1875.613,
+   "pdg": 1000010020,
+   "type": "nucleus"
+  },
+  "e+": {
+   "charge": 1.0,
+   "mass_MeV": 0.51099891,
+   "pdg": -11,
+   "type": "lepton"
+  },
+  "e-": {
+   "charge": -1.0,
+   "mass_MeV": 0.51099891,
+   "pdg": 11,
+   "type": "lepton"
+  },
+  "eta": {
+   "charge": 0.0,
+   "mass_MeV": 547.862,
+   "pdg": 221,
+   "type": "meson"
+  },
+  "eta_prime": {
+   "charge": 0.0,
+   "mass_MeV": 957.78,
+   "pdg": 331,
+   "type": "meson"
+  },
+  "etac": {
+   "charge": 0.0,
+   "mass_MeV": 2984.1000000000004,
+   "pdg": 441,
+   "type": "meson"
+  },
+  "gamma": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 22,
+   "type": "gamma"
+  },
+  "geantino": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 0,
+   "type": "geantino"
+  },
+  "kaon+": {
+   "charge": 1.0,
+   "mass_MeV": 493.67699999999996,
+   "pdg": 321,
+   "type": "meson"
+  },
+  "kaon-": {
+   "charge": -1.0,
+   "mass_MeV": 493.67699999999996,
+   "pdg": -321,
+   "type": "meson"
+  },
+  "kaon0": {
+   "charge": 0.0,
+   "mass_MeV": 497.614,
+   "pdg": 311,
+   "type": "meson"
+  },
+  "kaon0L": {
+   "charge": 0.0,
+   "mass_MeV": 497.614,
+   "pdg": 130,
+   "type": "meson"
+  },
+  "kaon0S": {
+   "charge": 0.0,
+   "mass_MeV": 497.614,
+   "pdg": 310,
+   "type": "meson"
+  },
+  "lambda": {
+   "charge": 0.0,
+   "mass_MeV": 1115.683,
+   "pdg": 3122,
+   "type": "baryon"
+  },
+  "lambda_b": {
+   "charge": 0.0,
+   "mass_MeV": 5619.58,
+   "pdg": 5122,
+   "type": "baryon"
+  },
+  "lambda_c+": {
+   "charge": 1.0,
+   "mass_MeV": 2286.46,
+   "pdg": 4122,
+   "type": "baryon"
+  },
+  "mu+": {
+   "charge": 1.0,
+   "mass_MeV": 105.6583715,
+   "pdg": -13,
+   "type": "lepton"
+  },
+  "mu-": {
+   "charge": -1.0,
+   "mass_MeV": 105.6583715,
+   "pdg": 13,
+   "type": "lepton"
+  },
+  "neutron": {
+   "charge": 0.0,
+   "mass_MeV": 939.56536,
+   "pdg": 2112,
+   "type": "baryon"
+  },
+  "nu_e": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 12,
+   "type": "lepton"
+  },
+  "nu_mu": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 14,
+   "type": "lepton"
+  },
+  "nu_tau": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 16,
+   "type": "lepton"
+  },
+  "omega-": {
+   "charge": -1.0,
+   "mass_MeV": 1672.45,
+   "pdg": 3334,
+   "type": "baryon"
+  },
+  "omega_b-": {
+   "charge": -1.0,
+   "mass_MeV": 6046.1,
+   "pdg": 5332,
+   "type": "baryon"
+  },
+  "omega_c0": {
+   "charge": 0.0,
+   "mass_MeV": 2695.3,
+   "pdg": 4332,
+   "type": "baryon"
+  },
+  "opticalphoton": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": -22,
+   "type": "opticalphoton"
+  },
+  "phononL": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 0,
+   "type": "phonon"
+  },
+  "phononTF": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 0,
+   "type": "phonon"
+  },
+  "phononTS": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 0,
+   "type": "phonon"
+  },
+  "pi+": {
+   "charge": 1.0,
+   "mass_MeV": 139.5701,
+   "pdg": 211,
+   "type": "meson"
+  },
+  "pi-": {
+   "charge": -1.0,
+   "mass_MeV": 139.5701,
+   "pdg": -211,
+   "type": "meson"
+  },
+  "pi0": {
+   "charge": 0.0,
+   "mass_MeV": 134.9766,
+   "pdg": 111,
+   "type": "meson"
+  },
+  "proton": {
+   "charge": 1.0,
+   "mass_MeV": 938.272013,
+   "pdg": 2212,
+   "type": "baryon"
+  },
+  "sigma+": {
+   "charge": 1.0,
+   "mass_MeV": 1189.3700000000001,
+   "pdg": 3222,
+   "type": "baryon"
+  },
+  "sigma-": {
+   "charge": -1.0,
+   "mass_MeV": 1197.449,
+   "pdg": 3112,
+   "type": "baryon"
+  },
+  "sigma0": {
+   "charge": 0.0,
+   "mass_MeV": 1192.642,
+   "pdg": 3212,
+   "type": "baryon"
+  },
+  "sigma_b+": {
+   "charge": 1.0,
+   "mass_MeV": 5810.5599999999995,
+   "pdg": 5222,
+   "type": "baryon"
+  },
+  "sigma_b-": {
+   "charge": -1.0,
+   "mass_MeV": 5815.64,
+   "pdg": 5112,
+   "type": "baryon"
+  },
+  "sigma_b0": {
+   "charge": 0.0,
+   "mass_MeV": 5807.8,
+   "pdg": 5212,
+   "type": "baryon"
+  },
+  "sigma_c+": {
+   "charge": 1.0,
+   "mass_MeV": 2452.65,
+   "pdg": 4212,
+   "type": "baryon"
+  },
+  "sigma_c++": {
+   "charge": 2.0,
+   "mass_MeV": 2453.97,
+   "pdg": 4222,
+   "type": "baryon"
+  },
+  "sigma_c0": {
+   "charge": 0.0,
+   "mass_MeV": 2453.75,
+   "pdg": 4112,
+   "type": "baryon"
+  },
+  "tau+": {
+   "charge": 1.0,
+   "mass_MeV": 1776.8600000000001,
+   "pdg": -15,
+   "type": "lepton"
+  },
+  "tau-": {
+   "charge": -1.0,
+   "mass_MeV": 1776.8600000000001,
+   "pdg": 15,
+   "type": "lepton"
+  },
+  "triton": {
+   "charge": 1.0,
+   "mass_MeV": 2808.921,
+   "pdg": 1000010030,
+   "type": "nucleus"
+  },
+  "unknown": {
+   "charge": 0.0,
+   "mass_MeV": 0.0,
+   "pdg": 0,
+   "type": "geantino"
+  },
+  "xi-": {
+   "charge": -1.0,
+   "mass_MeV": 1321.71,
+   "pdg": 3312,
+   "type": "baryon"
+  },
+  "xi0": {
+   "charge": 0.0,
+   "mass_MeV": 1314.86,
+   "pdg": 3322,
+   "type": "baryon"
+  },
+  "xi_b-": {
+   "charge": -1.0,
+   "mass_MeV": 5794.5,
+   "pdg": 5132,
+   "type": "baryon"
+  },
+  "xi_b0": {
+   "charge": 0.0,
+   "mass_MeV": 5791.9,
+   "pdg": 5232,
+   "type": "baryon"
+  },
+  "xi_c+": {
+   "charge": 1.0,
+   "mass_MeV": 2467.71,
+   "pdg": 4232,
+   "type": "baryon"
+  },
+  "xi_c0": {
+   "charge": 0.0,
+   "mass_MeV": 2470.44,
+   "pdg": 4132,
+   "type": "baryon"
+  }
+ }
+}

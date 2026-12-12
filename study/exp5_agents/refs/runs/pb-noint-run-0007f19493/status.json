@@ -1,0 +1,15 @@
+{
+ "run_id": "pb-noint-run-0007f19493",
+ "mode": "run",
+ "state": "completed",
+ "pid": 23664,
+ "events_requested": 400000,
+ "events_done": 400000,
+ "started_at": "2026-12-09T18:13:00+00:00",
+ "updated_at": "2026-12-09T18:13:15+00:00",
+ "init_s": 0.33,
+ "elapsed_s": 13.89,
+ "rate_hz": 32995.607,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T18:13:15+00:00"
+}

@@ -1,0 +1,15 @@
+{
+ "run_id": "nai-can-run-bcf7e513e5",
+ "mode": "run",
+ "state": "completed",
+ "pid": 14656,
+ "events_requested": 1000000,
+ "events_done": 1000000,
+ "started_at": "2026-12-09T18:13:17+00:00",
+ "updated_at": "2026-12-09T18:13:46+00:00",
+ "init_s": 0.33,
+ "elapsed_s": 28.22,
+ "rate_hz": 36390.88,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T18:13:46+00:00"
+}

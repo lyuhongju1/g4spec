@@ -1,0 +1,197 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "tile_foil",
+  "spec_hash": "1e76c92bc76efb978ef828d0fd8a53bf5d5b643e567a80fb08c2b2b2c056eea4",
+  "geometry_hash": "c4ddd2ac2b6bf5683bfe020b03ebbc0ae18f90d2ba1de0f4608eb85b3a7335e7",
+  "world": {
+   "size_mm": [
+    500.0,
+    500.0,
+    500.0
+   ],
+   "material": "G4_AIR"
+  },
+  "volumes": [
+   {
+    "name": "foil",
+    "shape": "box",
+    "material": "G4_Al",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -50.1,
+      -50.1,
+      -5.1
+     ],
+     "max": [
+      50.1,
+      50.1,
+      5.1
+     ]
+    },
+    "volume_cm3": 102.408,
+    "mass_kg": 0.00650029
+   },
+   {
+    "name": "tile",
+    "shape": "box",
+    "material": "G4_POLYSTYRENE",
+    "parent": "foil",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -50.0,
+      -50.0,
+      -5.0
+     ],
+     "max": [
+      50.0,
+      50.0,
+      5.0
+     ]
+    },
+    "volume_cm3": 100.0,
+    "mass_kg": 0.106,
+    "scoring": {
+     "index_volume": "tile",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_AIR",
+    "density_g_cm3": 0.00120479,
+    "x0_cm": 30392.1,
+    "lambda_int_cm": 71009.5,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Al",
+    "density_g_cm3": 2.699,
+    "x0_cm": 8.89632,
+    "lambda_int_cm": 38.8944,
+    "state": "solid",
+    "source": "nist"
+   },
+   {
+    "name": "G4_POLYSTYRENE",
+    "density_g_cm3": 1.06,
+    "x0_cm": 41.3125,
+    "lambda_int_cm": 68.7499,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 0.1125,
+  "n_placements": 2,
+  "source": {
+   "particle": "mu-",
+   "energy_MeV": 1000.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 100000,
+  "seed": 506,
+  "beam_axis": {
+   "path_mm": 450.0,
+   "total_x0": 0.027901,
+   "total_lambda_int": 0.015679,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_AIR",
+     "length_mm": 439.8,
+     "x0": 0.00144709,
+     "lambda_int": 0.000619354,
+     "crossings": 2
+    },
+    {
+     "volume": "foil",
+     "material": "G4_Al",
+     "length_mm": 0.2,
+     "x0": 0.00224812,
+     "lambda_int": 0.000514213,
+     "crossings": 2
+    },
+    {
+     "volume": "tile",
+     "material": "G4_POLYSTYRENE",
+     "length_mm": 10.0,
+     "x0": 0.0242057,
+     "lambda_int": 0.0145455,
+     "crossings": 1
+    }
+   ],
+   "first_sensitive_at_mm": 195.0,
+   "n_segments": 5,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 0.0,
+     "to_mm": 194.9,
+     "length_mm": 194.9,
+     "x0": 0.000641286,
+     "lambda_int": 0.00027447
+    },
+    {
+     "volume": "foil",
+     "copy": 0,
+     "material": "G4_Al",
+     "from_mm": 194.9,
+     "to_mm": 195.0,
+     "length_mm": 0.1,
+     "x0": 0.00112406,
+     "lambda_int": 0.000257106
+    },
+    {
+     "volume": "tile",
+     "copy": 0,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 195.0,
+     "to_mm": 205.0,
+     "length_mm": 10.0,
+     "x0": 0.0242057,
+     "lambda_int": 0.0145455
+    },
+    {
+     "volume": "foil",
+     "copy": 0,
+     "material": "G4_Al",
+     "from_mm": 205.0,
+     "to_mm": 205.1,
+     "length_mm": 0.1,
+     "x0": 0.00112406,
+     "lambda_int": 0.000257106
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 205.1,
+     "to_mm": 450.0,
+     "length_mm": 244.9,
+     "x0": 0.000805802,
+     "lambda_int": 0.000344883
+    }
+   ]
+  }
+ }
+}

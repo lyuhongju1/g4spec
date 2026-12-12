@@ -1,0 +1,15 @@
+{
+ "run_id": "shielded-scintillator-run-eac29d3726",
+ "mode": "run",
+ "state": "completed",
+ "pid": 28068,
+ "events_requested": 20000,
+ "events_done": 20000,
+ "started_at": "2026-12-09T17:57:08+00:00",
+ "updated_at": "2026-12-09T17:57:11+00:00",
+ "init_s": 0.32,
+ "elapsed_s": 2.42,
+ "rate_hz": 3547.357,
+ "eta_s": 0,
+ "finished_at": "2026-12-09T17:57:11+00:00"
+}

@@ -1,0 +1,65 @@
+# Study materials
+
+Code, inputs and summary results of the g4spec study. Folder names match the working layout, so the paths in the
+pre-registration hash files resolve from this folder. To cite these materials, see `CITATION.cff` at the
+repository root.
+
+| Folder | Topic | Contents |
+|---|---|---|
+| `exp1_overlap/` | Overlap-check accuracy | mutation and curved-contact sets, Geant4 overlap-check comparison |
+| `exp2_equivalence/` | Agreement with a hand-written program | hand-written geant4-pybind calorimeter and the g4spec comparison |
+| `exp3_physics/` | Reference values | reference-value checks (muon energy loss, Moliere radius) |
+| `exp4_silent/` | Silent geometry errors | the four geometry mistakes simulated without validation |
+| `exp5_agents/` | Agents with and without g4spec | agent harnesses, task definitions, references, graders, analyses, pre-registrations and their hash files, runner logs and graded results of every agent experiment |
+| `exp9_external/` | Tasks with external answer keys | task generator, candidate grids, NIST tables as downloaded, calibration, Geant4 example sources and reference simulations |
+| `linux_replication/` | Linux replication | the non-agent experiments repeated on a Linux node |
+| `figures/` | Figures | plotting scripts and the figures |
+| `human_check/` | Blind grading check | hand-graded sample of 24 runs and its agreement with the script |
+
+Simulation output in Parquet format is not included; every script regenerates it. The full agent transcripts
+(`result.json` and `transcript.json` for each run, 3168 files) are distributed as a separate archive,
+`g4spec_agent_transcripts.tar.gz`, with the archived release of this repository. In 8 runs an agent printed its environment or listed folders outside
+its run directory. Lines naming unrelated host folders, files and tools were replaced by a marker such as
+`[redacted: 10 lines of unrelated host directory listing]` or `[redacted host path]`, in both `result.json` and
+`transcript.json`. Answers, verdicts, turns, commands, exit codes and costs are unchanged. The runs are
+`main_e/claude-haiku-5-5__raw__f4_cu_0p08mev__r0`, `main_e/claude-sonnet-5-5__g4spec__f6_field_mu__r0`,
+`main_e/claude-sonnet-5-5__raw__f3_al_proton_15mev__r2`, `main_oa/partB/qwen_qwen3.6-27b__raw__stack_overlap__r0`,
+`main_oa_e/qwen_qwen3.6-27b__g4spec__f6_b1_bone__r0`, `main_oa_e/qwen_qwen3.6-27b__g4spec__f6_field_p__r0`,
+`main_oa_e/qwen_qwen3.6-27b__raw__f3_au_proton_30mev__r2` and `main_oa_e/qwen_qwen3.6-27b__raw__f6_b1_bone__r0`.
+Extract the archive inside `study/`
+to restore the run folders under `exp5_agents/`; `figures/make_figs_exp9.py` reads them.
+
+## Pre-registrations
+
+Each agent experiment has a protocol (`exp5_agents/PREREGISTRATION*.md`) and a hash file (`*.sha256`) recorded
+before its main runs. Paths in the hash files are relative to `exp5_agents/` for the first experiments and to
+`study/` for the external-key experiment. A hash file can hold several dated blocks, one per freeze, amendment or
+deviation. A file changed under a recorded amendment or deviation matches a later block (for the external-key
+experiment, `PREREGISTRATION_E.deviation3.sha256`). The harnesses were revised between experiments, and earlier frozen versions are kept under their own names.
+
+| Experiment | Hash file | Harness as frozen |
+|---|---|---|
+| Well-specified tasks | `PREREGISTRATION.sha256` | `agent_run_exp5.py` |
+| Realistic and impossible tasks | `PREREGISTRATION_H.sha256` | not preserved (see below) |
+| Impossible tasks without the buildability rule | `PREREGISTRATION_X.sha256` | `agent_run.py` |
+| First open-weight experiment | `PREREGISTRATION_OA.sha256` | `agent_run_oa_exp8.py` (latest block) |
+| External answer keys | `PREREGISTRATION_E*.sha256` | `agent_run_e.py`, `agent_run_oa_e.py` (`deviation1`) |
+
+A copy verifies by content (`sha256sum` of the copy equals the recorded hash). The `agent_run.py` frozen for the
+realistic-task experiment was not preserved; the current file is the version frozen for the follow-up experiment,
+which runs it with a `--taskset` option. The current `agent_run_oa.py` includes the change made after two open-weight
+runs hung, so that the command time limit ends the whole process tree, and therefore matches no recorded hash.
+The external-key hash files name two package files by their working paths (`../g4spec-work/g4spec/...`). In this
+repository they are `src/g4spec/analysis.py` and `skills/g4spec/SKILL.md`, and both match.
+
+## Blind grading check
+
+`human_check/` holds the stratified sample of 24 runs that the author graded by hand without seeing the automatic
+verdicts (`SAMPLE.md`), the hand verdicts (`verdicts.csv`), the automatic verdicts (`automatic_verdicts.json`)
+and the agreement (`RESULT.md`).
+
+## Environments
+
+The agent runs used Geant4 11.4.1 through geant4-pybind 0.1.3 on Windows 11, with g4spec 0.1.0 (0.1.1 for the
+external-key experiment). Claude models were called through the Anthropic API; the open-weight models through
+OpenRouter. API keys are read from the environment and are not part of this repository.

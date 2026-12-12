@@ -1,0 +1,138 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "muon_tile",
+  "spec_hash": "3b3432eab1d2052dee348b4551259ac0e04ab211deefd4904eb74c00ee350c3a",
+  "geometry_hash": "761e90820c5b98fd86c9fcd1f8a2dacbafd89850ccec55897c72bd4fa5c1df83",
+  "world": {
+   "size_mm": [
+    500.0,
+    500.0,
+    500.0
+   ],
+   "material": "G4_Galactic"
+  },
+  "volumes": [
+   {
+    "name": "tile",
+    "shape": "box",
+    "material": "G4_POLYSTYRENE",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -150.0,
+      -150.0,
+      -5.0
+     ],
+     "max": [
+      150.0,
+      150.0,
+      5.0
+     ]
+    },
+    "volume_cm3": 900.0,
+    "mass_kg": 0.954,
+    "scoring": {
+     "index_volume": "tile",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_Galactic",
+    "density_g_cm3": 1e-25,
+    "x0_cm": 6.30435e+26,
+    "lambda_int_cm": 1e+22,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_POLYSTYRENE",
+    "density_g_cm3": 1.06,
+    "x0_cm": 41.3125,
+    "lambda_int_cm": 68.7499,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 0.954,
+  "n_placements": 1,
+  "source": {
+   "particle": "mu-",
+   "energy_MeV": 10000.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 20000,
+  "seed": 11,
+  "beam_axis": {
+   "path_mm": 450.0,
+   "total_x0": 0.0242057,
+   "total_lambda_int": 0.0145455,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_Galactic",
+     "length_mm": 440.0,
+     "x0": 6.97931e-26,
+     "lambda_int": 4.4e-21,
+     "crossings": 2
+    },
+    {
+     "volume": "tile",
+     "material": "G4_POLYSTYRENE",
+     "length_mm": 10.0,
+     "x0": 0.0242057,
+     "lambda_int": 0.0145455,
+     "crossings": 1
+    }
+   ],
+   "first_sensitive_at_mm": 195.0,
+   "n_segments": 3,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 0.0,
+     "to_mm": 195.0,
+     "length_mm": 195.0,
+     "x0": 3.0931e-26,
+     "lambda_int": 1.95e-21
+    },
+    {
+     "volume": "tile",
+     "copy": 0,
+     "material": "G4_POLYSTYRENE",
+     "from_mm": 195.0,
+     "to_mm": 205.0,
+     "length_mm": 10.0,
+     "x0": 0.0242057,
+     "lambda_int": 0.0145455
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_Galactic",
+     "from_mm": 205.0,
+     "to_mm": 450.0,
+     "length_mm": 245.0,
+     "x0": 3.8862e-26,
+     "lambda_int": 2.45e-21
+    }
+   ]
+  }
+ }
+}

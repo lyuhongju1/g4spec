@@ -1,0 +1,15 @@
+{
+ "run_id": "testem11-run-4c5f1bc3f0",
+ "mode": "run",
+ "state": "completed",
+ "pid": 18200,
+ "events_requested": 400000,
+ "events_done": 400000,
+ "started_at": "2026-12-11T20:36:56+00:00",
+ "updated_at": "2026-12-11T20:37:44+00:00",
+ "init_s": 0.68,
+ "elapsed_s": 45.0,
+ "rate_hz": 9090.528,
+ "eta_s": 0,
+ "finished_at": "2026-12-11T20:37:44+00:00"
+}

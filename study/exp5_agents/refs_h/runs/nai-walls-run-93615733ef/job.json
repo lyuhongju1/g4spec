@@ -1,0 +1,61 @@
+{
+ "run_id": "nai-walls-run-93615733ef",
+ "mode": "run",
+ "spec_name": "nai_walls",
+ "spec_sha256": "eb7791d0f912cc2f58ab69b2f2fe67d2d0b00271002498b3f7a326584dc73e45",
+ "geometry_sha256": "0308218670af6558611960ee02a418d936fa8692ff79e0caba4feb6620f04f56",
+ "events": 1500000,
+ "seed": 612,
+ "max_seconds": null,
+ "source": {
+  "particle": "gamma",
+  "energy": 0.6617000000000001,
+  "position": [
+   0.0,
+   0.0,
+   -142.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": true
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  300.0,
+  300.0,
+  300.0
+ ],
+ "scored": [
+  {
+   "name": "nai",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "nai",
+   "material": "G4_SODIUM_IODIDE",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\compute_refs_h.py C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\refs_h"
+}

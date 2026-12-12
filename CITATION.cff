@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use g4spec, please cite it as below."
+title: "g4spec: declarative, validated Geant4 simulations"
+type: software
+authors:
+  - family-names: Ryoo
+    given-names: Hong Joo
+    affiliation: Johns Hopkins University
+version: 0.1.1
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/lyuhongju1/g4spec"
+keywords:
+  - geant4
+  - gdml
+  - detector simulation
+  - high-energy physics

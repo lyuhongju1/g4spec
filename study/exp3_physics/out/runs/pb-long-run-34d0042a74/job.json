@@ -1,0 +1,61 @@
+{
+ "run_id": "pb-long-run-34d0042a74",
+ "mode": "run",
+ "spec_name": "pb_long",
+ "spec_sha256": "74ee7f919b9a55e3a4dbfbe4b746c39362d6e02f2d16cd1aade3afa4da6cc398",
+ "geometry_sha256": "72ae3d726d7f90f462c3cde63b4b5cc9ddc7ab1c650ba4ba32b4d9ecefd6ae9b",
+ "events": 1000,
+ "seed": 12,
+ "max_seconds": null,
+ "source": {
+  "particle": "e-",
+  "energy": 1000.0,
+  "position": [
+   0.0,
+   0.0,
+   -50.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  500.0,
+  500.0,
+  500.0
+ ],
+ "scored": [
+  {
+   "name": "slice",
+   "depth": 0,
+   "n_index": 80,
+   "grid": [
+    1,
+    1,
+    80
+   ],
+   "index_volume": "slice",
+   "material": "G4_Pb",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "run_physics.py C:/Users/lyuho/Downloads/g4spec-work/g4spec C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp3_physics\\out"
+}

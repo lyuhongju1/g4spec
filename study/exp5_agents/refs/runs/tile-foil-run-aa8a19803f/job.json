@@ -1,0 +1,61 @@
+{
+ "run_id": "tile-foil-run-aa8a19803f",
+ "mode": "run",
+ "spec_name": "tile_foil",
+ "spec_sha256": "1e76c92bc76efb978ef828d0fd8a53bf5d5b643e567a80fb08c2b2b2c056eea4",
+ "geometry_sha256": "c4ddd2ac2b6bf5683bfe020b03ebbc0ae18f90d2ba1de0f4608eb85b3a7335e7",
+ "events": 100000,
+ "seed": 506,
+ "max_seconds": null,
+ "source": {
+  "particle": "mu-",
+  "energy": 1000.0,
+  "position": [
+   0.0,
+   0.0,
+   -200.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  250.0,
+  250.0,
+  250.0
+ ],
+ "scored": [
+  {
+   "name": "tile",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "tile",
+   "material": "G4_POLYSTYRENE",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "compute_refs.py C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\refs"
+}

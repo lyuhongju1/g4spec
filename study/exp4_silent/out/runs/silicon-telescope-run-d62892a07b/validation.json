@@ -1,0 +1,488 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "silicon_telescope",
+  "spec_hash": "63e69fe0822d8dfd09cca0373b0f6b56fcf5c93ffa462a0afca97eb3dc61c386",
+  "geometry_hash": "51e80aeaf3c93c21945d4fd062d1bae2f9211d9657faeb1facc2672c0712adb6",
+  "world": {
+   "size_mm": [
+    200.0,
+    200.0,
+    600.0
+   ],
+   "material": "G4_AIR"
+  },
+  "volumes": [
+   {
+    "name": "plane",
+    "shape": "box",
+    "material": "G4_AIR",
+    "parent": "world",
+    "copies": 6,
+    "instances": 6,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -20.0,
+      -20.0,
+      -125.5
+     ],
+     "max": [
+      20.0,
+      20.0,
+      125.5
+     ]
+    },
+    "volume_cm3": 1.6,
+    "mass_kg": 9.54194e-06
+   },
+   {
+    "name": "sensor",
+    "shape": "box",
+    "material": "G4_Si",
+    "parent": "plane",
+    "copies": 1,
+    "instances": 6,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -10.0,
+      -10.0,
+      -125.3
+     ],
+     "max": [
+      10.0,
+      10.0,
+      125.0
+     ]
+    },
+    "volume_cm3": 0.12,
+    "mass_kg": 0.0016776,
+    "scoring": {
+     "index_volume": "plane",
+     "n_index": 6,
+     "depth": 1,
+     "grid": [
+      1,
+      1,
+      6
+     ]
+    }
+   },
+   {
+    "name": "backing",
+    "shape": "box",
+    "material": "G4_KAPTON",
+    "parent": "plane",
+    "copies": 1,
+    "instances": 6,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -20.0,
+      -20.0,
+      -125.0
+     ],
+     "max": [
+      20.0,
+      20.0,
+      125.1
+     ]
+    },
+    "volume_cm3": 0.16,
+    "mass_kg": 0.0013632
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_AIR",
+    "density_g_cm3": 0.00120479,
+    "x0_cm": 30392.1,
+    "lambda_int_cm": 71009.5,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Si",
+    "density_g_cm3": 2.33,
+    "x0_cm": 9.36607,
+    "lambda_int_cm": 45.6603,
+    "state": "solid",
+    "source": "nist"
+   },
+   {
+    "name": "G4_KAPTON",
+    "density_g_cm3": 1.42,
+    "x0_cm": 28.5748,
+    "lambda_int_cm": 55.8169,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 0.00305034,
+  "n_placements": 18,
+  "source": {
+   "particle": "pi-",
+   "energy_MeV": 10000.0
+  },
+  "physics_list": "FTFP_BERT_EMZ",
+  "events": 3000,
+  "seed": 23,
+  "beam_axis": {
+   "path_mm": 550.0,
+   "total_x0": 0.0231198,
+   "total_lambda_int": 0.00578826,
+   "by_volume": [
+    {
+     "volume": "world",
+     "material": "G4_AIR",
+     "length_mm": 544.0,
+     "x0": 0.00178994,
+     "lambda_int": 0.000766095,
+     "crossings": 7
+    },
+    {
+     "volume": "plane",
+     "material": "G4_AIR",
+     "length_mm": 3.6,
+     "x0": 1.18452e-05,
+     "lambda_int": 5.06974e-06,
+     "crossings": 12
+    },
+    {
+     "volume": "sensor",
+     "material": "G4_Si",
+     "length_mm": 1.8,
+     "x0": 0.0192183,
+     "lambda_int": 0.00394215,
+     "crossings": 6
+    },
+    {
+     "volume": "backing",
+     "material": "G4_KAPTON",
+     "length_mm": 0.6,
+     "x0": 0.00209975,
+     "lambda_int": 0.00107494,
+     "crossings": 6
+    }
+   ],
+   "first_sensitive_at_mm": 124.7,
+   "n_segments": 31,
+   "segments": [
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 0.0,
+     "to_mm": 124.5,
+     "length_mm": 124.5,
+     "x0": 0.000409646,
+     "lambda_int": 0.000175329
+    },
+    {
+     "volume": "plane",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 124.5,
+     "to_mm": 124.7,
+     "length_mm": 0.2,
+     "x0": 6.58066e-07,
+     "lambda_int": 2.81652e-07
+    },
+    {
+     "volume": "sensor",
+     "copy": 0,
+     "material": "G4_Si",
+     "from_mm": 124.7,
+     "to_mm": 125.0,
+     "length_mm": 0.3,
+     "x0": 0.00320305,
+     "lambda_int": 0.000657026
+    },
+    {
+     "volume": "backing",
+     "copy": 0,
+     "material": "G4_KAPTON",
+     "from_mm": 125.0,
+     "to_mm": 125.1,
+     "length_mm": 0.1,
+     "x0": 0.000349959,
+     "lambda_int": 0.000179157
+    },
+    {
+     "volume": "plane",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 125.1,
+     "to_mm": 125.5,
+     "length_mm": 0.4,
+     "x0": 1.31613e-06,
+     "lambda_int": 5.63305e-07
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 125.5,
+     "to_mm": 174.5,
+     "length_mm": 49.0,
+     "x0": 0.000161226,
+     "lambda_int": 6.90049e-05
+    },
+    {
+     "volume": "plane",
+     "copy": 1,
+     "material": "G4_AIR",
+     "from_mm": 174.5,
+     "to_mm": 174.7,
+     "length_mm": 0.2,
+     "x0": 6.58066e-07,
+     "lambda_int": 2.81652e-07
+    },
+    {
+     "volume": "sensor",
+     "copy": 1,
+     "material": "G4_Si",
+     "from_mm": 174.7,
+     "to_mm": 175.0,
+     "length_mm": 0.3,
+     "x0": 0.00320305,
+     "lambda_int": 0.000657026
+    },
+    {
+     "volume": "backing",
+     "copy": 1,
+     "material": "G4_KAPTON",
+     "from_mm": 175.0,
+     "to_mm": 175.1,
+     "length_mm": 0.1,
+     "x0": 0.000349959,
+     "lambda_int": 0.000179157
+    },
+    {
+     "volume": "plane",
+     "copy": 1,
+     "material": "G4_AIR",
+     "from_mm": 175.1,
+     "to_mm": 175.5,
+     "length_mm": 0.4,
+     "x0": 1.31613e-06,
+     "lambda_int": 5.63305e-07
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 175.5,
+     "to_mm": 224.5,
+     "length_mm": 49.0,
+     "x0": 0.000161226,
+     "lambda_int": 6.90049e-05
+    },
+    {
+     "volume": "plane",
+     "copy": 2,
+     "material": "G4_AIR",
+     "from_mm": 224.5,
+     "to_mm": 224.7,
+     "length_mm": 0.2,
+     "x0": 6.58066e-07,
+     "lambda_int": 2.81652e-07
+    },
+    {
+     "volume": "sensor",
+     "copy": 2,
+     "material": "G4_Si",
+     "from_mm": 224.7,
+     "to_mm": 225.0,
+     "length_mm": 0.3,
+     "x0": 0.00320305,
+     "lambda_int": 0.000657026
+    },
+    {
+     "volume": "backing",
+     "copy": 2,
+     "material": "G4_KAPTON",
+     "from_mm": 225.0,
+     "to_mm": 225.1,
+     "length_mm": 0.1,
+     "x0": 0.000349959,
+     "lambda_int": 0.000179157
+    },
+    {
+     "volume": "plane",
+     "copy": 2,
+     "material": "G4_AIR",
+     "from_mm": 225.1,
+     "to_mm": 225.5,
+     "length_mm": 0.4,
+     "x0": 1.31613e-06,
+     "lambda_int": 5.63305e-07
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 225.5,
+     "to_mm": 274.5,
+     "length_mm": 49.0,
+     "x0": 0.000161226,
+     "lambda_int": 6.90049e-05
+    },
+    {
+     "volume": "plane",
+     "copy": 3,
+     "material": "G4_AIR",
+     "from_mm": 274.5,
+     "to_mm": 274.7,
+     "length_mm": 0.2,
+     "x0": 6.58066e-07,
+     "lambda_int": 2.81652e-07
+    },
+    {
+     "volume": "sensor",
+     "copy": 3,
+     "material": "G4_Si",
+     "from_mm": 274.7,
+     "to_mm": 275.0,
+     "length_mm": 0.3,
+     "x0": 0.00320305,
+     "lambda_int": 0.000657026
+    },
+    {
+     "volume": "backing",
+     "copy": 3,
+     "material": "G4_KAPTON",
+     "from_mm": 275.0,
+     "to_mm": 275.1,
+     "length_mm": 0.1,
+     "x0": 0.000349959,
+     "lambda_int": 0.000179157
+    },
+    {
+     "volume": "plane",
+     "copy": 3,
+     "material": "G4_AIR",
+     "from_mm": 275.1,
+     "to_mm": 275.5,
+     "length_mm": 0.4,
+     "x0": 1.31613e-06,
+     "lambda_int": 5.63305e-07
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 275.5,
+     "to_mm": 324.5,
+     "length_mm": 49.0,
+     "x0": 0.000161226,
+     "lambda_int": 6.90049e-05
+    },
+    {
+     "volume": "plane",
+     "copy": 4,
+     "material": "G4_AIR",
+     "from_mm": 324.5,
+     "to_mm": 324.7,
+     "length_mm": 0.2,
+     "x0": 6.58066e-07,
+     "lambda_int": 2.81652e-07
+    },
+    {
+     "volume": "sensor",
+     "copy": 4,
+     "material": "G4_Si",
+     "from_mm": 324.7,
+     "to_mm": 325.0,
+     "length_mm": 0.3,
+     "x0": 0.00320305,
+     "lambda_int": 0.000657026
+    },
+    {
+     "volume": "backing",
+     "copy": 4,
+     "material": "G4_KAPTON",
+     "from_mm": 325.0,
+     "to_mm": 325.1,
+     "length_mm": 0.1,
+     "x0": 0.000349959,
+     "lambda_int": 0.000179157
+    },
+    {
+     "volume": "plane",
+     "copy": 4,
+     "material": "G4_AIR",
+     "from_mm": 325.1,
+     "to_mm": 325.5,
+     "length_mm": 0.4,
+     "x0": 1.31613e-06,
+     "lambda_int": 5.63305e-07
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 325.5,
+     "to_mm": 374.5,
+     "length_mm": 49.0,
+     "x0": 0.000161226,
+     "lambda_int": 6.90049e-05
+    },
+    {
+     "volume": "plane",
+     "copy": 5,
+     "material": "G4_AIR",
+     "from_mm": 374.5,
+     "to_mm": 374.7,
+     "length_mm": 0.2,
+     "x0": 6.58066e-07,
+     "lambda_int": 2.81652e-07
+    },
+    {
+     "volume": "sensor",
+     "copy": 5,
+     "material": "G4_Si",
+     "from_mm": 374.7,
+     "to_mm": 375.0,
+     "length_mm": 0.3,
+     "x0": 0.00320305,
+     "lambda_int": 0.000657026
+    },
+    {
+     "volume": "backing",
+     "copy": 5,
+     "material": "G4_KAPTON",
+     "from_mm": 375.0,
+     "to_mm": 375.1,
+     "length_mm": 0.1,
+     "x0": 0.000349959,
+     "lambda_int": 0.000179157
+    },
+    {
+     "volume": "plane",
+     "copy": 5,
+     "material": "G4_AIR",
+     "from_mm": 375.1,
+     "to_mm": 375.5,
+     "length_mm": 0.4,
+     "x0": 1.31613e-06,
+     "lambda_int": 5.63305e-07
+    },
+    {
+     "volume": "world",
+     "copy": 0,
+     "material": "G4_AIR",
+     "from_mm": 375.5,
+     "to_mm": 550.0,
+     "length_mm": 174.5,
+     "x0": 0.000574163,
+     "lambda_int": 0.000245742
+    }
+   ]
+  }
+ }
+}

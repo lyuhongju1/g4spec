@@ -1,0 +1,102 @@
+# Every supported shape, with rotations, nesting and repeats.  Used to cross-check
+# g4spec's own geometry code against Geant4.
+name: zoo
+materials:
+  Mix: {density: 5 g/cm3, composition: {Pb: 0.6, G4_POLYSTYRENE: 0.4}}
+  Water2: {density: 1 g/cm3, formula: {H: 2, O: 1}}
+  LYSO: {density: 7.1 g/cm3, composition: {Lu: 0.7145, Y: 0.0403, Si: 0.0637, O: 0.1815}}
+world: {material: G4_AIR, size: [2 m, 2 m, 2 m]}
+volumes:
+  - name: slab
+    shape: {type: box, size: [30 cm, 20 cm, 4 cm]}
+    material: G4_Fe
+    position: [-50 cm, -50 cm, -60 cm]
+    rotation: [20 deg, -35 deg, 50 deg]
+  - name: pipe
+    shape: {type: tube, rmax: 8 cm, rmin: 6 cm, length: 50 cm}
+    material: G4_Al
+    position: [50 cm, -50 cm, -60 cm]
+    rotation: [90 deg, 0, 30 deg]
+  - name: gas
+    shape: {type: tube, rmax: 5.5 cm, length: 48 cm}
+    material: G4_Ar
+    position: [50 cm, -50 cm, -60 cm]
+    rotation: [90 deg, 0, 30 deg]
+  - name: wedge_small
+    shape: {type: tube, rmax: 20 cm, rmin: 5 cm, length: 10 cm, phi_start: 20 deg, phi_delta: 70 deg}
+    material: G4_Cu
+    position: [-50 cm, 50 cm, -60 cm]
+    rotation: [0, 40 deg, 0]
+  - name: wedge_big
+    shape: {type: tube, rmax: 20 cm, rmin: 0 cm, length: 10 cm, phi_start: -30 deg, phi_delta: 250 deg}
+    material: Mix
+    position: [50 cm, 50 cm, -60 cm]
+    rotation: [10 deg, 20 deg, 30 deg]
+  - name: shell
+    shape: {type: sphere, rmax: 25 cm, rmin: 20 cm}
+    material: G4_W
+    position: [-50 cm, -50 cm, 0]
+  - name: core
+    shape: {type: sphere, rmax: 19 cm}
+    material: Water2
+    position: [-50 cm, -50 cm, 0]
+  - name: pellet
+    shape: {type: box, size: [6 cm, 6 cm, 6 cm]}
+    material: LYSO
+    parent: core
+    position: [3 cm, -2 cm, 5 cm]
+    rotation: [15 deg, 25 deg, 35 deg]
+    sensitive: true
+  - name: funnel
+    shape: {type: cone, rmax1: 5 cm, rmax2: 20 cm, rmin1: 2 cm, rmin2: 15 cm, length: 30 cm}
+    material: G4_Pb
+    position: [50 cm, -50 cm, 0]
+    rotation: [-60 deg, 10 deg, 0]
+  - name: spike
+    shape: {type: cone, rmax1: 0 cm, rmax2: 15 cm, length: 25 cm}
+    material: G4_C
+    position: [50 cm, 50 cm, 0]
+    rotation: [0, 120 deg, 45 deg]
+  - name: prism
+    shape: {type: trd, x1: 10 cm, x2: 30 cm, y1: 25 cm, y2: 5 cm, length: 20 cm}
+    material: G4_GLASS_LEAD
+    position: [-50 cm, 50 cm, 0]
+    rotation: [30 deg, 60 deg, 90 deg]
+  - name: module
+    shape: {type: box, size: [20 cm, 20 cm, 6 cm]}
+    material: G4_AIR
+    position: [0, 0, 60 cm]
+    rotation: [0, 15 deg, 0]
+    repeat: {count: [3, 2, 1], pitch: [30 cm, 30 cm, 0]}
+  - name: board
+    shape: {type: box, size: [18 cm, 18 cm, 2 mm]}
+    material: G4_KAPTON
+    parent: module
+    position: [0, 0, -2 cm]
+  - name: pad
+    shape: {type: box, size: [4 cm, 4 cm, 1 mm]}
+    material: G4_Si
+    parent: module
+    position: [0, 0, 1 cm]
+    rotation: [0, 0, 10 deg]
+    repeat: {count: [3, 3, 1], pitch: [5.5 cm, 5.5 cm, 0]}
+    sensitive: true
+  - name: layer
+    shape: {type: box, size: [40 cm, 40 cm, 5 mm]}
+    material: G4_PbWO4
+    position: [0, 0, -30 cm]
+    repeat: {count: 12, pitch: 9 mm, axis: z, anchor: first}
+    sensitive: true
+  - name: straw
+    shape: {type: tube, rmax: 4 mm, rmin: 3.9 mm, length: 30 cm}
+    material: G4_MYLAR
+    position: [0, 60 cm, 60 cm]
+    rotation: [0, 90 deg, 0]
+    repeat: {count: [1, 6, 4], pitch: [0, 9 mm, 9 mm]}
+source:
+  particle: e-
+  energy: 1 GeV
+  position: [0, 0, 0]
+  isotropic: true
+  position_sigma: [30 cm, 30 cm, 30 cm]
+run: {events: 3000, seed: 7}

@@ -1,0 +1,71 @@
+{
+ "spec_version": 1,
+ "name": "shield_open",
+ "description": "",
+ "materials": {},
+ "world": {
+  "material": "G4_AIR",
+  "size": [
+   "2000.0 mm",
+   "2000.0 mm",
+   "3000.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "scint",
+   "shape": {
+    "type": "box",
+    "size": [
+     "200.0 mm",
+     "200.0 mm",
+     "20.0 mm"
+    ]
+   },
+   "material": "G4_POLYSTYRENE",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "1000.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "gamma",
+  "energy": "1.33 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": "0.7 mm"
+ },
+ "run": {
+  "events": 1000000,
+  "seed": 615
+ }
+}

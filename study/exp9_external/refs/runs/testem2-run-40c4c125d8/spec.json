@@ -1,0 +1,71 @@
+{
+ "spec_version": 1,
+ "name": "testem2",
+ "description": "",
+ "materials": {},
+ "world": {
+  "material": "G4_Galactic",
+  "size": [
+   "109.24531918881138 mm",
+   "109.24531918881138 mm",
+   "218.49063837762276 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "ecal",
+   "shape": {
+    "type": "tube",
+    "rmax": "44.62265959440569 mm",
+    "rmin": "0.0 mm",
+    "length": "178.49063837762276 mm",
+    "phi_start": "0.0 rad",
+    "phi_delta": "6.283185307179586 rad"
+   },
+   "material": "G4_PbWO4",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "0.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": null,
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "e-",
+  "energy": "5000.0 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-89.24631918881138 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": "1.0 mm"
+ },
+ "run": {
+  "events": 20000,
+  "seed": 9502
+ }
+}

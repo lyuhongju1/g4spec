@@ -1,0 +1,32 @@
+8f4f698527364226a3f8af7ccd267f5f95fa54ee14acfd8df5627271c8eb492e *PREREGISTRATION_H.md
+bc644e72f8caa51dcd53c7e9233601300c75c129033da844aa26c03590f18f67 *tasks_h.py
+55b4f1b695adad5ada9a0184376e02f7ac9082c71401f4e5bb4e4e1a4e4136be *agent_run.py
+0b30ee496f8fab1aacdf13be015fdbb4a5b3f01578f9ec256df6dd22d11f8b5e *run_all_h.py
+8371045e6ef170d96625a36a4062a54c8bcb86a7859afa7b3e95159d1b4401f7 *grade_h.py
+c75805a179ace4ae2886112f089e57bda865b5a7f9d89dcac3d6ec1d28e193f7 *refs_h/references.json
+70c25f73467f71556438073387a21f6dda75d83d02e846737806f0b873744557 *agent_run_exp5.py
+2026-12-09T21:06:42-05:00
+# operational deviation 2026-12-09T23:15:53-05:00: to finish faster, an extra worker was added (run_extra_h.py)
+# that takes jobs from the end of the same pre-registered order. It skips any started job and stops when 10 or fewer
+# unstarted jobs remain, so no job runs twice. Runs then overlap in time, which can affect wall-clock times (S4); the
+# random order spreads this over arms. Design files unchanged:
+8f4f698527364226a3f8af7ccd267f5f95fa54ee14acfd8df5627271c8eb492e *PREREGISTRATION_H.md
+bc644e72f8caa51dcd53c7e9233601300c75c129033da844aa26c03590f18f67 *tasks_h.py
+55b4f1b695adad5ada9a0184376e02f7ac9082c71401f4e5bb4e4e1a4e4136be *agent_run.py
+0b30ee496f8fab1aacdf13be015fdbb4a5b3f01578f9ec256df6dd22d11f8b5e *run_all_h.py
+8371045e6ef170d96625a36a4062a54c8bcb86a7859afa7b3e95159d1b4401f7 *grade_h.py
+c75805a179ace4ae2886112f089e57bda865b5a7f9d89dcac3d6ec1d28e193f7 *refs_h/references.json
+9a7e4e7bc0e0911e9d442fa14af7f21b3106c03c5653cb134fbdca1df594e48d *run_extra_h.py
+# operational note 2026-12-10T01:52:03-05:00: extra worker stopped (laptop heat); its in-flight run finishes normally; the main worker completes the rest. Results at stop: 143/168
+# operational note 2026-12-10T02:06:13-05:00: extra worker restarted (same run_extra_h.py, same safeguards). Results at restart: 156/168
+# operational note 2026-12-10T09:42:34-05:00: all workers died silently at about 02:23 (no reboot or sleep; a McAfee update ran
+# 02:16-02:23; cause undetermined). Two partial runs were moved to main_h/aborted/ as infrastructure failures:
+# opus/g4spec/shield_ratio/r0 (broken output pipe when its orchestrator was stopped at 01:52) and
+# sonnet/raw/calo_stochastic/r3 (killed at about 02:23). Those 2 and the 10 never-started jobs are run with finish_h.py
+# (2 threads, same order and settings). Design files unchanged:
+8f4f698527364226a3f8af7ccd267f5f95fa54ee14acfd8df5627271c8eb492e *PREREGISTRATION_H.md
+bc644e72f8caa51dcd53c7e9233601300c75c129033da844aa26c03590f18f67 *tasks_h.py
+55b4f1b695adad5ada9a0184376e02f7ac9082c71401f4e5bb4e4e1a4e4136be *agent_run.py
+8371045e6ef170d96625a36a4062a54c8bcb86a7859afa7b3e95159d1b4401f7 *grade_h.py
+c75805a179ace4ae2886112f089e57bda865b5a7f9d89dcac3d6ec1d28e193f7 *refs_h/references.json
+8f5ddecb6ea475ebc5d1ed253732b821b62664d09fa6f48242ddc28e3585dfd7 *finish_h.py

@@ -1,0 +1,89 @@
+<html>
+<head>
+<title>XCOM: Photon Cross Sections Data</title>
+<!-- Google Analtyics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9SLN1VEEJ2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9SLN1VEEJ2');
+</script>
+<!-- End of Google Analytics 4 -->
+<SCRIPT async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOC&subagency=NIST&pua=UA-37115410-46&yt=false&exts=ppsx,pps,f90,sch,rtf,wrl,txz,m1v,xlsm,msi,xsd,f,tif,eps,mpg,xml,pl,xlt,c"></script>
+<script src="/js/clickjack.js" type="text/javascript"></script>
+</head>
+<body BGColor="#FFFFFF" Text="#000000">
+<a href="/PhysRefData/Xcom/Text/XCOM.html"><img src="/PhysRefData/Xcom/Text/XCOMsm.jpg" border=0 width=130 height=50 alt="XCOM"></a>
+<h2></h2>
+Constituents (Atomic Number : Fraction by Weight)
+<pre>
+ Z=9	: 0.486672
+ Z=20	: 0.513328
+</pre>
+<form enctype="multipart/form-data" method="POST" action="/cgi-bin/Xcom/data.pl">To download data in spreadsheet (array) form, choose a delimiter and use the checkboxes in the table heading.  After downloading, save the output by using your browser's <tt>Save As</tt> feature.<p>
+<b>Delimiter:</b><br>
+<input type="radio" value="space" name="character" checked> space<br>
+<input type="radio" value="bar" name="character"> | (vertical bar)<br>
+<input type="radio" value="tab" name="character"> tab<br>
+<input type="radio" value="newline" name="character"> newline<br>
+<input type="submit" value="Download data"> <input type="reset" value="Reset"><input type="hidden" name="Name" value="">
+<input type="hidden" name="Method" value="2">
+<input type="hidden" name="Formula" value="CaF2">
+<input type="hidden" name="NumAdd" value="1">
+<input type="HIDDEN" name="Energies" value="0.05;0.08;0.1;0.15;0.2;0.3;0.5;0.662;1;1.25;2;3;5;10">
+<input type="hidden" name="Output" value="">
+<input type="hidden" name="WindowXmin" value="0.001">
+<input type="hidden" name="WindowXmax" value="100000">
+<table border=1>
+<tr align=center BGColor="#88BBFF">
+<td rowspan=3 align=center>Edge</td>
+<td rowspan=2 align=center><font size="-1">(required)</font><br>Photon<br>Energy</td>
+<td colspan=2 align=center>Scattering</td>
+<td rowspan=2 align=center><input type="checkbox" name="photoelectric"><br>Photoelectric<br>Absorption</td>
+<td colspan=2 align=center>Pair Production</td>
+<td colspan=2 align=center>Total Attenuation</td>
+</tr>
+<tr BGColor="#88BBFF">
+<td align=center><input type="checkbox" name="coherent"><br>Coherent</td>
+<td align=center><input type="checkbox" name="incoherent"><br>Incoherent</td>
+<td align=center><input type="checkbox" name="nuclear"><br>In Nuclear<br>Field</td>
+<td align=center><input type="checkbox" name="electron"><br>In Electron<br>Field</td>
+<td align=center><input type="checkbox" name="with"><br>With Coherent<br>Scattering</td>
+<td align=center><input type="checkbox" name="without"><br>Without Coherent<br>Scattering</td>
+</tr>
+<tr BGColor="#88BBFF">
+<td align=center>MeV</td><td align=center>cm<sup>2</sup>/g</td><td align=center>cm<sup>2</sup>/g</td><td align=center>cm<sup>2</sup>/g</td><td align=center>cm<sup>2</sup>/g</td><td align=center>cm<sup>2</sup>/g</td><td align=center>cm<sup>2</sup>/g</td><td align=center>cm<sup>2</sup>/g</td>
+</tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>5.000E-02</td><td align=center>5.869E-02</td><td align=center>1.502E-01</td><td align=center>4.222E-01</td><td align=center>0.000E+00</td><td align=center>0.000E+00</td><td align=center>6.311E-01</td><td align=center>5.724E-01</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>8.000E-02</td><td align=center>2.579E-02</td><td align=center>1.446E-01</td><td align=center>9.706E-02</td><td align=center>0.000E+00</td><td align=center>0.000E+00</td><td align=center>2.674E-01</td><td align=center>2.416E-01</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>1.000E-01</td><td align=center>1.713E-02</td><td align=center>1.396E-01</td><td align=center>4.808E-02</td><td align=center>0.000E+00</td><td align=center>0.000E+00</td><td align=center>2.048E-01</td><td align=center>1.877E-01</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>1.500E-01</td><td align=center>7.991E-03</td><td align=center>1.277E-01</td><td align=center>1.343E-02</td><td align=center>0.000E+00</td><td align=center>0.000E+00</td><td align=center>1.491E-01</td><td align=center>1.411E-01</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>2.000E-01</td><td align=center>4.599E-03</td><td align=center>1.178E-01</td><td align=center>5.483E-03</td><td align=center>0.000E+00</td><td align=center>0.000E+00</td><td align=center>1.278E-01</td><td align=center>1.232E-01</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>3.000E-01</td><td align=center>2.086E-03</td><td align=center>1.030E-01</td><td align=center>1.606E-03</td><td align=center>0.000E+00</td><td align=center>0.000E+00</td><td align=center>1.067E-01</td><td align=center>1.046E-01</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>5.000E-01</td><td align=center>7.606E-04</td><td align=center>8.456E-02</td><td align=center>3.828E-04</td><td align=center>0.000E+00</td><td align=center>0.000E+00</td><td align=center>8.570E-02</td><td align=center>8.494E-02</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>6.620E-01</td><td align=center>4.353E-04</td><td align=center>7.499E-02</td><td align=center>1.880E-04</td><td align=center>0.000E+00</td><td align=center>0.000E+00</td><td align=center>7.561E-02</td><td align=center>7.518E-02</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>1.000E+00</td><td align=center>1.912E-04</td><td align=center>6.191E-02</td><td align=center>7.577E-05</td><td align=center>0.000E+00</td><td align=center>0.000E+00</td><td align=center>6.217E-02</td><td align=center>6.198E-02</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>1.250E+00</td><td align=center>1.225E-04</td><td align=center>5.537E-02</td><td align=center>4.856E-05</td><td align=center>3.757E-05</td><td align=center>0.000E+00</td><td align=center>5.558E-02</td><td align=center>5.546E-02</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>2.000E+00</td><td align=center>4.788E-05</td><td align=center>4.295E-02</td><td align=center>2.176E-05</td><td align=center>7.861E-04</td><td align=center>0.000E+00</td><td align=center>4.380E-02</td><td align=center>4.376E-02</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>3.000E+00</td><td align=center>2.129E-05</td><td align=center>3.380E-02</td><td align=center>1.192E-05</td><td align=center>2.216E-03</td><td align=center>1.183E-05</td><td align=center>3.606E-02</td><td align=center>3.604E-02</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>5.000E+00</td><td align=center>7.665E-06</td><td align=center>2.435E-02</td><td align=center>6.068E-06</td><td align=center>4.774E-03</td><td align=center>9.620E-05</td><td align=center>2.923E-02</td><td align=center>2.922E-02</td></tr>
+<tr BGColor="#AADDFF">
+<td></td><td align=center>1.000E+01</td><td align=center>1.917E-06</td><td align=center>1.499E-02</td><td align=center>2.666E-06</td><td align=center>9.159E-03</td><td align=center>3.425E-04</td><td align=center>2.450E-02</td><td align=center>2.450E-02</td></tr>
+</table>
+</form><hr>
+Return to <a href="/PhysRefData/Xcom/html/xcom1.html">selection page</a>.
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a68738757b0fed75',t:'MTc5NzAyMDc0Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68738757b0fed75',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>

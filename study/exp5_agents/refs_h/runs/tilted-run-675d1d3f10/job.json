@@ -1,0 +1,61 @@
+{
+ "run_id": "tilted-run-675d1d3f10",
+ "mode": "run",
+ "spec_name": "tilted",
+ "spec_sha256": "e9acd96c80350d50e9c74c342dd17d465a2da677f6b426f284feeaaed3dd4da4",
+ "geometry_sha256": "f36838fb872683e1560628ad6cbe950ab51105154bfc15c99c0f33229e0eab4b",
+ "events": 100000,
+ "seed": 613,
+ "max_seconds": null,
+ "source": {
+  "particle": "mu-",
+  "energy": 2000.0,
+  "position": [
+   0.0,
+   0.0,
+   -300.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  500.0,
+  500.0,
+  500.0
+ ],
+ "scored": [
+  {
+   "name": "tile",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "tile",
+   "material": "G4_POLYSTYRENE",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\compute_refs_h.py C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\refs_h"
+}

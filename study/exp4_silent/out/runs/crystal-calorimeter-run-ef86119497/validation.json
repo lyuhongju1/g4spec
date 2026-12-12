@@ -1,0 +1,102 @@
+{
+ "ok": false,
+ "n_errors": 1,
+ "n_warnings": 0,
+ "issues": [
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "path": "volumes[0].repeat",
+   "message": "copies of 'crystal' overlap each other: copy 0 and copy 5 by 0.5 mm along y (72 overlapping pairs in total).",
+   "hint": "repeat.pitch along y is 21.5 mm but the volume is 22 mm wide in that direction. Use a pitch of at least 22 mm, or make the volume thinner.",
+   "data": {
+    "volumes": [
+     "crystal",
+     "crystal"
+    ],
+    "copies": [
+     0,
+     5
+    ],
+    "overlap_mm": 0.5,
+    "pairs": 72,
+    "parent": "world"
+   }
+  }
+ ],
+ "summary": {
+  "name": "crystal_calorimeter",
+  "spec_hash": "dd649172a80c580a16f9a7b8b92bd51e39aa82012b9ba1f4113ada01ded8c395",
+  "geometry_hash": "c1ce0552654fb4ada12ebc0eec8065bf104439c504e2ccd476701e259bab249e",
+  "world": {
+   "size_mm": [
+    600.0,
+    600.0,
+    1000.0
+   ],
+   "material": "G4_AIR"
+  },
+  "volumes": [
+   {
+    "name": "crystal",
+    "shape": "box",
+    "material": "G4_PbWO4",
+    "parent": "world",
+    "copies": 25,
+    "instances": 25,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -54.0,
+      -54.0,
+      0.0
+     ],
+     "max": [
+      54.0,
+      54.0,
+      230.0
+     ]
+    },
+    "volume_cm3": 111.32,
+    "mass_kg": 23.0432,
+    "scoring": {
+     "index_volume": "crystal",
+     "n_index": 25,
+     "depth": 0,
+     "grid": [
+      5,
+      5,
+      1
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_AIR",
+    "density_g_cm3": 0.00120479,
+    "x0_cm": 30392.1,
+    "lambda_int_cm": 71009.5,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_PbWO4",
+    "density_g_cm3": 8.28,
+    "x0_cm": 0.892453,
+    "lambda_int_cm": 20.7397,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 23.0432,
+  "n_placements": 25,
+  "source": {
+   "particle": "e-",
+   "energy_MeV": 2000.0
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 300,
+  "seed": 24
+ }
+}

@@ -1,0 +1,30 @@
+# 5 x 5 matrix of lead-tungstate crystals (2.2 x 2.2 x 23 cm, about 26 radiation lengths deep).
+# Each crystal is its own readout cell: copy number = ix + 5 * iy.
+name: crystal_calorimeter
+description: 5 x 5 PbWO4 crystal matrix, 2 GeV electrons into the central crystal
+
+world:
+  material: G4_AIR
+  size: [60 cm, 60 cm, 1 m]
+
+volumes:
+  - name: crystal
+    shape: {type: box, size: [2.2 cm, 2.2 cm, 23 cm]}
+    material: G4_PbWO4
+    position: [0, 0, 11.5 cm]           # front faces at z = 0
+    repeat: {count: [5, 5, 1], pitch: [2.25 cm, 2.25 cm, 0]}   # 0.5 mm gaps
+    sensitive: true
+
+source:
+  particle: e-
+  energy: 2 GeV
+  position: [0, 0, -20 cm]
+  direction: [0, 0, 1]
+  position_sigma: [2 mm, 2 mm, 0]       # beam spot
+
+physics:
+  list: FTFP_BERT
+
+run:
+  events: 200
+  seed: 1

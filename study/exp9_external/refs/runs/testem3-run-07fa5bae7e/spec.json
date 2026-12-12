@@ -1,0 +1,120 @@
+{
+ "spec_version": 1,
+ "name": "testem3",
+ "description": "",
+ "materials": {},
+ "world": {
+  "material": "G4_Galactic",
+  "size": [
+   "480.0 mm",
+   "480.0 mm",
+   "480.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "lead",
+   "shape": {
+    "type": "box",
+    "size": [
+     "400.0 mm",
+     "400.0 mm",
+     "2.3 mm"
+    ]
+   },
+   "material": "G4_Pb",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "-198.85 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     50
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "8.0 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": false
+  },
+  {
+   "name": "lar",
+   "shape": {
+    "type": "box",
+    "size": [
+     "400.0 mm",
+     "400.0 mm",
+     "5.7 mm"
+    ]
+   },
+   "material": "G4_lAr",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "-194.85 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     50
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "8.0 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "e-",
+  "energy": "1000.0 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-239.99 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": "1.0 mm"
+ },
+ "run": {
+  "events": 20000,
+  "seed": 9503
+ }
+}

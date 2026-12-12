@@ -1,0 +1,135 @@
+{
+ "ok": true,
+ "n_errors": 0,
+ "n_warnings": 0,
+ "issues": [],
+ "summary": {
+  "name": "nai_walls",
+  "spec_hash": "eb7791d0f912cc2f58ab69b2f2fe67d2d0b00271002498b3f7a326584dc73e45",
+  "geometry_hash": "0308218670af6558611960ee02a418d936fa8692ff79e0caba4feb6620f04f56",
+  "world": {
+   "size_mm": [
+    600.0,
+    600.0,
+    600.0
+   ],
+   "material": "G4_AIR"
+  },
+  "volumes": [
+   {
+    "name": "can",
+    "shape": "tube",
+    "material": "G4_Al",
+    "parent": "world",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -40.0,
+      -40.0,
+      -42.0
+     ],
+     "max": [
+      40.0,
+      40.0,
+      42.0
+     ]
+    },
+    "volume_cm3": 422.23,
+    "mass_kg": 0.115288
+   },
+   {
+    "name": "cavity",
+    "shape": "tube",
+    "material": "G4_AIR",
+    "parent": "can",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": false,
+    "bounds_mm": {
+     "min": [
+      -38.5,
+      -38.5,
+      -41.5
+     ],
+     "max": [
+      38.5,
+      38.5,
+      40.0
+     ]
+    },
+    "volume_cm3": 379.515,
+    "mass_kg": 3.85714e-05
+   },
+   {
+    "name": "nai",
+    "shape": "tube",
+    "material": "G4_SODIUM_IODIDE",
+    "parent": "cavity",
+    "copies": 1,
+    "instances": 1,
+    "sensitive": true,
+    "bounds_mm": {
+     "min": [
+      -38.1,
+      -38.1,
+      -41.5
+     ],
+     "max": [
+      38.1,
+      38.1,
+      34.7
+     ]
+    },
+    "volume_cm3": 347.5,
+    "mass_kg": 1.27428,
+    "scoring": {
+     "index_volume": "nai",
+     "n_index": 1,
+     "depth": 0,
+     "grid": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  ],
+  "materials": [
+   {
+    "name": "G4_AIR",
+    "density_g_cm3": 0.00120479,
+    "x0_cm": 30392.1,
+    "lambda_int_cm": 71009.5,
+    "state": "gas",
+    "source": "nist"
+   },
+   {
+    "name": "G4_Al",
+    "density_g_cm3": 2.699,
+    "x0_cm": 8.89632,
+    "lambda_int_cm": 38.8944,
+    "state": "solid",
+    "source": "nist"
+   },
+   {
+    "name": "G4_SODIUM_IODIDE",
+    "density_g_cm3": 3.667,
+    "x0_cm": 2.58822,
+    "lambda_int_cm": 42.9137,
+    "state": "solid",
+    "source": "nist"
+   }
+  ],
+  "total_mass_kg": 1.38961,
+  "n_placements": 3,
+  "source": {
+   "particle": "gamma",
+   "energy_MeV": 0.6617000000000001
+  },
+  "physics_list": "FTFP_BERT",
+  "events": 1500000,
+  "seed": 612
+ }
+}

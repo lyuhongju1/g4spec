@@ -1,0 +1,41 @@
+# Sodium-iodide crystal inside an aluminium can, surrounded by a lead shield that is open
+# towards a point-like 662 keV gamma source (Cs-137 line).  Shows tubes, nesting,
+# rotation and an isotropic source.
+name: shielded_scintillator
+description: 3 inch NaI in a lead castle, 662 keV isotropic gamma source
+
+world:
+  material: G4_AIR
+  size: [60 cm, 60 cm, 80 cm]
+
+volumes:
+  - name: shield
+    shape: {type: tube, rmin: 5 cm, rmax: 10 cm, length: 20 cm}
+    material: G4_Pb
+    position: [0, 0, 10 cm]
+
+  - name: can
+    shape: {type: tube, rmax: 4 cm, length: 8 cm}
+    material: G4_Al
+    position: [0, 0, 6 cm]
+
+  - name: crystal
+    shape: {type: tube, rmax: 3.81 cm, length: 7.62 cm}
+    material: G4_SODIUM_IODIDE
+    parent: can                         # the crystal sits inside the can
+    position: [0, 0, 0]
+    sensitive: true
+
+source:
+  particle: gamma
+  energy: 661.7 keV
+  position: [0, 0, -15 cm]
+  isotropic: true
+
+physics:
+  list: FTFP_BERT_EMZ
+  production_cut: 0.1 mm
+
+run:
+  events: 20000
+  seed: 1

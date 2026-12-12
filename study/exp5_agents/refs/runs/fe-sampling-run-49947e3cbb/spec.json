@@ -1,0 +1,120 @@
+{
+ "spec_version": 1,
+ "name": "fe_sampling",
+ "description": "",
+ "materials": {},
+ "world": {
+  "material": "G4_AIR",
+  "size": [
+   "2000.0 mm",
+   "2000.0 mm",
+   "3000.0 mm"
+  ]
+ },
+ "volumes": [
+  {
+   "name": "iron",
+   "shape": {
+    "type": "box",
+    "size": [
+     "300.0 mm",
+     "300.0 mm",
+     "20.0 mm"
+    ]
+   },
+   "material": "G4_Fe",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "10.0 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     40
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "25.0 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": false
+  },
+  {
+   "name": "scint",
+   "shape": {
+    "type": "box",
+    "size": [
+     "300.0 mm",
+     "300.0 mm",
+     "5.0 mm"
+    ]
+   },
+   "material": "G4_POLYSTYRENE",
+   "parent": "world",
+   "position": [
+    "0.0 mm",
+    "0.0 mm",
+    "22.5 mm"
+   ],
+   "rotation": [
+    "0.0 rad",
+    "0.0 rad",
+    "0.0 rad"
+   ],
+   "repeat": {
+    "count": [
+     1,
+     1,
+     40
+    ],
+    "pitch": [
+     "0.0 mm",
+     "0.0 mm",
+     "25.0 mm"
+    ],
+    "anchor": "first"
+   },
+   "sensitive": true
+  }
+ ],
+ "source": {
+  "particle": "e-",
+  "energy": "2000.0 MeV",
+  "position": [
+   "0.0 mm",
+   "0.0 mm",
+   "-100.0 mm"
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": "0.0 MeV",
+  "position_sigma": [
+   "0.0 mm",
+   "0.0 mm",
+   "0.0 mm"
+  ],
+  "angle_sigma": "0.0 rad",
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": "0.7 mm"
+ },
+ "run": {
+  "events": 10000,
+  "seed": 501
+ }
+}

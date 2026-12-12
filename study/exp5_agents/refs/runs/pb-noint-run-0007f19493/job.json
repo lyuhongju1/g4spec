@@ -1,0 +1,61 @@
+{
+ "run_id": "pb-noint-run-0007f19493",
+ "mode": "run",
+ "spec_name": "pb_noint",
+ "spec_sha256": "e7897c489e8306dee5c8a3f5c79aabd497023f33802cb86c9dbf09a2f6c2e633",
+ "geometry_sha256": "91446d1f44ae3328548176163afa9b5acba3b1f4850626ea0069cefd680493c5",
+ "events": 400000,
+ "seed": 503,
+ "max_seconds": null,
+ "source": {
+  "particle": "gamma",
+  "energy": 1.0,
+  "position": [
+   0.0,
+   0.0,
+   -200.0
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 0.7
+ },
+ "world_half": [
+  500.0,
+  500.0,
+  500.0
+ ],
+ "scored": [
+  {
+   "name": "pb",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "pb",
+   "material": "G4_Pb",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "compute_refs.py C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp5_agents\\refs"
+}

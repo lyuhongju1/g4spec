@@ -1,0 +1,61 @@
+{
+ "run_id": "testem2-run-40c4c125d8",
+ "mode": "run",
+ "spec_name": "testem2",
+ "spec_sha256": "e1f8a21cbe42dcba1ac8ba2f57ce1649996eae16dd0256690fbe5eb2f5990f8f",
+ "geometry_sha256": "ef8a1ab01d1833e28e7902a0adc2e0564e23e3d76e54bee8d491bbbf347a9148",
+ "events": 20000,
+ "seed": 9502,
+ "max_seconds": null,
+ "source": {
+  "particle": "e-",
+  "energy": 5000.0,
+  "position": [
+   0.0,
+   0.0,
+   -89.24631918881138
+  ],
+  "direction": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "energy_sigma": 0.0,
+  "position_sigma": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "angle_sigma": 0.0,
+  "isotropic": false
+ },
+ "physics": {
+  "list": "FTFP_BERT",
+  "production_cut": 1.0
+ },
+ "world_half": [
+  54.62265959440569,
+  54.62265959440569,
+  109.24531918881138
+ ],
+ "scored": [
+  {
+   "name": "ecal",
+   "depth": 0,
+   "n_index": 1,
+   "grid": [
+    1,
+    1,
+    1
+   ],
+   "index_volume": "ecal",
+   "material": "G4_PbWO4",
+   "sensitive": true
+  }
+ ],
+ "cells": true,
+ "native_overlap_check": true,
+ "allow_overlaps": false,
+ "data": "real",
+ "invocation": "ref_examples.py refs 4"
+}

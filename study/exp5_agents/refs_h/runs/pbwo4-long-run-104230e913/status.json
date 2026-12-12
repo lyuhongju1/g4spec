@@ -1,0 +1,15 @@
+{
+ "run_id": "pbwo4-long-run-104230e913",
+ "mode": "run",
+ "state": "completed",
+ "pid": 23076,
+ "events_requested": 2000,
+ "events_done": 2000,
+ "started_at": "2026-12-10T01:59:45+00:00",
+ "updated_at": "2026-12-10T02:02:43+00:00",
+ "init_s": 0.33,
+ "elapsed_s": 176.1,
+ "rate_hz": 11.399,
+ "eta_s": 0,
+ "finished_at": "2026-12-10T02:02:43+00:00"
+}
