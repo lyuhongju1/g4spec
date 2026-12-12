@@ -213,4 +213,5 @@ g4spec. See `study/README.md`.
 
 ## Citation
 
-If you use g4spec, please cite it as described in [CITATION.cff](CITATION.cff).
+If you use g4spec, please cite it as described in [CITATION.cff](CITATION.cff). The archived release, with the agent
+transcripts, is on Zenodo at [doi:10.5281/zenodo.25137828](https://doi.org/10.5281/zenodo.25137828).

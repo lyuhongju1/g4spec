@@ -9,6 +9,7 @@ authors:
 version: 0.1.1
 date-released: 2026-12-12
 license: MIT
+doi: 10.5281/zenodo.25137828
 repository-code: "https://github.com/lyuhongju1/g4spec"
 keywords:
   - geant4
