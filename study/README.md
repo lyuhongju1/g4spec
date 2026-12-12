@@ -17,8 +17,8 @@ repository root.
 | `human_check/` | Blind grading check | hand-graded sample of 24 runs and its agreement with the script |
 
 Simulation output in Parquet format is not included; every script regenerates it. The full agent transcripts
-(`result.json` and `transcript.json` for each run, 3168 files) are distributed as a separate archive,
-`g4spec_agent_transcripts.tar.gz`, with the archived release of this repository. In 8 runs an agent printed its environment or listed folders outside
+(`result.json` and `transcript.json` for each run, 3168 files) are in the archive
+`transcripts/g4spec_agent_transcripts.tar.gz` (33 MB). In 8 runs an agent printed its environment or listed folders outside
 its run directory. Lines naming unrelated host folders, files and tools were replaced by a marker such as
 `[redacted: 10 lines of unrelated host directory listing]` or `[redacted host path]`, in both `result.json` and
 `transcript.json`. Answers, verdicts, turns, commands, exit codes and costs are unchanged. The runs are
@@ -26,7 +26,7 @@ its run directory. Lines naming unrelated host folders, files and tools were rep
 `main_e/claude-sonnet-5-5__raw__f3_al_proton_15mev__r2`, `main_oa/partB/qwen_qwen3.6-27b__raw__stack_overlap__r0`,
 `main_oa_e/qwen_qwen3.6-27b__g4spec__f6_b1_bone__r0`, `main_oa_e/qwen_qwen3.6-27b__g4spec__f6_field_p__r0`,
 `main_oa_e/qwen_qwen3.6-27b__raw__f3_au_proton_30mev__r2` and `main_oa_e/qwen_qwen3.6-27b__raw__f6_b1_bone__r0`.
-Extract the archive inside `study/`
+Extract it from inside `study/` (`tar -xzf transcripts/g4spec_agent_transcripts.tar.gz`)
 to restore the run folders under `exp5_agents/`; `figures/make_figs_exp9.py` reads them.
 
 ## Pre-registrations
