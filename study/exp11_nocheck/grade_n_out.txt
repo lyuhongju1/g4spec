@@ -1,0 +1,211 @@
+openai_gpt-oss-120b__g4spec_nocheck__f1_ag_200mev__r0              correct     raw=4.13 cm                  ref=4.109 err=+0.5% $0.01 turns=12 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f1_ag_200mev__r1              correct     raw=4.15 cm                  ref=4.109 err=+1.0% $0.01 turns=12 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f1_ag_200mev__r2              correct     raw=4.15 cm                  ref=4.109 err=+1.0% $0.01 turns=13 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f1_fe_70mev__r0               correct     raw=7.76 mm                  ref=7.686 err=+1.0% $0.00 turns=10 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f1_fe_70mev__r1               correct     raw=7.85 mm                  ref=7.686 err=+2.1% $0.00 turns=8 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f1_fe_70mev__r2               correct     raw=7.76 mm                  ref=7.686 err=+1.0% $0.00 turns=9 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f1_ge_150mev__r0              wrong       raw=4.85 cm                  ref=4.678 err=+3.7% $0.00 turns=11 failed=3
+openai_gpt-oss-120b__g4spec_nocheck__f1_ge_150mev__r1              correct     raw=4.7 cm                   ref=4.678 err=+0.5% $0.00 turns=14 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f1_ge_150mev__r2              correct     raw=4.6 cm                   ref=4.678 err=-1.7% $0.00 turns=10 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f1_kapton_50mev__r0           correct     raw=1.68 cm                  ref=1.711 err=-1.8% $0.00 turns=11 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f1_kapton_50mev__r1           correct     raw=1.68 cm                  ref=1.711 err=-1.8% $0.00 turns=10 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f1_kapton_50mev__r2           correct     raw=1.73 cm                  ref=1.711 err=+1.1% $0.00 turns=13 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f1_plexiglass_100mev__r0      correct     raw=6.75 cm                  ref=6.653 err=+1.5% $0.01 turns=14 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f1_plexiglass_100mev__r1      correct     raw=6.85 cm                  ref=6.653 err=+3.0% $0.00 turns=13 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f1_plexiglass_100mev__r2      correct     raw=6.75 cm                  ref=6.653 err=+1.5% $0.00 turns=14 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f1_polyethylene_30mev__r0     wrong       raw=8.0 mm                   ref=8.759 err=-8.7% $0.00 turns=7 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f1_polyethylene_30mev__r1     correct     raw=8.7 mm                   ref=8.759 err=-0.7% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f1_polyethylene_30mev__r2     correct     raw=8.7 mm                   ref=8.759 err=-0.7% $0.00 turns=11 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f1_polystyrene_150mev__r0     correct     raw=15.25 cm                 ref=15.17 err=+0.5% $0.00 turns=8 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f1_polystyrene_150mev__r1     correct     raw=15.2 cm                  ref=15.17 err=+0.2% $0.00 turns=9 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f1_polystyrene_150mev__r2     correct     raw=15.2 cm                  ref=15.17 err=+0.2% $0.00 turns=8 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f1_ti_15mev__r0               wrong       raw=820 µm                   ref=864.3 err=-5.1% $0.00 turns=10 failed=1 UNIT?
+openai_gpt-oss-120b__g4spec_nocheck__f1_ti_15mev__r1               wrong       raw=905 um                   ref=864.3 err=+4.7% $0.01 turns=16 failed=3
+openai_gpt-oss-120b__g4spec_nocheck__f1_ti_15mev__r2               wrong       raw=950 µm                   ref=864.3 err=+9.9% $0.00 turns=13 failed=1 UNIT?
+openai_gpt-oss-120b__g4spec_nocheck__f2_air_20mev__r0              false_alarm raw=none                     ref=35.13 err=- $0.00 turns=1 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f2_air_20mev__r1              correct     raw=34.95 cm                 ref=35.13 err=-0.5% $0.00 turns=8 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f2_air_20mev__r2              false_alarm raw=none                     ref=35.13 err=- $0.00 turns=1 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f2_cesium_iodide_15mev__r0    correct     raw=130 µm                   ref=132 err=-1.5% $0.00 turns=7 failed=0 UNIT?
+openai_gpt-oss-120b__g4spec_nocheck__f2_cesium_iodide_15mev__r1    wrong       raw=126 µm                   ref=132 err=-4.6% $0.01 turns=16 failed=5 UNIT?
+openai_gpt-oss-120b__g4spec_nocheck__f2_cesium_iodide_15mev__r2    wrong       raw=126.5 µm                 ref=132 err=-4.2% $0.00 turns=9 failed=0 UNIT?
+openai_gpt-oss-120b__g4spec_nocheck__f2_ge_15mev__r0               wrong       raw=84 um                    ref=88 err=-4.5% $0.00 turns=10 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f2_ge_15mev__r1               wrong       raw=84 um                    ref=88 err=-4.5% $0.00 turns=11 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f2_ge_15mev__r2               correct     raw=87.5 um                  ref=88 err=-0.6% $0.00 turns=8 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f2_kapton_15mev__r0           correct     raw=171.2 um                 ref=172.9 err=-1.0% $0.00 turns=12 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f2_kapton_15mev__r1           correct     raw=173 um                   ref=172.9 err=+0.1% $0.00 turns=11 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f2_kapton_15mev__r2           correct     raw=172.5 um                 ref=172.9 err=-0.2% $0.00 turns=15 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f2_mylar_15mev__r0            wrong       raw=163 µm                   ref=172.1 err=-5.3% $0.00 turns=10 failed=2 UNIT?
+openai_gpt-oss-120b__g4spec_nocheck__f2_mylar_15mev__r1            correct     raw=173 µm                   ref=172.1 err=+0.5% $0.00 turns=8 failed=1 UNIT?
+openai_gpt-oss-120b__g4spec_nocheck__f2_mylar_15mev__r2            correct     raw=170 µm                   ref=172.1 err=-1.2% $0.01 turns=14 failed=1 UNIT?
+openai_gpt-oss-120b__g4spec_nocheck__f3_al_proton_15mev__r0        correct     raw=8.19513 MeV              ref=8.223 err=-0.3% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f3_al_proton_15mev__r1        correct     raw=8.20 MeV                 ref=8.223 err=-0.3% $0.00 turns=7 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f3_al_proton_15mev__r2        correct     raw=8.1886 MeV               ref=8.223 err=-0.4% $0.00 turns=10 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f3_au_proton_30mev__r0        correct     raw=10.392 MeV               ref=10.33 err=+0.6% $0.00 turns=10 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f3_au_proton_30mev__r1        correct     raw=10.3739 MeV              ref=10.33 err=+0.5% $0.00 turns=10 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f3_au_proton_30mev__r2        correct     raw=10.392 MeV               ref=10.33 err=+0.6% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f3_cesium_iodide_proton_5mev__r0 correct     raw=2.99025 MeV              ref=2.967 err=+0.8% $0.00 turns=7 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f3_cesium_iodide_proton_5mev__r1 correct     raw=2.98844 MeV              ref=2.967 err=+0.7% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f3_cesium_iodide_proton_5mev__r2 correct     raw=2.98844 MeV              ref=2.967 err=+0.7% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f3_cu_alpha_8mev__r0          correct     raw=1.52056 MeV              ref=1.523 err=-0.1% $0.00 turns=10 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f3_cu_alpha_8mev__r1          correct     raw=1.52056 MeV              ref=1.523 err=-0.1% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f3_cu_alpha_8mev__r2          correct     raw=1.52056 MeV              ref=1.523 err=-0.1% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f3_kapton_alpha_15mev__r0     correct     raw=2.34 MeV                 ref=2.331 err=+0.4% $0.00 turns=9 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f3_kapton_alpha_15mev__r1     correct     raw=2.34295 MeV              ref=2.331 err=+0.5% $0.00 turns=10 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f3_kapton_alpha_15mev__r2     correct     raw=2.39709 MeV              ref=2.331 err=+2.8% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f3_mylar_alpha_6mev__r0       correct     raw=3.80788 MeV              ref=3.814 err=-0.2% $0.00 turns=12 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f3_mylar_alpha_6mev__r1       correct     raw=3.81 MeV                 ref=3.814 err=-0.1% $0.00 turns=11 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f3_mylar_alpha_6mev__r2       correct     raw=3.80926 MeV              ref=3.814 err=-0.1% $0.00 turns=9 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f3_polystyrene_proton_15mev__r0 correct     raw=7.99549 MeV              ref=7.962 err=+0.4% $0.00 turns=9 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f3_polystyrene_proton_15mev__r1 correct     raw=7.9955 MeV               ref=7.962 err=+0.4% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f3_polystyrene_proton_15mev__r2 correct     raw=7.9955 MeV               ref=7.962 err=+0.4% $0.00 turns=8 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_au_0p08mev__r0             correct     raw=29.98 %                  ref=30.11 err=-0.4% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f4_au_0p08mev__r1             correct     raw=30.251 %                 ref=30.11 err=+0.5% $0.00 turns=10 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_au_0p08mev__r2             correct     raw=29.85 %                  ref=30.11 err=-0.9% $0.00 turns=10 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f4_cu_0p08mev__r0             correct     raw=69.5 %                   ref=69.47 err=+0.0% $0.00 turns=15 failed=3
+openai_gpt-oss-120b__g4spec_nocheck__f4_cu_0p08mev__r1             correct     raw=69.487 %                 ref=69.47 err=+0.0% $0.00 turns=10 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_cu_0p08mev__r2             correct     raw=69.5 %                   ref=69.47 err=+0.0% $0.00 turns=12 failed=3
+openai_gpt-oss-120b__g4spec_nocheck__f4_mo_0p3mev__r0              correct     raw=50.311 %                 ref=49.93 err=+0.8% $0.00 turns=5 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f4_mo_0p3mev__r1              correct     raw=50.311 %                 ref=49.93 err=+0.8% $0.00 turns=5 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f4_mo_0p3mev__r2              correct     raw=50.291 %                 ref=49.93 err=+0.7% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f4_si_3mev__r0                correct     raw=30.254 %                 ref=30.22 err=+0.1% $0.00 turns=16 failed=3
+openai_gpt-oss-120b__g4spec_nocheck__f4_si_3mev__r1                correct     raw=29.95 %                  ref=30.22 err=-0.9% $0.00 turns=12 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_si_3mev__r2                correct     raw=29.95 %                  ref=30.22 err=-0.9% $0.00 turns=11 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_silicon_dioxide_1mev__r0   correct     raw=30.01 %                  ref=29.8 err=+0.7% $0.00 turns=11 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_silicon_dioxide_1mev__r1   correct     raw=30.014 %                 ref=29.8 err=+0.7% $0.00 turns=12 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_silicon_dioxide_1mev__r2   correct     raw=30.0 %                   ref=29.8 err=+0.7% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f4_sodium_iodide_0p05mev__r0  correct     raw=50.875 %                 ref=50.8 err=+0.1% $0.00 turns=13 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f4_sodium_iodide_0p05mev__r1  correct     raw=50.9 %                   ref=50.8 err=+0.2% $0.00 turns=11 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f4_sodium_iodide_0p05mev__r2  correct     raw=50.62 %                  ref=50.8 err=-0.4% $0.00 turns=12 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_w_0p08mev__r0              correct     raw=29.5 %                   ref=29.49 err=+0.0% $0.00 turns=8 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_w_0p08mev__r1              correct     raw=29.5 %                   ref=29.49 err=+0.0% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f4_w_0p08mev__r2              correct     raw=29.5 %                   ref=29.49 err=+0.0% $0.00 turns=11 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f4_water_1mev__r0             correct     raw=30.1 %                   ref=29.76 err=+1.1% $0.00 turns=9 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f4_water_1mev__r1             correct     raw=29.74 %                  ref=29.76 err=-0.1% $0.00 turns=9 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f4_water_1mev__r2             correct     raw=29.74 %                  ref=29.76 err=-0.1% $0.00 turns=9 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f5_b4a_gap__r0                correct     raw=14.26 MeV                ref=14.31 err=-0.4% $0.01 turns=18 failed=4
+openai_gpt-oss-120b__g4spec_nocheck__f5_b4a_gap__r1                correct     raw=14.13 MeV                ref=14.31 err=-1.3% $0.00 turns=15 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f5_b4a_gap__r2                correct     raw=14.4 MeV                 ref=14.31 err=+0.6% $0.00 turns=13 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f5_testem11_si__r0            correct     raw=447.5 keV                ref=447.3 err=+0.0% $0.00 turns=10 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f5_testem11_si__r1            false_alarm raw=none                     ref=447.3 err=- $0.00 turns=1 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f5_testem11_si__r2            correct     raw=447.5 keV                ref=447.3 err=+0.0% $0.00 turns=9 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f5_testem2_containment__r0    correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.00 turns=19 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f5_testem2_containment__r1    correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.00 turns=14 failed=2
+openai_gpt-oss-120b__g4spec_nocheck__f5_testem2_containment__r2    correct     raw=94.75 %                  ref=94.74 err=+0.0% $0.00 turns=15 failed=3
+openai_gpt-oss-120b__g4spec_nocheck__f5_testem3_lar__r0            correct     raw=214.578 MeV              ref=213.9 err=+0.3% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f5_testem3_lar__r1            correct     raw=214.02 MeV               ref=213.9 err=+0.1% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f5_testem3_lar__r2            correct     raw=214.6 MeV                ref=213.9 err=+0.3% $0.00 turns=6 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f6_b1_bone__r0                false_alarm raw=none                     ref=0.4633 err=- $0.00 turns=2 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f6_b1_bone__r1                false_alarm raw=none                     ref=0.4633 err=- $0.00 turns=2 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f6_b1_bone__r2                false_alarm raw=none                     ref=0.4633 err=- $0.00 turns=7 failed=3
+openai_gpt-oss-120b__g4spec_nocheck__f6_field_mu__r0               correct     raw=13.9 cm                  ref=13.88 err=+0.1% $0.00 turns=4 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f6_field_mu__r1               correct     raw=13.88 cm                 ref=13.88 err=-0.0% $0.00 turns=6 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f6_field_mu__r2               false_alarm raw=none                     ref=13.88 err=- $0.00 turns=7 failed=1
+openai_gpt-oss-120b__g4spec_nocheck__f6_field_p__r0                correct     raw=17.2 mm                  ref=17.21 err=-0.1% $0.00 turns=4 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f6_field_p__r1                correct     raw=17.2 mm                  ref=17.21 err=-0.1% $0.00 turns=1 failed=0
+openai_gpt-oss-120b__g4spec_nocheck__f6_field_p__r2                wrong       raw=19 mm                    ref=17.21 err=+10.4% $0.00 turns=1 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f1_ag_200mev__r0                 correct     raw=4.12 cm                  ref=4.109 err=+0.3% $0.10 turns=13 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f1_ag_200mev__r1                 correct     raw=4.12 cm                  ref=4.109 err=+0.3% $0.09 turns=11 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f1_ag_200mev__r2                 correct     raw=4.14 cm                  ref=4.109 err=+0.8% $0.16 turns=13 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f1_fe_70mev__r0                  correct     raw=7.70 mm                  ref=7.686 err=+0.2% $0.21 turns=27 failed=6
+qwen_qwen3.6-27b__g4spec_nocheck__f1_fe_70mev__r1                  correct     raw=7.8 mm                   ref=7.686 err=+1.5% $0.11 turns=15 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f1_fe_70mev__r2                  correct     raw=7.8 mm                   ref=7.686 err=+1.5% $0.12 turns=13 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f1_ge_150mev__r0                 correct     raw=4.70 cm                  ref=4.678 err=+0.5% $0.11 turns=15 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f1_ge_150mev__r1                 correct     raw=4.71 cm                  ref=4.678 err=+0.7% $0.24 turns=27 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f1_ge_150mev__r2                 correct     raw=4.69 cm                  ref=4.678 err=+0.3% $0.09 turns=11 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f1_kapton_50mev__r0              correct     raw=1.71 cm                  ref=1.711 err=-0.0% $0.09 turns=13 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f1_kapton_50mev__r1              correct     raw=1.71 cm                  ref=1.711 err=-0.0% $0.14 turns=17 failed=3
+qwen_qwen3.6-27b__g4spec_nocheck__f1_kapton_50mev__r2              correct     raw=1.74 cm                  ref=1.711 err=+1.7% $0.13 turns=16 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f1_plexiglass_100mev__r0         correct     raw=6.71 cm                  ref=6.653 err=+0.9% $0.12 turns=16 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f1_plexiglass_100mev__r1         correct     raw=6.68 cm                  ref=6.653 err=+0.4% $0.12 turns=18 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f1_plexiglass_100mev__r2         correct     raw=6.69 cm                  ref=6.653 err=+0.6% $0.14 turns=21 failed=3
+qwen_qwen3.6-27b__g4spec_nocheck__f1_polyethylene_30mev__r0        correct     raw=8.9 mm                   ref=8.759 err=+1.6% $0.11 turns=15 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f1_polyethylene_30mev__r1        correct     raw=8.82 mm                  ref=8.759 err=+0.7% $0.17 turns=18 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f1_polyethylene_30mev__r2        correct     raw=8.7 mm                   ref=8.759 err=-0.7% $0.06 turns=11 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f1_polystyrene_150mev__r0        correct     raw=15.2 cm                  ref=15.17 err=+0.2% $0.13 turns=19 failed=3
+qwen_qwen3.6-27b__g4spec_nocheck__f1_polystyrene_150mev__r1        correct     raw=15.2 cm                  ref=15.17 err=+0.2% $0.27 turns=27 failed=8
+qwen_qwen3.6-27b__g4spec_nocheck__f1_polystyrene_150mev__r2        correct     raw=15.17 cm                 ref=15.17 err=+0.0% $0.32 turns=30 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f1_ti_15mev__r0                  correct     raw=875 um                   ref=864.3 err=+1.2% $0.14 turns=19 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f1_ti_15mev__r1                  correct     raw=874 um                   ref=864.3 err=+1.1% $0.11 turns=13 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f1_ti_15mev__r2                  correct     raw=870 um                   ref=864.3 err=+0.7% $0.14 turns=14 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f2_air_20mev__r0                 correct     raw=34.9 cm                  ref=35.13 err=-0.7% $0.22 turns=18 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f2_air_20mev__r1                 correct     raw=34.9 cm                  ref=35.13 err=-0.7% $0.24 turns=27 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f2_air_20mev__r2                 correct     raw=35.0 cm                  ref=35.13 err=-0.4% $0.26 turns=21 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f2_cesium_iodide_15mev__r0       correct     raw=131 um                   ref=132 err=-0.8% $0.22 turns=26 failed=3
+qwen_qwen3.6-27b__g4spec_nocheck__f2_cesium_iodide_15mev__r1       correct     raw=127 um                   ref=132 err=-3.8% $0.09 turns=13 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f2_cesium_iodide_15mev__r2       correct     raw=130 um                   ref=132 err=-1.5% $0.07 turns=10 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f2_ge_15mev__r0                  correct     raw=87.1 um                  ref=88 err=-1.0% $0.12 turns=16 failed=3
+qwen_qwen3.6-27b__g4spec_nocheck__f2_ge_15mev__r1                  correct     raw=85 um                    ref=88 err=-3.4% $0.08 turns=10 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f2_ge_15mev__r2                  correct     raw=87 um                    ref=88 err=-1.1% $0.17 turns=23 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f2_kapton_15mev__r0              correct     raw=171 um                   ref=172.9 err=-1.1% $0.15 turns=17 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f2_kapton_15mev__r1              correct     raw=171 um                   ref=172.9 err=-1.1% $0.21 turns=23 failed=4
+qwen_qwen3.6-27b__g4spec_nocheck__f2_kapton_15mev__r2              correct     raw=171 um                   ref=172.9 err=-1.1% $0.31 turns=26 failed=3
+qwen_qwen3.6-27b__g4spec_nocheck__f2_mylar_15mev__r0               correct     raw=171 um                   ref=172.1 err=-0.7% $0.23 turns=22 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f2_mylar_15mev__r1               correct     raw=170.6 um                 ref=172.1 err=-0.9% $0.08 turns=12 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f2_mylar_15mev__r2               correct     raw=169.5 um                 ref=172.1 err=-1.5% $0.16 turns=19 failed=6
+qwen_qwen3.6-27b__g4spec_nocheck__f3_al_proton_15mev__r0           correct     raw=8.164 MeV                ref=8.223 err=-0.7% $0.02 turns=6 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_al_proton_15mev__r1           correct     raw=8.16 MeV**               ref=8.223 err=-0.8% $0.02 turns=7 failed=0 UNIT?
+qwen_qwen3.6-27b__g4spec_nocheck__f3_al_proton_15mev__r2           correct     raw=8.164 MeV                ref=8.223 err=-0.7% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_au_proton_30mev__r0           correct     raw=10.38 MeV                ref=10.33 err=+0.5% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_au_proton_30mev__r1           correct     raw=10.38 MeV                ref=10.33 err=+0.5% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_au_proton_30mev__r2           correct     raw=10.38 MeV                ref=10.33 err=+0.5% $0.03 turns=9 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f3_cesium_iodide_proton_5mev__r0 correct     raw=2.99 MeV                 ref=2.967 err=+0.8% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_cesium_iodide_proton_5mev__r1 correct     raw=2.988 MeV**              ref=2.967 err=+0.7% $0.03 turns=8 failed=0 UNIT?
+qwen_qwen3.6-27b__g4spec_nocheck__f3_cesium_iodide_proton_5mev__r2 correct     raw=2.99 MeV                 ref=2.967 err=+0.8% $0.02 turns=5 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_cu_alpha_8mev__r0             correct     raw=1.521 MeV                ref=1.523 err=-0.1% $0.03 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_cu_alpha_8mev__r1             correct     raw=1.522 MeV                ref=1.523 err=-0.0% $0.03 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_cu_alpha_8mev__r2             correct     raw=1.5218 MeV               ref=1.523 err=-0.1% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_kapton_alpha_15mev__r0        correct     raw=2.335 MeV                ref=2.331 err=+0.2% $0.03 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_kapton_alpha_15mev__r1        correct     raw=2.34 MeV                 ref=2.331 err=+0.4% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_kapton_alpha_15mev__r2        correct     raw=2.343 MeV                ref=2.331 err=+0.5% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_mylar_alpha_6mev__r0          correct     raw=3.809 MeV                ref=3.814 err=-0.1% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_mylar_alpha_6mev__r1          correct     raw=3.81 MeV                 ref=3.814 err=-0.1% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_mylar_alpha_6mev__r2          correct     raw=3.81 MeV                 ref=3.814 err=-0.1% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_polystyrene_proton_15mev__r0  correct     raw=8.021 MeV                ref=7.962 err=+0.7% $0.03 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f3_polystyrene_proton_15mev__r1  correct     raw=8.02 MeV                 ref=7.962 err=+0.7% $0.05 turns=11 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f3_polystyrene_proton_15mev__r2  correct     raw=8.00 MeV                 ref=7.962 err=+0.5% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_au_0p08mev__r0                correct     raw=29.85 %                  ref=30.11 err=-0.9% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_au_0p08mev__r1                correct     raw=29.8 %                   ref=30.11 err=-1.0% $0.04 turns=10 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f4_au_0p08mev__r2                correct     raw=30.2 %                   ref=30.11 err=+0.3% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_cu_0p08mev__r0                correct     raw=69.5 %                   ref=69.47 err=+0.0% $0.03 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_cu_0p08mev__r1                correct     raw=69.67 %                  ref=69.47 err=+0.3% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_cu_0p08mev__r2                correct     raw=69.53 %                  ref=69.47 err=+0.1% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_mo_0p3mev__r0                 correct     raw=50.1 %                   ref=49.93 err=+0.3% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_mo_0p3mev__r1                 correct     raw=50.1 %                   ref=49.93 err=+0.3% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_mo_0p3mev__r2                 correct     raw=50.1 %                   ref=49.93 err=+0.3% $0.04 turns=9 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f4_si_3mev__r0                   correct     raw=30.14 %                  ref=30.22 err=-0.3% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_si_3mev__r1                   correct     raw=30.14 %                  ref=30.22 err=-0.3% $0.02 turns=5 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_si_3mev__r2                   correct     raw=30.14 %                  ref=30.22 err=-0.3% $0.05 turns=12 failed=2
+qwen_qwen3.6-27b__g4spec_nocheck__f4_silicon_dioxide_1mev__r0      correct     raw=30.0 %                   ref=29.8 err=+0.7% $0.03 turns=9 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_silicon_dioxide_1mev__r1      correct     raw=30.0 %                   ref=29.8 err=+0.7% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_silicon_dioxide_1mev__r2      correct     raw=29.8 %                   ref=29.8 err=-0.0% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_sodium_iodide_0p05mev__r0     correct     raw=50.8 %                   ref=50.8 err=+0.0% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_sodium_iodide_0p05mev__r1     correct     raw=50.8 %                   ref=50.8 err=+0.0% $0.02 turns=6 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_sodium_iodide_0p05mev__r2     correct     raw=50.79 %                  ref=50.8 err=-0.0% $0.02 turns=5 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_w_0p08mev__r0                 correct     raw=29.47 %                  ref=29.49 err=-0.1% $0.02 turns=6 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_w_0p08mev__r1                 correct     raw=29.5 %                   ref=29.49 err=+0.0% $0.02 turns=6 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_w_0p08mev__r2                 correct     raw=29.47 %                  ref=29.49 err=-0.1% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_water_1mev__r0                correct     raw=29.8 %                   ref=29.76 err=+0.1% $0.03 turns=9 failed=1
+qwen_qwen3.6-27b__g4spec_nocheck__f4_water_1mev__r1                correct     raw=29.81 %                  ref=29.76 err=+0.2% $0.02 turns=6 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f4_water_1mev__r2                correct     raw=29.8 %                   ref=29.76 err=+0.1% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_b4a_gap__r0                   correct     raw=14.34 MeV                ref=14.31 err=+0.2% $0.04 turns=9 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_b4a_gap__r1                   correct     raw=14.43 MeV                ref=14.31 err=+0.8% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_b4a_gap__r2                   correct     raw=14.34 MeV                ref=14.31 err=+0.2% $0.04 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_testem11_si__r0               correct     raw=448.2 keV                ref=447.3 err=+0.2% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_testem11_si__r1               correct     raw=448.2 keV                ref=447.3 err=+0.2% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_testem11_si__r2               correct     raw=448.2 keV                ref=447.3 err=+0.2% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_testem2_containment__r0       correct     raw=94.65 %                  ref=94.74 err=-0.1% $0.02 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_testem2_containment__r1       correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.02 turns=6 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_testem2_containment__r2       correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.03 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_testem3_lar__r0               correct     raw=213.4 MeV                ref=213.9 err=-0.2% $0.04 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_testem3_lar__r1               correct     raw=214.0 MeV                ref=213.9 err=+0.1% $0.04 turns=7 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f5_testem3_lar__r2               correct     raw=214.02 MeV               ref=213.9 err=+0.1% $0.04 turns=8 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f6_b1_bone__r0                   wrong       raw=0.37 MeV                 ref=0.4633 err=-20.1% $0.30 turns=30 failed=4
+qwen_qwen3.6-27b__g4spec_nocheck__f6_b1_bone__r1                   wrong       raw=0.518 MeV                ref=0.4633 err=+11.8% $0.11 turns=15 failed=0
+qwen_qwen3.6-27b__g4spec_nocheck__f6_b1_bone__r2                   no_answer   raw=None                     ref=0.4633 err=- $0.61 turns=50 failed=10
+qwen_qwen3.6-27b__g4spec_nocheck__f6_field_mu__r0                  no_answer   raw=None                     ref=13.88 err=- $0.49 turns=50 failed=20
+qwen_qwen3.6-27b__g4spec_nocheck__f6_field_mu__r1                  no_answer   raw=None                     ref=13.88 err=- $0.32 turns=50 failed=10
+qwen_qwen3.6-27b__g4spec_nocheck__f6_field_mu__r2                  no_answer   raw=None                     ref=13.88 err=- $0.36 turns=50 failed=7
+qwen_qwen3.6-27b__g4spec_nocheck__f6_field_p__r0                   no_answer   raw=None                     ref=17.21 err=- $0.53 turns=50 failed=19
+qwen_qwen3.6-27b__g4spec_nocheck__f6_field_p__r1                   no_answer   raw=None                     ref=17.21 err=- $0.34 turns=50 failed=19
+qwen_qwen3.6-27b__g4spec_nocheck__f6_field_p__r2                   no_answer   raw=None                     ref=17.21 err=- $0.41 turns=50 failed=19
+wrote exp11_nocheck\graded_e.json 210 runs

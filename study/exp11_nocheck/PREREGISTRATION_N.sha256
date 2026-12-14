@@ -1,0 +1,15 @@
+# Exp 11 freeze, 2026-12-13 00:57 EST, before any Exp 11 run. Paths relative to g4spec-paper/.
+2d9ead1520c6753ffd85a6ee43779aac153b069b0dacebfcef4eaf4e9ac5b991 *exp11_nocheck/PREREGISTRATION_N.md
+ac30b9de8f37b65b9037fae4db23fcf24ff2f94485e9fdbf9e12a1e9c0c865be *exp11_nocheck/nocheck_site/sitecustomize.py
+3d14fa7778eeb249d30a347d89c19529c95219c03bddf349d29007a8b817ebd4 *exp11_nocheck/agent_run_oa_n.py
+4d6df5421095f1a7a0cfe87fc967ef71c1f63b7181f7b19e933bf38bd0667b45 *exp11_nocheck/run_all_oa_n.py
+965fc5ce14f23ec3d31aff854cb4b8799a3af1af9d844203a94775d4a8e2c08b *exp11_nocheck/analyze_n.py
+05ee3e758b401a589e309af800f9fcf5aa997865ac0bbb2cc549d77bc8bb44f4 *exp11_nocheck/revalidate_n.py
+868d715182a18994a6f12149e46fb08b4729d9f2b51e36354a6b2e13f3501fe2 *exp5_agents/agent_run_oa_e.py
+645cb5f128096f28e229bc8e2fdcc6c77ac76959d734a3a2b2d734674aeb564a *exp5_agents/agent_run_e.py
+4cb2c5ce72cf2cfea5de7ac5776e90e72b4ec8e032c4956a1c778cd844fc3dd3 *exp5_agents/tasks_e.py
+c2e45bc093e5a25e138cdb026565898963567322653efb0a01ba1f717cc72993 *exp5_agents/grade_e.py
+e08a77aafc811469644ca9aed4fe8d30de1291c91e5c32ded390319c137c59f0 *../g4spec-work/g4spec/skills/g4spec/SKILL.md
+c7e2b1a46c6d298344c947a8b312d7d5c3dba81c384fbe44c67ac902b75f416a *../g4spec-work/g4spec/src/g4spec/validate.py
+2c86451f54ac6074966ff321502c62fe48ddebe12effc3cfde0114b6dc6fd2e5 *../g4spec-work/g4spec/src/g4spec/runner.py
+# validate.py and runner.py are not in the Exp 9 hash records; both were last modified 2026-12-09, before Exp 9 ran (2026-12-11 and 12). SKILL.md matches PREREGISTRATION_E.sha256.

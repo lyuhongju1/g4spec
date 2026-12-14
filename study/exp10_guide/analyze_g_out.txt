@@ -1,0 +1,11 @@
+runs graded: {'raw': 210, 'g4spec': 210, 'raw_guide': 210}
+== primary (families 1 to 5, both models pooled)
+raw_guide 149/192 vs raw 42/192: Fisher p 9.3e-29; tasks raw_guide ahead 30, behind 0, tied 2 of 32; Wilcoxon p 1.4e-06; mean per-task difference +0.56 [+0.46, +0.65]
+g4spec 182/192 vs raw_guide 149/192: Fisher p 1.1e-06; tasks g4spec ahead 13, behind 1, tied 18 of 32; Wilcoxon p 0.0017; mean per-task difference +0.17 [+0.08, +0.28]
+share of the raw-to-g4spec gap closed by the guide: (149/192 - raw)/(g4spec - raw) = 0.76
+== secondary
+gpt-oss-120b | raw 31/96, median turns 22, 50-turn runs 2, $1.03 | raw_guide 63/96, median turns 3, 50-turn runs 0, $0.14 | g4spec 87/96, median turns 10, 50-turn runs 0, $0.38
+qwen3.6-27b | raw 11/96, median turns 50, 50-turn runs 84, $43.69 | raw_guide 86/96, median turns 6, 50-turn runs 0, $13.42 | g4spec 95/96, median turns 14, 50-turn runs 1, $13.98
+family 6 raw: 5/18; verdicts F1-5 {'false_alarm': 34, 'wrong': 26, 'no_answer': 90, 'correct': 42}
+family 6 raw_guide: 15/18; verdicts F1-5 {'wrong': 42, 'correct': 149, 'false_alarm': 1}
+family 6 g4spec: 6/18; verdicts F1-5 {'correct': 182, 'wrong': 8, 'false_alarm': 1, 'no_answer': 1}

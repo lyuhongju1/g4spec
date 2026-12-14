@@ -12,6 +12,8 @@ repository root.
 | `exp4_silent/` | Silent geometry errors | the four geometry mistakes simulated without validation |
 | `exp5_agents/` | Agents with and without g4spec | agent harnesses, task definitions, references, graders, analyses, pre-registrations and their hash files, runner logs and graded results of every agent experiment |
 | `exp9_external/` | Tasks with external answer keys | task generator, candidate grids, NIST tables as downloaded, calibration, Geant4 example sources and reference simulations |
+| `exp10_guide/` | Raw bindings with a usage guide | the geant4-pybind guide, harness, runner, pre-registration and hash file, grading and analysis outputs, results |
+| `exp11_nocheck/` | g4spec with its checks switched off | the `sitecustomize.py` that disables the checks, harness, runner, re-validation of executed specifications, pre-registration and hash file, grading and analysis outputs, results |
 | `linux_replication/` | Linux replication | the non-agent experiments repeated on a Linux node |
 | `figures/` | Figures | plotting scripts and the figures |
 | `human_check/` | Blind grading check | hand-graded sample of 24 runs and its agreement with the script |
@@ -29,6 +31,13 @@ its run directory. Lines naming unrelated host folders, files and tools were rep
 Extract it from inside `study/` (`tar -xzf transcripts/g4spec_agent_transcripts.tar.gz`)
 to restore the run folders under `exp5_agents/`; `figures/make_figs_exp9.py` reads them.
 
+The guide and no-check experiments have their own archive, `transcripts/g4spec_agent_transcripts_exp10_11.tar.gz`
+(8 MB), with `result.json`, `transcript.json` and every executed `spec.input.txt` for each of their 420 runs, plus the
+runner logs. Extracting it from inside `study/` restores `exp10_guide/main_g/` and `exp11_nocheck/main_n/`, which
+`revalidate_n.py` reads. In 3 runs (`qwen_qwen3.6-27b__raw_guide__f6_b1_bone__r0`, `r1` and `r2`) lines naming
+unrelated host folders were replaced by the same markers; nothing else changed. One no-check run crashed the harness
+before writing any record and was repeated once; its console output is in `exp11_nocheck/failed_attempts/`.
+
 ## Pre-registrations
 
 Each agent experiment has a protocol (`exp5_agents/PREREGISTRATION*.md`) and a hash file (`*.sha256`) recorded
@@ -44,13 +53,18 @@ experiment, `PREREGISTRATION_E.deviation3.sha256`). The harnesses were revised b
 | Impossible tasks without the buildability rule | `PREREGISTRATION_X.sha256` | `agent_run.py` |
 | First open-weight experiment | `PREREGISTRATION_OA.sha256` | `agent_run_oa_exp8.py` (latest block) |
 | External answer keys | `PREREGISTRATION_E*.sha256` | `agent_run_e.py`, `agent_run_oa_e.py` (`deviation1`) |
+| Raw bindings with a guide | `exp10_guide/PREREGISTRATION_G.sha256` | `exp10_guide/agent_run_oa_g.py` |
+| g4spec without checks | `exp11_nocheck/PREREGISTRATION_N.sha256` | `exp11_nocheck/agent_run_oa_n.py` |
 
 A copy verifies by content (`sha256sum` of the copy equals the recorded hash). The `agent_run.py` frozen for the
 realistic-task experiment was not preserved; the current file is the version frozen for the follow-up experiment,
 which runs it with a `--taskset` option. The current `agent_run_oa.py` includes the change made after two open-weight
 runs hung, so that the command time limit ends the whole process tree, and therefore matches no recorded hash.
 The external-key hash files name two package files by their working paths (`../g4spec-work/g4spec/...`). In this
-repository they are `src/g4spec/analysis.py` and `skills/g4spec/SKILL.md`, and both match.
+repository they are `src/g4spec/analysis.py` and `skills/g4spec/SKILL.md`, and both match. The hash files of the
+guide and no-check experiments use paths relative to `study/`; the no-check file also names `SKILL.md`,
+`validate.py` and `runner.py` by their working paths, which match `skills/g4spec/SKILL.md`, `src/g4spec/validate.py`
+and `src/g4spec/runner.py` here.
 
 ## Blind grading check
 
@@ -61,5 +75,5 @@ and the agreement (`RESULT.md`).
 ## Environments
 
 The agent runs used Geant4 11.4.1 through geant4-pybind 0.1.3 on Windows 11, with g4spec 0.1.0 (0.1.1 for the
-external-key experiment). Claude models were called through the Anthropic API; the open-weight models through
+external-key, guide and no-check experiments). Claude models were called through the Anthropic API; the open-weight models through
 OpenRouter. API keys are read from the environment and are not part of this repository.

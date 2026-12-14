@@ -1,0 +1,11 @@
+runs graded: {'raw': 210, 'g4spec': 210, 'raw_guide': 210, 'g4spec_nocheck': 210}
+== primary (families 1 to 5, both models pooled)
+g4spec 182/192 vs g4spec_nocheck 179/192: Fisher p 0.67; tasks g4spec ahead 4, behind 3, tied 25 of 32; Wilcoxon p 0.47; mean per-task difference +0.02 [-0.02, +0.05]
+== secondary
+g4spec_nocheck 179/192 vs raw_guide 149/192: Fisher p 1.9e-05; tasks g4spec_nocheck ahead 14, behind 2, tied 16 of 32; Wilcoxon p 0.0038; mean per-task difference +0.16 [+0.07, +0.26]
+share of the g4spec lead over raw_guide lost without checks: (g4spec - nocheck)/(g4spec - raw_guide) = 0.09
+gpt-oss-120b | raw_guide 63/96, median turns 3, 50-turn runs 0, $0.14 | g4spec_nocheck 83/96, median turns 10, 50-turn runs 0, $0.27 | g4spec 87/96, median turns 10, 50-turn runs 0, $0.38
+qwen3.6-27b | raw_guide 86/96, median turns 6, 50-turn runs 0, $13.42 | g4spec_nocheck 96/96, median turns 8, 50-turn runs 0, $11.08 | g4spec 95/96, median turns 14, 50-turn runs 1, $13.98
+family 6 g4spec_nocheck: 4/18; verdicts F1-5 {'correct': 179, 'wrong': 10, 'false_alarm': 3}
+family 6 g4spec: 6/18; verdicts F1-5 {'correct': 182, 'wrong': 8, 'false_alarm': 1, 'no_answer': 1}
+executed specs re-validated: 465 in 192 runs; runs that executed at least one spec with errors 22; correct among them 21/22, among the others 158/170; error codes {'SOURCE_OUTSIDE_WORLD': 43, 'VOLUME_OUTSIDE_PARENT': 9, 'MATERIAL_UNKNOWN': 2}

@@ -1,0 +1,11 @@
+# Exp 10 freeze, 2026-12-12 19:20 EST, before any Exp 10 run. Paths relative to g4spec-paper/.
+55f827633ec077e46eaf8415cb536b8a1701740618f6682e27f001c818f5f54c *exp10_guide/PREREGISTRATION_G.md
+07739c0c2dfae40b748f594c15aad0ef99ee2778645d263bbe3ce1d1423245cd *exp10_guide/guide_pybind.md
+4284cc9b92e8941b079639aca41695a0b2b9ae4e3b42b5f43a90683331b609ba *exp10_guide/agent_run_oa_g.py
+7da2dfe68ab21dd705ac9f94471258273b5e0ad48b5894f6be6904aaacb9bb0f *exp10_guide/run_all_oa_g.py
+868d715182a18994a6f12149e46fb08b4729d9f2b51e36354a6b2e13f3501fe2 *exp5_agents/agent_run_oa_e.py
+645cb5f128096f28e229bc8e2fdcc6c77ac76959d734a3a2b2d734674aeb564a *exp5_agents/agent_run_e.py
+4cb2c5ce72cf2cfea5de7ac5776e90e72b4ec8e032c4956a1c778cd844fc3dd3 *exp5_agents/tasks_e.py
+c2e45bc093e5a25e138cdb026565898963567322653efb0a01ba1f717cc72993 *exp5_agents/grade_e.py
+# Analysis script added 2026-12-12 19:24 EST, after the freeze, with 2 of 210 runs finished. It implements the analysis registered above.
+3554037bf4f5a89d0e9c63bc1364bd5173bb82916d1f9e7be5860403d8c54bdc *exp10_guide/analyze_g.py
