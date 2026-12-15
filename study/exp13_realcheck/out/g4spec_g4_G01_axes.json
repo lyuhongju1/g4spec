@@ -1,0 +1,47 @@
+{
+ "file": "axes.gdml",
+ "stats": {
+  "placements": 7,
+  "placements_checked_overlap": 4,
+  "placements_checked_containment": 4,
+  "skipped_unsupported_solid": 3
+ },
+ "unique_logical_volumes": 6,
+ "skipped_solid_types": {
+  "G4TessellatedSolid": 3
+ },
+ "coverage": {
+  "TOP": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "pvXAxis~0#0",
+    "vYBox_PV~1#0",
+    "vZBox_PV~2#0",
+    "vOrigin_PV~3#0"
+   ],
+   "all": [
+    "pvXAxis~0#0",
+    "vYBox_PV~1#0",
+    "vZBox_PV~2#0",
+    "vOrigin_PV~3#0",
+    "vArrow_PV~4#0",
+    "vArrow_PV~5#0",
+    "vArrow_PV~6#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 4,
+  "G4TessellatedSolid": 3
+ },
+ "issues": [],
+ "read_s": 0.02,
+ "check_s": 0.02,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

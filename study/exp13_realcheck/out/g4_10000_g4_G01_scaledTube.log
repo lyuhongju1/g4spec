@@ -1,0 +1,53 @@
+G4GDML: Reading 'scaledTube.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+G4GDML: Reading solids...
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'scaledTube.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+@@CHECK TOP VMother_PV~0#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume VMother_PV~0:0 (G4Box)
+          apparently fully encapsulating volume VMother_refl_PV~1:0 (G4ReflectedSolid) at the same level!
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK TOP VMother_refl_PV~1#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume VMother_refl_PV~1:0 (G4ReflectedSolid)
+          apparently fully encapsulating volume VMother_PV~0:0 (G4Box) at the same level!
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK VMother_refl VDiamondTube_PV~0#0
+@@CHECK VDiamondTube_refl VExtruded_PV~0#0
+@@CHECK VDiamondTube_refl VExtruded_refl_PV~1#0
+@@CHECK VDiamondTube_refl VExtruded_refl_PV~2#0
+@@CHECK VDiamondTube_refl VExtruded_PV~3#0
+@@CHECK VDiamondTube_refl VExtruded_refl_PV~4#0
+@@CHECK VDiamondTube_refl VExtruded_PV~5#0
+@@CHECK VDiamondTube_refl VExtruded_PV~6#0
+@@CHECK VDiamondTube_refl VExtruded_refl_PV~7#0
+@@CHECK VMother VDiamondTube_PV~0#0
+@@CHECK VDiamondTube VExtruded_PV~0#0
+@@CHECK VDiamondTube VExtruded_refl_PV~1#0
+@@CHECK VDiamondTube VExtruded_refl_PV~2#0
+@@CHECK VDiamondTube VExtruded_PV~3#0
+@@CHECK VDiamondTube VExtruded_refl_PV~4#0
+@@CHECK VDiamondTube VExtruded_PV~5#0
+@@CHECK VDiamondTube VExtruded_PV~6#0
+@@CHECK VDiamondTube VExtruded_refl_PV~7#0
+RESULT 20 placements 2 flagged 0.0 s

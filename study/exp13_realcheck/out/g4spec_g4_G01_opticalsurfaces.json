@@ -1,0 +1,36 @@
+{
+ "file": "opticalsurfaces.gdml",
+ "stats": {
+  "placements": 2,
+  "placements_checked_overlap": 2,
+  "placements_checked_containment": 2
+ },
+ "unique_logical_volumes": 2,
+ "skipped_solid_types": {},
+ "coverage": {
+  "World": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "pv1~0#0",
+    "pv2~1#0"
+   ],
+   "all": [
+    "pv1~0#0",
+    "pv2~1#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 2
+ },
+ "issues": [],
+ "read_s": 0.03,
+ "check_s": 0.02,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

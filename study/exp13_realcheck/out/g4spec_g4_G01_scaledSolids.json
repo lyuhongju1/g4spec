@@ -1,0 +1,51 @@
+{
+ "file": "scaledSolids.gdml",
+ "stats": {
+  "placements": 16,
+  "skipped_unsupported_solid": 16
+ },
+ "unique_logical_volumes": 17,
+ "skipped_solid_types": {
+  "G4ScaledSolid": 15,
+  "G4UnionSolid": 1
+ },
+ "coverage": {
+  "world": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [],
+   "all": [
+    "boxV~0#0",
+    "consV~1#0",
+    "eltuV~2#0",
+    "paraV~3#0",
+    "pconeV~4#0",
+    "phedraV~5#0",
+    "sphereV~6#0",
+    "torusV~7#0",
+    "trapV~8#0",
+    "trdV~9#0",
+    "tubsV~10#0",
+    "ctubsV~11#0",
+    "xtru1V~12#0",
+    "xtru2V~13#0",
+    "hypeV~14#0",
+    "paraboloidV~15#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 0,
+  "G4ScaledSolid": 15,
+  "G4UnionSolid": 1
+ },
+ "issues": [],
+ "read_s": 0.02,
+ "check_s": 0.02,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

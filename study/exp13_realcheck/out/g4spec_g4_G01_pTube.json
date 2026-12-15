@@ -1,0 +1,45 @@
+{
+ "file": "pTube.gdml",
+ "stats": {
+  "placements": 3,
+  "placements_checked_overlap": 2,
+  "placements_checked_containment": 2,
+  "skipped_replica_or_param": 1
+ },
+ "unique_logical_volumes": 4,
+ "skipped_solid_types": {},
+ "coverage": {
+  "World": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "Tracker_PV~0#0",
+    "Target_PV~1#0"
+   ],
+   "all": [
+    "Tracker_PV~0#0",
+    "Target_PV~1#0"
+   ]
+  },
+  "Tracker": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [],
+   "all": [
+    "Chamber_param~0#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 2
+ },
+ "issues": [],
+ "read_s": 0.02,
+ "check_s": 0.02,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

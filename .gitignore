@@ -6,3 +6,12 @@ dist/
 g4spec_runs/
 .venv/
 .ruff_cache/
+# manuscript and working notes are kept outside this repository
+paper/
+*.tex
+*overleaf*.zip
+STATUS.md
+CLAUDE.md
+.claude/
+_backup*/
+*.gdml

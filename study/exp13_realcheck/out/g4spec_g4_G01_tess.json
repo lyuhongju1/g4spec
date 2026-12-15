@@ -1,0 +1,46 @@
+{
+ "file": "tess.gdml",
+ "stats": {
+  "placements": 2,
+  "placements_checked_overlap": 1,
+  "placements_checked_containment": 1,
+  "skipped_unsupported_solid": 1
+ },
+ "unique_logical_volumes": 3,
+ "skipped_solid_types": {
+  "G4TessellatedSolid": 1
+ },
+ "coverage": {
+  "World": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "lDetector_PV~0#0"
+   ],
+   "all": [
+    "lDetector_PV~0#0"
+   ]
+  },
+  "lDetector": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [],
+   "all": [
+    "lTes_PV~0#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 1,
+  "G4TessellatedSolid": 1
+ },
+ "issues": [],
+ "read_s": 0.02,
+ "check_s": 0.01,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

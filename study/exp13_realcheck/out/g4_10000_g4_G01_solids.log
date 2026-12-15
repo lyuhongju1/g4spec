@@ -1,0 +1,35 @@
+G4GDML: Reading 'solids.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+G4GDML: Reading solids...
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'solids.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+@@CHECK World vol0_PV~0#0
+@@CHECK World vol1_PV~1#0
+@@CHECK World vol2_PV~2#0
+@@CHECK World vol3_PV~3#0
+@@CHECK World vol4_PV~4#0
+@@CHECK World vol11_PV~5#0
+@@CHECK World vol21_PV~6#0
+@@CHECK World vol31_PV~7#0
+@@CHECK World vol41_PV~8#0
+@@CHECK World vol412_PV~9#0
+@@CHECK World vol51_PV~10#0
+@@CHECK World vol61_PV~11#0
+@@CHECK World vol71_PV~12#0
+@@CHECK World vol81_PV~13#0
+@@CHECK World vol91_PV~14#0
+@@CHECK World vol101_PV~15#0
+@@CHECK World vol201_PV~16#0
+@@CHECK World vol301_PV~17#0
+@@CHECK World vol401_PV~18#0
+@@CHECK World vol501_PV~19#0
+@@CHECK World vol502_PV~20#0
+@@CHECK World vol601_PV~21#0
+@@CHECK World vol701_PV~22#0
+@@CHECK World vol1001_PV~23#0
+@@CHECK World vol1002_PV~24#0
+@@CHECK World vol1003_PV~25#0
+RESULT 26 placements 0 flagged 0.0 s

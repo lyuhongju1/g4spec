@@ -1,0 +1,34 @@
+{
+ "file": "auxiliary.gdml",
+ "stats": {
+  "placements": 1,
+  "placements_checked_overlap": 1,
+  "placements_checked_containment": 1
+ },
+ "unique_logical_volumes": 2,
+ "skipped_solid_types": {},
+ "coverage": {
+  "World": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "Boxvol_PV~0#0"
+   ],
+   "all": [
+    "Boxvol_PV~0#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 1
+ },
+ "issues": [],
+ "read_s": 0.02,
+ "check_s": 0.02,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

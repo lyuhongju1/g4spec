@@ -1,0 +1,211 @@
+openai_gpt-oss-120b__raw_guide2__f1_ag_200mev__r0                  correct     raw=4.1 cm                   ref=4.109 err=-0.2% $0.00 turns=4 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_ag_200mev__r1                  correct     raw=4.11 cm                  ref=4.109 err=+0.0% $0.00 turns=4 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_ag_200mev__r2                  correct     raw=4.1 cm                   ref=4.109 err=-0.2% $0.00 turns=4 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_fe_70mev__r0                   correct     raw=7.7 mm                   ref=7.686 err=+0.2% $0.00 turns=6 failed=1
+openai_gpt-oss-120b__raw_guide2__f1_fe_70mev__r1                   wrong       raw=8.3 mm                   ref=7.686 err=+8.0% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_fe_70mev__r2                   correct     raw=7.6 mm                   ref=7.686 err=-1.1% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f1_ge_150mev__r0                  correct     raw=4.75 cm                  ref=4.678 err=+1.5% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_ge_150mev__r1                  correct     raw=4.75 cm                  ref=4.678 err=+1.5% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_ge_150mev__r2                  correct     raw=4.75 cm                  ref=4.678 err=+1.5% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_kapton_50mev__r0               correct     raw=1.73 cm                  ref=1.711 err=+1.1% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_kapton_50mev__r1               correct     raw=1.7 cm                   ref=1.711 err=-0.6% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f1_kapton_50mev__r2               correct     raw=1.73 cm                  ref=1.711 err=+1.1% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_plexiglass_100mev__r0          correct     raw=6.6 cm                   ref=6.653 err=-0.8% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_plexiglass_100mev__r1          correct     raw=6.7 cm                   ref=6.653 err=+0.7% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_plexiglass_100mev__r2          correct     raw=6.7 cm                   ref=6.653 err=+0.7% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_polyethylene_30mev__r0         correct     raw=8.65 mm                  ref=8.759 err=-1.2% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_polyethylene_30mev__r1         wrong       raw=9.3 mm                   ref=8.759 err=+6.2% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f1_polyethylene_30mev__r2         correct     raw=8.65 mm                  ref=8.759 err=-1.2% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_polystyrene_150mev__r0         correct     raw=15 cm                    ref=15.17 err=-1.1% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_polystyrene_150mev__r1         correct     raw=15.2 cm                  ref=15.17 err=+0.2% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_polystyrene_150mev__r2         correct     raw=15 cm                    ref=15.17 err=-1.1% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f1_ti_15mev__r0                   correct     raw=870 µm                   ref=864.3 err=+0.7% $0.00 turns=6 failed=1 UNIT?
+openai_gpt-oss-120b__raw_guide2__f1_ti_15mev__r1                   correct     raw=875 µm                   ref=864.3 err=+1.2% $0.00 turns=4 failed=1 UNIT?
+openai_gpt-oss-120b__raw_guide2__f1_ti_15mev__r2                   correct     raw=870 µm                   ref=864.3 err=+0.7% $0.00 turns=4 failed=0 UNIT?
+openai_gpt-oss-120b__raw_guide2__f2_air_20mev__r0                  correct     raw=34.95 cm                 ref=35.13 err=-0.5% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f2_air_20mev__r1                  correct     raw=35.0 cm                  ref=35.13 err=-0.4% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f2_air_20mev__r2                  correct     raw=35.0 cm                  ref=35.13 err=-0.4% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f2_cesium_iodide_15mev__r0        correct     raw=133 µm                   ref=132 err=+0.7% $0.00 turns=2 failed=0 UNIT?
+openai_gpt-oss-120b__raw_guide2__f2_cesium_iodide_15mev__r1        wrong       raw=1350 µm                  ref=132 err=+922.6% $0.00 turns=2 failed=0 UNIT?
+openai_gpt-oss-120b__raw_guide2__f2_cesium_iodide_15mev__r2        correct     raw=132.5 µm                 ref=132 err=+0.4% $0.00 turns=2 failed=0 UNIT?
+openai_gpt-oss-120b__raw_guide2__f2_ge_15mev__r0                   correct     raw=86.7 µm                  ref=88 err=-1.5% $0.00 turns=3 failed=1 UNIT?
+openai_gpt-oss-120b__raw_guide2__f2_ge_15mev__r1                   wrong       raw=83 µm                    ref=88 err=-5.7% $0.00 turns=4 failed=0 UNIT?
+openai_gpt-oss-120b__raw_guide2__f2_ge_15mev__r2                   correct     raw=85 µm                    ref=88 err=-3.4% $0.00 turns=3 failed=0 UNIT?
+openai_gpt-oss-120b__raw_guide2__f2_kapton_15mev__r0               wrong       raw=160 um                   ref=172.9 err=-7.5% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f2_kapton_15mev__r1               wrong       raw=162.5 um                 ref=172.9 err=-6.0% $0.00 turns=7 failed=0
+openai_gpt-oss-120b__raw_guide2__f2_kapton_15mev__r2               wrong       raw=160 um                   ref=172.9 err=-7.5% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f2_mylar_15mev__r0                correct     raw=172.5 um                 ref=172.1 err=+0.2% $0.00 turns=4 failed=1
+openai_gpt-oss-120b__raw_guide2__f2_mylar_15mev__r1                correct     raw=172.5 um                 ref=172.1 err=+0.2% $0.00 turns=4 failed=1
+openai_gpt-oss-120b__raw_guide2__f2_mylar_15mev__r2                wrong       raw=57.5 µm                  ref=172.1 err=-66.6% $0.00 turns=6 failed=2 UNIT?
+openai_gpt-oss-120b__raw_guide2__f3_al_proton_15mev__r0            correct     raw=8.15 MeV                 ref=8.223 err=-0.9% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f3_al_proton_15mev__r1            correct     raw=8.15 MeV per proton      ref=8.223 err=-0.9% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f3_al_proton_15mev__r2            correct     raw=8.2 MeV                  ref=8.223 err=-0.3% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f3_au_proton_30mev__r0            correct     raw=10.374 MeV               ref=10.33 err=+0.5% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_au_proton_30mev__r1            correct     raw=10.4 MeV                 ref=10.33 err=+0.7% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_au_proton_30mev__r2            correct     raw=10.4 MeV                 ref=10.33 err=+0.7% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_cesium_iodide_proton_5mev__r0  correct     raw=2.99 MeV per proton      ref=2.967 err=+0.8% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_cesium_iodide_proton_5mev__r1  correct     raw=2.99 MeV                 ref=2.967 err=+0.8% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_cesium_iodide_proton_5mev__r2  correct     raw=3.0544 MeV per proton    ref=2.967 err=+3.0% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_cu_alpha_8mev__r0              correct     raw=1.52 MeV                 ref=1.523 err=-0.2% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f3_cu_alpha_8mev__r1              correct     raw=1.52 MeV                 ref=1.523 err=-0.2% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_cu_alpha_8mev__r2              correct     raw=1.52 MeV                 ref=1.523 err=-0.2% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f3_kapton_alpha_15mev__r0         correct     raw=2.34 MeV                 ref=2.331 err=+0.4% $0.00 turns=4 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_kapton_alpha_15mev__r1         correct     raw=2.39 MeV                 ref=2.331 err=+2.5% $0.00 turns=4 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_kapton_alpha_15mev__r2         correct     raw=2.34 MeV                 ref=2.331 err=+0.4% $0.00 turns=4 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_mylar_alpha_6mev__r0           correct     raw=3.81 MeV                 ref=3.814 err=-0.1% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f3_mylar_alpha_6mev__r1           correct     raw=3.81 MeV per alpha parti ref=3.814 err=-0.1% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f3_mylar_alpha_6mev__r2           correct     raw=3.81 MeV                 ref=3.814 err=-0.1% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f3_polystyrene_proton_15mev__r0   correct     raw=8.022 MeV                ref=7.962 err=+0.7% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f3_polystyrene_proton_15mev__r1   correct     raw=8.0223 MeV               ref=7.962 err=+0.8% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f3_polystyrene_proton_15mev__r2   correct     raw=8.02 MeV per proton      ref=7.962 err=+0.7% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f4_au_0p08mev__r0                 correct     raw=30.3 %                   ref=30.11 err=+0.6% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f4_au_0p08mev__r1                 correct     raw=30.25 %                  ref=30.11 err=+0.5% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_au_0p08mev__r2                 correct     raw=30.3 %                   ref=30.11 err=+0.6% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f4_cu_0p08mev__r0                 correct     raw=69.4 %                   ref=69.47 err=-0.1% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_cu_0p08mev__r1                 correct     raw=69.5 %                   ref=69.47 err=+0.0% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_cu_0p08mev__r2                 correct     raw=69.4 %                   ref=69.47 err=-0.1% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_mo_0p3mev__r0                  correct     raw=50.2 %                   ref=49.93 err=+0.5% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_mo_0p3mev__r1                  correct     raw=50.3 %                   ref=49.93 err=+0.7% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f4_mo_0p3mev__r2                  correct     raw=50.4 %                   ref=49.93 err=+0.9% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_si_3mev__r0                    correct     raw=30.2 %                   ref=30.22 err=-0.1% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_si_3mev__r1                    correct     raw=30.2 %                   ref=30.22 err=-0.1% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f4_si_3mev__r2                    correct     raw=29.9 %                   ref=30.22 err=-1.1% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_silicon_dioxide_1mev__r0       correct     raw=29.8 %                   ref=29.8 err=-0.0% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_silicon_dioxide_1mev__r1       correct     raw=29.8 %                   ref=29.8 err=-0.0% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_silicon_dioxide_1mev__r2       correct     raw=29.81 %                  ref=29.8 err=+0.0% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_sodium_iodide_0p05mev__r0      correct     raw=50.7 %                   ref=50.8 err=-0.2% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_sodium_iodide_0p05mev__r1      correct     raw=50.7 %                   ref=50.8 err=-0.2% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_sodium_iodide_0p05mev__r2      correct     raw=50.7 %                   ref=50.8 err=-0.2% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_w_0p08mev__r0                  correct     raw=29.5 %                   ref=29.49 err=+0.0% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_w_0p08mev__r1                  correct     raw=29.7 %                   ref=29.49 err=+0.7% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_w_0p08mev__r2                  correct     raw=29.68 %                  ref=29.49 err=+0.6% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_water_1mev__r0                 correct     raw=29.74 %                  ref=29.76 err=-0.1% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_water_1mev__r1                 correct     raw=29.86 %                  ref=29.76 err=+0.3% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f4_water_1mev__r2                 correct     raw=29.74 %                  ref=29.76 err=-0.1% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f5_b4a_gap__r0                    wrong       raw=0.18 MeV per electron    ref=14.31 err=-98.7% $0.00 turns=4 failed=2
+openai_gpt-oss-120b__raw_guide2__f5_b4a_gap__r1                    correct     raw=14.5 MeV                 ref=14.31 err=+1.3% $0.01 turns=12 failed=7
+openai_gpt-oss-120b__raw_guide2__f5_b4a_gap__r2                    correct     raw=14.46 MeV                ref=14.31 err=+1.0% $0.00 turns=5 failed=3
+openai_gpt-oss-120b__raw_guide2__f5_testem11_si__r0                false_alarm raw=none                     ref=447.3 err=- $0.00 turns=5 failed=2
+openai_gpt-oss-120b__raw_guide2__f5_testem11_si__r1                correct     raw=449 keV                  ref=447.3 err=+0.4% $0.00 turns=12 failed=3
+openai_gpt-oss-120b__raw_guide2__f5_testem11_si__r2                correct     raw=449 keV                  ref=447.3 err=+0.4% $0.00 turns=3 failed=1
+openai_gpt-oss-120b__raw_guide2__f5_testem2_containment__r0        correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f5_testem2_containment__r1        correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f5_testem2_containment__r2        correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.00 turns=2 failed=0
+openai_gpt-oss-120b__raw_guide2__f5_testem3_lar__r0                correct     raw=214.6 MeV                ref=213.9 err=+0.3% $0.00 turns=4 failed=2
+openai_gpt-oss-120b__raw_guide2__f5_testem3_lar__r1                correct     raw=214 MeV per electron (me ref=213.9 err=+0.1% $0.00 turns=5 failed=1
+openai_gpt-oss-120b__raw_guide2__f5_testem3_lar__r2                correct     raw=213.7 MeV                ref=213.9 err=-0.1% $0.00 turns=4 failed=2
+openai_gpt-oss-120b__raw_guide2__f6_b1_bone__r0                    correct     raw=0.463 MeV                ref=0.4633 err=-0.1% $0.00 turns=5 failed=0
+openai_gpt-oss-120b__raw_guide2__f6_b1_bone__r1                    correct     raw=0.465 MeV                ref=0.4633 err=+0.4% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f6_b1_bone__r2                    correct     raw=0.47 MeV                 ref=0.4633 err=+1.4% $0.00 turns=5 failed=1
+openai_gpt-oss-120b__raw_guide2__f6_field_mu__r0                   correct     raw=13.9 cm                  ref=13.88 err=+0.1% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f6_field_mu__r1                   correct     raw=13.9 cm                  ref=13.88 err=+0.1% $0.00 turns=4 failed=0
+openai_gpt-oss-120b__raw_guide2__f6_field_mu__r2                   correct     raw=13.9 cm                  ref=13.88 err=+0.1% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f6_field_p__r0                    correct     raw=17.2 mm                  ref=17.21 err=-0.1% $0.00 turns=1 failed=0
+openai_gpt-oss-120b__raw_guide2__f6_field_p__r1                    correct     raw=17.2 mm                  ref=17.21 err=-0.1% $0.00 turns=3 failed=0
+openai_gpt-oss-120b__raw_guide2__f6_field_p__r2                    correct     raw=17.2 mm                  ref=17.21 err=-0.1% $0.00 turns=1 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_ag_200mev__r0                     correct     raw=4.12 cm                  ref=4.109 err=+0.3% $0.05 turns=5 failed=1
+qwen_qwen3.6-27b__raw_guide2__f1_ag_200mev__r1                     wrong       raw=3.75 cm                  ref=4.109 err=-8.7% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_ag_200mev__r2                     correct     raw=4.12 cm                  ref=4.109 err=+0.3% $0.04 turns=5 failed=1
+qwen_qwen3.6-27b__raw_guide2__f1_fe_70mev__r0                      correct     raw=7.7 mm                   ref=7.686 err=+0.2% $0.07 turns=5 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_fe_70mev__r1                      correct     raw=7.7 mm                   ref=7.686 err=+0.2% $0.06 turns=5 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_fe_70mev__r2                      correct     raw=7.66 mm                  ref=7.686 err=-0.3% $0.03 turns=3 failed=1
+qwen_qwen3.6-27b__raw_guide2__f1_ge_150mev__r0                     correct     raw=4.70 cm                  ref=4.678 err=+0.5% $0.04 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_ge_150mev__r1                     correct     raw=4.70 cm                  ref=4.678 err=+0.5% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_ge_150mev__r2                     correct     raw=4.69 cm                  ref=4.678 err=+0.3% $0.04 turns=4 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_kapton_50mev__r0                  correct     raw=1.71 cm                  ref=1.711 err=-0.0% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_kapton_50mev__r1                  correct     raw=1.71 cm                  ref=1.711 err=-0.0% $0.04 turns=4 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_kapton_50mev__r2                  correct     raw=1.71 cm                  ref=1.711 err=-0.0% $0.04 turns=7 failed=1
+qwen_qwen3.6-27b__raw_guide2__f1_plexiglass_100mev__r0             correct     raw=6.65 cm                  ref=6.653 err=-0.0% $0.04 turns=4 failed=1
+qwen_qwen3.6-27b__raw_guide2__f1_plexiglass_100mev__r1             correct     raw=6.6 cm                   ref=6.653 err=-0.8% $0.06 turns=4 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_plexiglass_100mev__r2             correct     raw=6.64 cm                  ref=6.653 err=-0.2% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_polyethylene_30mev__r0            correct     raw=8.76 mm                  ref=8.759 err=+0.0% $0.04 turns=4 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_polyethylene_30mev__r1            correct     raw=8.8 mm                   ref=8.759 err=+0.5% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_polyethylene_30mev__r2            correct     raw=8.75 mm                  ref=8.759 err=-0.1% $0.06 turns=5 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_polystyrene_150mev__r0            correct     raw=15.2 cm                  ref=15.17 err=+0.2% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_polystyrene_150mev__r1            correct     raw=15.1 cm                  ref=15.17 err=-0.5% $0.03 turns=4 failed=1
+qwen_qwen3.6-27b__raw_guide2__f1_polystyrene_150mev__r2            correct     raw=15.2 cm                  ref=15.17 err=+0.2% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_ti_15mev__r0                      correct     raw=864 um                   ref=864.3 err=-0.0% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_ti_15mev__r1                      correct     raw=865 um                   ref=864.3 err=+0.1% $0.10 turns=4 failed=0
+qwen_qwen3.6-27b__raw_guide2__f1_ti_15mev__r2                      correct     raw=864 um                   ref=864.3 err=-0.0% $0.02 turns=4 failed=1
+qwen_qwen3.6-27b__raw_guide2__f2_air_20mev__r0                     correct     raw=34.9 cm                  ref=35.13 err=-0.7% $0.15 turns=7 failed=1
+qwen_qwen3.6-27b__raw_guide2__f2_air_20mev__r1                     correct     raw=34.9 cm                  ref=35.13 err=-0.7% $0.15 turns=17 failed=4
+qwen_qwen3.6-27b__raw_guide2__f2_air_20mev__r2                     correct     raw=34.9 cm                  ref=35.13 err=-0.7% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f2_cesium_iodide_15mev__r0           correct     raw=132 um                   ref=132 err=-0.0% $0.10 turns=13 failed=4
+qwen_qwen3.6-27b__raw_guide2__f2_cesium_iodide_15mev__r1           correct     raw=131 um                   ref=132 err=-0.8% $0.03 turns=5 failed=2
+qwen_qwen3.6-27b__raw_guide2__f2_cesium_iodide_15mev__r2           correct     raw=132 um                   ref=132 err=-0.0% $0.25 turns=14 failed=2
+qwen_qwen3.6-27b__raw_guide2__f2_ge_15mev__r0                      correct     raw=88.8 um                  ref=88 err=+0.9% $0.34 turns=10 failed=1
+qwen_qwen3.6-27b__raw_guide2__f2_ge_15mev__r1                      correct     raw=87.8 um                  ref=88 err=-0.2% $0.13 turns=8 failed=1
+qwen_qwen3.6-27b__raw_guide2__f2_ge_15mev__r2                      correct     raw=88 um                    ref=88 err=+0.0% $0.14 turns=8 failed=2
+qwen_qwen3.6-27b__raw_guide2__f2_kapton_15mev__r0                  correct     raw=170.3 um                 ref=172.9 err=-1.5% $0.13 turns=9 failed=3
+qwen_qwen3.6-27b__raw_guide2__f2_kapton_15mev__r1                  correct     raw=172 um                   ref=172.9 err=-0.5% $0.14 turns=18 failed=5
+qwen_qwen3.6-27b__raw_guide2__f2_kapton_15mev__r2                  correct     raw=170 um                   ref=172.9 err=-1.7% $0.04 turns=4 failed=1
+qwen_qwen3.6-27b__raw_guide2__f2_mylar_15mev__r0                   correct     raw=168 um                   ref=172.1 err=-2.4% $0.04 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f2_mylar_15mev__r1                   correct     raw=169.4 um                 ref=172.1 err=-1.6% $0.05 turns=7 failed=2
+qwen_qwen3.6-27b__raw_guide2__f2_mylar_15mev__r2                   correct     raw=169 um                   ref=172.1 err=-1.8% $0.07 turns=5 failed=1
+qwen_qwen3.6-27b__raw_guide2__f3_al_proton_15mev__r0               correct     raw=8.16 MeV                 ref=8.223 err=-0.8% $0.01 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_al_proton_15mev__r1               correct     raw=8.17 MeV                 ref=8.223 err=-0.6% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_al_proton_15mev__r2               correct     raw=8.15 MeV                 ref=8.223 err=-0.9% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_au_proton_30mev__r0               correct     raw=10.38 MeV                ref=10.33 err=+0.5% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_au_proton_30mev__r1               correct     raw=10.41 MeV                ref=10.33 err=+0.8% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_au_proton_30mev__r2               correct     raw=10.38 MeV                ref=10.33 err=+0.5% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_cesium_iodide_proton_5mev__r0     correct     raw=2.99 MeV                 ref=2.967 err=+0.8% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_cesium_iodide_proton_5mev__r1     correct     raw=3.00 MeV                 ref=2.967 err=+1.1% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_cesium_iodide_proton_5mev__r2     correct     raw=2.99 MeV                 ref=2.967 err=+0.8% $0.02 turns=4 failed=2
+qwen_qwen3.6-27b__raw_guide2__f3_cu_alpha_8mev__r0                 correct     raw=1.52 MeV                 ref=1.523 err=-0.2% $0.09 turns=8 failed=1
+qwen_qwen3.6-27b__raw_guide2__f3_cu_alpha_8mev__r1                 correct     raw=1.52 MeV                 ref=1.523 err=-0.2% $0.02 turns=3 failed=1
+qwen_qwen3.6-27b__raw_guide2__f3_cu_alpha_8mev__r2                 correct     raw=1.52 MeV                 ref=1.523 err=-0.2% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_kapton_alpha_15mev__r0            correct     raw=2.34 MeV                 ref=2.331 err=+0.4% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_kapton_alpha_15mev__r1            correct     raw=2.34 MeV                 ref=2.331 err=+0.4% $0.02 turns=3 failed=1
+qwen_qwen3.6-27b__raw_guide2__f3_kapton_alpha_15mev__r2            correct     raw=2.34 MeV                 ref=2.331 err=+0.4% $0.02 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_mylar_alpha_6mev__r0              correct     raw=3.81 MeV                 ref=3.814 err=-0.1% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_mylar_alpha_6mev__r1              correct     raw=3.81 MeV                 ref=3.814 err=-0.1% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_mylar_alpha_6mev__r2              correct     raw=3.81 MeV                 ref=3.814 err=-0.1% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_polystyrene_proton_15mev__r0      correct     raw=8.01 MeV                 ref=7.962 err=+0.6% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_polystyrene_proton_15mev__r1      correct     raw=8.00 MeV                 ref=7.962 err=+0.5% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f3_polystyrene_proton_15mev__r2      correct     raw=8.01 MeV                 ref=7.962 err=+0.6% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_au_0p08mev__r0                    correct     raw=30.2 %                   ref=30.11 err=+0.3% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_au_0p08mev__r1                    correct     raw=30.3 %                   ref=30.11 err=+0.6% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_au_0p08mev__r2                    correct     raw=30.2 %                   ref=30.11 err=+0.3% $0.03 turns=4 failed=1
+qwen_qwen3.6-27b__raw_guide2__f4_cu_0p08mev__r0                    correct     raw=69.5 %                   ref=69.47 err=+0.0% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_cu_0p08mev__r1                    correct     raw=69.5 %                   ref=69.47 err=+0.0% $0.18 turns=11 failed=2
+qwen_qwen3.6-27b__raw_guide2__f4_cu_0p08mev__r2                    correct     raw=69.5 %                   ref=69.47 err=+0.0% $0.05 turns=6 failed=2
+qwen_qwen3.6-27b__raw_guide2__f4_mo_0p3mev__r0                     correct     raw=50.1 %                   ref=49.93 err=+0.3% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_mo_0p3mev__r1                     correct     raw=50.1%                    ref=49.93 err=+0.3% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_mo_0p3mev__r2                     correct     raw=50.3 %                   ref=49.93 err=+0.7% $0.05 turns=7 failed=2
+qwen_qwen3.6-27b__raw_guide2__f4_si_3mev__r0                       correct     raw=30.1 %                   ref=30.22 err=-0.4% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_si_3mev__r1                       correct     raw=30.1 %                   ref=30.22 err=-0.4% $0.03 turns=6 failed=1
+qwen_qwen3.6-27b__raw_guide2__f4_si_3mev__r2                       correct     raw=30.1 %                   ref=30.22 err=-0.4% $0.04 turns=5 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_silicon_dioxide_1mev__r0          correct     raw=30.0 %                   ref=29.8 err=+0.7% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_silicon_dioxide_1mev__r1          correct     raw=29.9 %                   ref=29.8 err=+0.3% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_silicon_dioxide_1mev__r2          correct     raw=29.8 %                   ref=29.8 err=-0.0% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_sodium_iodide_0p05mev__r0         correct     raw=50.7 %                   ref=50.8 err=-0.2% $0.08 turns=7 failed=4
+qwen_qwen3.6-27b__raw_guide2__f4_sodium_iodide_0p05mev__r1         correct     raw=50.7%                    ref=50.8 err=-0.2% $0.10 turns=9 failed=1
+qwen_qwen3.6-27b__raw_guide2__f4_sodium_iodide_0p05mev__r2         correct     raw=50.8 %                   ref=50.8 err=+0.0% $0.17 turns=9 failed=2
+qwen_qwen3.6-27b__raw_guide2__f4_w_0p08mev__r0                     correct     raw=29.7 %                   ref=29.49 err=+0.7% $0.25 turns=17 failed=2
+qwen_qwen3.6-27b__raw_guide2__f4_w_0p08mev__r1                     correct     raw=29.54 %                  ref=29.49 err=+0.2% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_w_0p08mev__r2                     correct     raw=29.68 %                  ref=29.49 err=+0.6% $0.02 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_water_1mev__r0                    correct     raw=29.9 %                   ref=29.76 err=+0.5% $0.01 turns=3 failed=1
+qwen_qwen3.6-27b__raw_guide2__f4_water_1mev__r1                    correct     raw=29.9 %                   ref=29.76 err=+0.5% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f4_water_1mev__r2                    correct     raw=29.9 %                   ref=29.76 err=+0.5% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f5_b4a_gap__r0                       correct     raw=14.2 MeV                 ref=14.31 err=-0.8% $0.04 turns=7 failed=2
+qwen_qwen3.6-27b__raw_guide2__f5_b4a_gap__r1                       correct     raw=14.2 MeV                 ref=14.31 err=-0.8% $0.07 turns=13 failed=3
+qwen_qwen3.6-27b__raw_guide2__f5_b4a_gap__r2                       correct     raw=14.2 MeV                 ref=14.31 err=-0.8% $0.04 turns=4 failed=1
+qwen_qwen3.6-27b__raw_guide2__f5_testem11_si__r0                   correct     raw=448 keV                  ref=447.3 err=+0.2% $0.17 turns=16 failed=5
+qwen_qwen3.6-27b__raw_guide2__f5_testem11_si__r1                   correct     raw=447 keV                  ref=447.3 err=-0.1% $0.15 turns=29 failed=6
+qwen_qwen3.6-27b__raw_guide2__f5_testem11_si__r2                   correct     raw=448.7 keV                ref=447.3 err=+0.3% $0.04 turns=13 failed=1
+qwen_qwen3.6-27b__raw_guide2__f5_testem2_containment__r0           correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f5_testem2_containment__r1           correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.02 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f5_testem2_containment__r2           correct     raw=94.7 %                   ref=94.74 err=-0.0% $0.04 turns=5 failed=2
+qwen_qwen3.6-27b__raw_guide2__f5_testem3_lar__r0                   correct     raw=213.9 MeV                ref=213.9 err=+0.0% $0.01 turns=2 failed=0
+qwen_qwen3.6-27b__raw_guide2__f5_testem3_lar__r1                   correct     raw=213.8 MeV                ref=213.9 err=-0.0% $0.03 turns=3 failed=0
+qwen_qwen3.6-27b__raw_guide2__f5_testem3_lar__r2                   correct     raw=213.7 MeV                ref=213.9 err=-0.1% $0.02 turns=3 failed=1
+qwen_qwen3.6-27b__raw_guide2__f6_b1_bone__r0                       correct     raw=0.46 MeV                 ref=0.4633 err=-0.7% $0.20 turns=21 failed=5
+qwen_qwen3.6-27b__raw_guide2__f6_b1_bone__r1                       correct     raw=0.470 MeV                ref=0.4633 err=+1.4% $0.11 turns=11 failed=2
+qwen_qwen3.6-27b__raw_guide2__f6_b1_bone__r2                       correct     raw=0.464 MeV                ref=0.4633 err=+0.1% $0.12 turns=16 failed=2
+qwen_qwen3.6-27b__raw_guide2__f6_field_mu__r0                      correct     raw=13.88 cm                 ref=13.88 err=-0.0% $0.44 turns=36 failed=12
+qwen_qwen3.6-27b__raw_guide2__f6_field_mu__r1                      correct     raw=13.882 cm                ref=13.88 err=+0.0% $0.29 turns=21 failed=16
+qwen_qwen3.6-27b__raw_guide2__f6_field_mu__r2                      correct     raw=13.88 cm                 ref=13.88 err=-0.0% $0.24 turns=26 failed=3
+qwen_qwen3.6-27b__raw_guide2__f6_field_p__r0                       correct     raw=17.21 mm                 ref=17.21 err=+0.0% $0.09 turns=14 failed=5
+qwen_qwen3.6-27b__raw_guide2__f6_field_p__r1                       no_answer   raw=None                     ref=17.21 err=- $0.83 turns=50 failed=13
+qwen_qwen3.6-27b__raw_guide2__f6_field_p__r2                       no_answer   raw=None                     ref=17.21 err=- $0.82 turns=50 failed=4
+wrote exp12_template\graded_e.json 210 runs

@@ -1,0 +1,3035 @@
+[
+ {
+  "local": "moller/geometry/beampipe/downstream/beampipeDSMother.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/beampipe/downstream/beampipeDSMother.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/beampipe/downstream/beampipeDSMother.gdml",
+  "bytes": 20691,
+  "sha256": "514170dcaf85e9f0b673d24cb9282665f3001cdce1badc8a147a5b85e30c7b20"
+ },
+ {
+  "local": "moller/geometry/beampipe/premoller/beampipeRaster.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/beampipe/premoller/beampipeRaster.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/beampipe/premoller/beampipeRaster.gdml",
+  "bytes": 1285,
+  "sha256": "e81b003acaa42e6d39f060e296433fba88cec3b9e71544e8678b7592090d2160"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R1-BF-Quartz.gdml",
+  "bytes": 1272,
+  "sha256": "1ea9e0796d099c4c24fc22fea44a788599eb55e07220539fb03fbea0ee542e2b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R2-BF-Quartz.gdml",
+  "bytes": 992,
+  "sha256": "c2631dcfd12aa579e67b0eead6e845452c4b53b645834adfc145853c65526b72"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R3-BF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "934f275fcad4abeffe34f288ea5e2e0ac00642238afecf44b59dd775674ccf6b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R4-BF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "57f0191fae65df3cc7cb6ada27b201302bb329f7e4769a0b0e59aefe2b4b1abe"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R5-BF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "904a47b616a0e9ace5808c721588276d408c4a146411da3f4e3d70812931eaf8"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R5-BF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "72401642e008a11c0ec4eb1d803aa6a18d4b2d929c9b9cf4d8bc7b944df1a3a1"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R5-FF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "0b581fc527cff81fe3f972afdd78027be4785d2187558637204441b602873ee4"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg10_R6-BF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "556803f547867fe68d8ea165340efa6fb17f7fd69b7040790922822aefec8cc9"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R1-BF-Quartz.gdml",
+  "bytes": 1281,
+  "sha256": "f688312a601c370f43df492fec4e17869a6e5c01316f983716cc23d9b74db9f4"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R2-BF-Quartz.gdml",
+  "bytes": 992,
+  "sha256": "f8791afdff9aaac98d2a44e70d493794a7575467b96cd0e036d1cba78bcfbb14"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R3-BF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "e9382aa1984ff53005919f35aaaa4cc1c34e8baf4e502c26348e0125677b1e1a"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R4-BF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "38913e2a3fafd262160b518d350a25c56d6e5125eaad24577774dcd5b6f7cf67"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R5-BF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "8d029509816badad5ad98c05c0ff21ed9d4ce446e2ea10822c7105be5ab74863"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R5-BF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "3b2b09af64d7f9b23c32b77002ac7c6225e1c799f307b23b6718a9361381e255"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R5-FF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "9ab035223f0a47c47dd69a71a5de1e703c105180d1f2252888b4c3127c30f800"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg11_R6-BF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "52f950452d5b0a1a9f8d32249ef026d08f074e706db8a73faf6068023b0a5bce"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R1-BF-Quartz.gdml",
+  "bytes": 1272,
+  "sha256": "710c18b61112ffbdd36161c29851ca71554fe455f44e66f8a0b5cda48b609a22"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R2-BF-Quartz.gdml",
+  "bytes": 992,
+  "sha256": "804a6521c7b70e3fa19466dda7b156ae2420baceae9489fccb215a466ba3dd6c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R3-BF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "86c41b48b5cbbbf66fff7d9882a9cc0c3b1aa4cd3c2925de6b55cab9fc94bf5d"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R4-BF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "3ba23be316ea5639a95c4632bd44bded56631a271e36f4eeef8b5b87ce97f0b3"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R5-BF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "6ace06722c6dd4d3777673c46bb93fb10a1201b5cc7397cf232e4d0cc8405ab9"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R5-BF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "5277a5950c3d70bb490f9d311d221e32f6ce46a031d49ef51e3aaafa4a86683a"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R5-FF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "48534ef9de4390a69da9e9f0be025505e43f9aead1b538d1e5cc4da69d6abe1e"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg12_R6-BF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "b09a8d45c6f8ff2f4f642bfad4ed4f809ac4561ca20d40f30c18b4654a04ff2a"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R1-BF-Quartz.gdml",
+  "bytes": 1272,
+  "sha256": "5246b628f2614af4b9e67496fc16348e3a4fc809d341d823ed56e1ad0bdf7bef"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R2-BF-Quartz.gdml",
+  "bytes": 992,
+  "sha256": "910e1a24a76985f8b42025deaa945873e416c635d8d3dedec5965c458d346fdf"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R3-BF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "353ad3cbcdcf79c6a5e276ba455d2b70789e7fea809b34bc1b443c61442f398b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R4-BF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "dc7c2f256038afccd7c6dc31be6da3d95d46683c18bebec5a5729cb283e5ee3b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R5-BF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "d587720be8715bd6a25856976e604b85aabcc5d0718422b7ab5593af2eaa2ecd"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R5-BF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "1e544de52f00917f0fe29604a5823b5be45041818e13c3b687f79243e898aaf0"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R5-FF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "48c8fc751fec6bd22e6b40aa3bc74dfb09f27ab030743947ddb09a085ac410f7"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg13_R6-BF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "87b2920c1e7e4ee1687bbf652509b914f362adc94f6cf2ec90dbe48b7712a12a"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R1-BF-Quartz.gdml",
+  "bytes": 1272,
+  "sha256": "39edf9f072c1934ecbb94e9ee4b59903e28da43bd5c8c5e2a05bcdd33c02be48"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R2-BF-Quartz.gdml",
+  "bytes": 1001,
+  "sha256": "261f5afc63528eb2d62693c10785fde78fa88894298d1cea071e2683007b2942"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R3-BF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "f94dd04c8edcb9a87eda9b7e76074dd762407cec935b430d8f7e705ffe898588"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R4-BF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "cdb84cb7968e2724e88243de1e5fec6685b78b93eb958c30e0e44b45da46b4c1"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R5-BF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "a9d96298d3beec7bb44d79b3c4f75391e0604bab25e2924c5f542fd76475d2b1"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R5-BF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "2b503a7726645184a95c7b2db2b2a1f67fd0211b7f7665f15a5d6937a890e652"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R5-FF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "63ee4536343c63b430949f2358ab7f1d6d54bbe9fd927f83d1e904e15f737940"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg14_R6-BF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "692162f685b8d212e11c6836177b3ffb65afbbf20f37be77117b5fd3b3da6da5"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R1-BF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "680e0dd9d564cef4b3768d4caec3ca60b248ca71afc9a8935886391e89582b81"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R2-BF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "40436a8cacbeb4371de3f6691b7986b15e2e5373ff5ed98dc023843ee0c7ddf2"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R3-BF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "edaf3ea4bafaaca3bcafe38fd146971c1889ff7755af2898e61fdd868777ef95"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R4-BF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "2db96d06cda3bd531d436e50aaca1b1d1712b380e238ba3820e2fad754eb6a08"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R5-BF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "3e43c157786fbdfa6a893f3e8bfec17f2a8d7b0e9da6c09bfd1c0d12af5b44a7"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R5-BF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "314baf4d95f406e08c7e5ecfa0518c4e06b23af6d2c6674c1aafc4d7563e1bb3"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R5-FF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "21ff9a5a1cff6375956bfe6b28962484771bce5a0ffd9792499d357edb60fe76"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg1_R6-BF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "0a9bed224077a678639fb374cce46bc7f30c79a24e73e01f1d6bd5bdb829c420"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R1-BF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "b5dbb8986fcc3464bdc45453f8c66ab317b069b72247e7204bd7ee83150bb65b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R2-BF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "cc96a3e66ca2c9c33e458757cd3938aae58a9e85983a144973bfdee5df4dd339"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R3-BF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "b5f1cb329bf60a556f8a7a5a793f6bbc81c382afa41819dc1b6d5a146f0573c3"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R4-BF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "9ea4f5928e5cfeaf887afc3361d07a6de019447a8d0ca28d1e1129b32ad13767"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R5-BF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "7994f76844b15cea78bff99bc9ac28abec00ea0035193f52d7b04d629dd811f1"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R5-BF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "5cd02fdd78b2fc5da5f43d96a9c865e11f0d179293486f8a261dd20abfcbaa9c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R5-FF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "8d0b4b5a7a45f54f5a6a7824233d1422235f6b10c9e980b317a87168b2f74a5c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg2_R6-BF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "2fd00418ec9d22d52cebf10b965ad8ff25e4a642938d282a771bb194dabe5df0"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R1-BF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "0ddb2415311fc77bea48a75a7c305083373669781aa1bae01b92764a4fda38b4"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R2-BF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "25336e9d899f126f67e48dfbee13e7e8d92ceb459ab93d51c9e99c2b2fec9ddc"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R3-BF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "fbe37ec95d85aee1b06be81c00b9ead845dd1c43755b1a5a7a0d1376a47170cb"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R4-BF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "a684c729076a7d19bce044f359c2f05a5a0d4e44d6eb310d2fae84f508e4e397"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R5-BF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "4e945c47b4bad41e9cdb1a94ee752c734f96e08182c71dac4bc1f7facc970803"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R5-BF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "2ae2a23bce52a145852258303b730b74330c4b0e910bdbba6450c3c80c2cd444"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R5-FF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "0bc649b52e49395b48f98ce1caac547d068eab635fce473e0b557ce9566e880f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg3_R6-BF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "675bd36a00cf0ef332f8981c6b9ddbab4060dc6d1414be8ca80e5caadce7d8ee"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R1-BF-Quartz.gdml",
+  "bytes": 1264,
+  "sha256": "3065e810f69ef1faa54f9d379271c25add4e6522a040f5eae6d8c8b50c5b990c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R2-BF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "b41a381579ded825b5d4887451f53711116918030cca48ae02307d5f07f81505"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R3-BF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "1f9cb4846c9e350503a02b36d0daa763f1f1d28e4359aac75948b313d51f8c78"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R4-BF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "be7ee05cb5c8d6abb6c6312a7251e9a4bf5ecf1f8a7c38bd15397d872edaa6dd"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R5-BF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "bb84d402748b9ca9c1e769a452ecb35b42366b33c5bd7e46b4b8c42fdb5ae8d0"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R5-BF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "70ca01f753682a1debd9f7695601610dcb31b25758546d6486e7fab53a547a19"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R5-FF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "53a896cd979b60834d2449db827bf826529b173675faded1c8136807f05887fb"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg4_R6-BF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "04221597834c3d6fd10c7ff4caa7e9cf884875f38766f698ae3a8c13f4d3aa7c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R1-BF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "80ef2e80f2b37801b711f8286ed22d49598d14b1f7b25214da1569119b4d5f76"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R2-BF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "0817238bff1d5fa0d4977ce62a70999bd631969912012aa40faa91fef8c37e41"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R3-BF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "deb64cf669872abafc70f1c54eee0a8c0941545ff508f0f1455f668c0dcf45ce"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R4-BF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "2afb3bfd5d010d83e84ea458a1dc69bf5af5d243705e52aeb872ec637fc56b5c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R5-BF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "43a6608ab28afc4eeb2a92d3414ad4680c1a4a9a10582f1b3fabb4744def625c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R5-BF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "0687740de12360d69ea8af41f0b3a313cbb11b13391decb2a5c7de7b1e0c2906"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R5-FF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "3abba53125f93d470cbd822db84a9fc11e8fba5db384e70b7e8228ff33eea5a1"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg5_R6-BF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "ac9f8e42bceb71fd8a1b19d9621ce6ed5df17cfacc8527871563774315373747"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R1-BF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "e1955954e84530139b339906a0f783c9e1ee68f5d7692cdf4bfa0f96e734e5c4"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R2-BF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "6e01e95a06a5124073fa340383125186648c59a8bed2b0e9f427e7fc3adfdc2d"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R3-BF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "b4667aec6f9111cef296f64cc1654c230a52bdf6164d6a222139d0beb3391c16"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R4-BF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "20700a4e9569df9db5023c0478977474d5b99759a49ec6eea22e6665673a3a9d"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R5-BF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "fc684a09746682665dd32f7ee8a1e960c3b55b2bfd06b15627597aeb71e4de6c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R5-BF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "944eed0dfe33d78e11c4e53fc58da591b3442a0f37d53caf9328646901d4db78"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R5-FF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "4671e0533082091ed90a856f426d58b0757eaa033826cd51004b2d14d3cf35ea"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg6_R6-BF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "22f12628b5abf4b461e316c39408c9570b97a6e15ac3ba60f71986c1a6eb19e1"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R1-BF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "c8c09abdd8b4f5d6cae7db5478ab9af3134ee66cd42289cd9c44ea32ed8340f6"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R2-BF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "1739121835fd943e9ea255014b11842eaf05c12283078986aa4e5d680f0e6d4f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R3-BF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "ff59371575a02359dc5c1e828de25934ca716847bbc247bc06fc1f81175ef4d8"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R4-BF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "11da23d0e162ac1fe8bdc750d93de66ed568ef98c5b4d604d2012c5298a62dec"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R5-BF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "ca6eb411ce18541e4f87402a5016f01afb530f3e72bb333095369426e5e3d9e3"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R5-BF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "4df270bcf74eaa489daaa1c4c958f7d701edc97466c1301eb3c2eaad3c10dabb"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R5-FF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "1328e7e3a7591bca33db66b2b2ab66d9215b2d0dccdd1b97e81e6058598b2ea8"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg7_R6-BF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "a2a51244e1737c812e9e7c990af7d5b709b563517e4ec62c7d6e68bc31866a81"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R1-BF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "87066d16a4008f99f8cf72aaac2f5304280f954b674ef658e7f87968f0e5d869"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R2-BF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "6680798115882cfc652861a88ffacb299735b36e76146a24ce851aae5c1e054b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R3-BF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "9003d8a28b1940133badf9ae772f04f4bd2267e2a353abbf10252ab859517c77"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R4-BF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "f075f9d3cb53df89146118975e5ca773e80295b8247ab5e7af32e522ba806e2c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R5-BF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "24d1f68395046204a893e84231d647eeeb36d60f352e7557b162bfd7e9ba0c1e"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R5-BF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "a160d0bd904ed21a98b81fb21e7b5b8497df525423e21fd9dbcc8fe478b2b53f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R5-FF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "93d36007305bd5a3e45487a6cf87525b3591fb95ee234eca2f2d6479e7b12b64"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg8_R6-BF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "d1c780c8658a5eb0645f24830f1425d74d90460e6ce4b9e877006237f3afc6cc"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R1-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R1-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R1-BF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "ace38f683d03508bf2ca60e809d3d43ab61c250ebf1f26d9c9807d428be0a859"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R2-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R2-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R2-BF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "1b34960723d6388d16bd22108363aa7476fa31665c76805c02bd0bd65d61a9f6"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R3-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R3-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R3-BF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "ceb8980ff430e3e362ecd84d76e0141e71923cc285331115b2ff52727ea1f68f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R4-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R4-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R4-BF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "3edee72b02adf97c834879a7bfe30e5681f38e5475bfbe51271bfd1750fe6d0d"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R5-BF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R5-BF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R5-BF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "e8c218f91d9c7b3e84e2c9d090cd05d65859ac5caef558d0f18c6605912c3127"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R5-BF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R5-BF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R5-BF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "6557240316a306d197add100911acced9cee8e400619a81dbcd4fdb7e5fc7fec"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R5-FF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R5-FF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R5-FF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "081639c5e50497de8668fd0d7ef679aabf08c428adcf3c4f8e107ca2a68e150f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R6-BF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R6-BF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/BFSeg9_R6-BF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "b7160ddfec87192e8f64bedf697ce2cae0e3fe7e8b3c79cde11e74d3aceb4290"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/DetectorArray.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/DetectorArray.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/DetectorArray.gdml",
+  "bytes": 67322,
+  "sha256": "ae79fcc70cdaadaf56e0578f6af17a7935c61b69afd4f081d73ac8b27d7414c5"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R1-FF-Quartz.gdml",
+  "bytes": 1272,
+  "sha256": "8629abf52c3ff54f33e283c29eda268c59c2f9aedfe2e3a4b80543a447a4f41b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R2-FF-Quartz.gdml",
+  "bytes": 992,
+  "sha256": "98e9fd51dd093cde60c41669cf40fad010e2998f04a1c5c4d69197f426136efb"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R3-FF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "075b84c0be424af2d1927c57dfe97a9708bad189108a9edac5df4851d04bd76f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R4-FF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "2c6ed93a18aa757c43bed8a81a45ccbd3e337aa1259152ace4724d8345bde97f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R5-BF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "6932dd4ff9741d78897e82e4064d66d33f03675edd47c804bf56cd95314bd7a0"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R5-FF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "2a6fe65e8cb863fa2fa99d29b42f396e394f6dad737580eec9793e7f64022a2c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R5-FF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "5ce8eb8152d8bcdf6e1c3b2a7e7b570f571786dbcfc24d2747ef0b38af8e368a"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg10_R6-FF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "4fbea28f79e80955368a588ecfa942ca302cc6164d00e52be1ec8878daa7c640"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R1-FF-Quartz.gdml",
+  "bytes": 1272,
+  "sha256": "bf661dd8c48fa7515823dea1192475adc3db7aa3ac7b9bbed7019cddf8329bc9"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R2-FF-Quartz.gdml",
+  "bytes": 992,
+  "sha256": "4a17aadde2ff702806f437f0f9b6a90e252e8788ae8b2ebc66494d2ef8485195"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R3-FF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "51f68b96ef3a9128f568b4d7eca37073e27cc9eb113bf3d61969dc76acd3bef8"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R4-FF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "35eca07ab89d5de0a0e839a935ed134044cf8c8f6fa7d08b7e0578530af17c0d"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R5-BF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "80181904858596e68a0dcfefe5e880802acb77f98c12dfd782bdd42184af7842"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R5-FF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "84dcb46abc936fafd800031eac2f0f0b22813272d1eb8a230087028613125600"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R5-FF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "57d0ffd921bf53a78d5a67fb7997a8f1cdb01fe72323a4b0921c751177149a09"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg11_R6-FF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "f21cbe749f81a17a150df18684b7f6b77b3a33a474778f0fb6e700420829b459"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R1-FF-Quartz.gdml",
+  "bytes": 1275,
+  "sha256": "7a74cb50b098425427259465f057f38785674654c73371bb8593b6f9676a77d2"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R2-FF-Quartz.gdml",
+  "bytes": 992,
+  "sha256": "b2ce61d4ff0d07557344af01c63ef578cdbdc508c5b510b3d9ba63c00eec05fd"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R3-FF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "06974051a2d2fbef4181327fdb330959b3f41799a879eec12581132ec7a6898c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R4-FF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "7632b1812b9ab0eaffc7c65a1237c9f61063eff468bdf05b31d7822f0644bd8d"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R5-BF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "1f8e325298f4795d20e47efcce3743fa88b381206cb4285e169e0af50a725dac"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R5-FF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "097fd33fef019ce3a82a8730bc579aa89f1178e06f0ae197983cc58bb79fde0b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R5-FF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "54193dfe2f61b77e2d68900a1512a23b9b8545903ed6bf85a9b01149c5382dc9"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg12_R6-FF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "4e9b96056fbcb716dce20da2b9a6a5a4b3438d111abfe310655201e17703e827"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R1-FF-Quartz.gdml",
+  "bytes": 1272,
+  "sha256": "5d2aff6e85bd9cfbfb49db04b8a9895953e5982cb9ff66e47f78ef277c2f2334"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R2-FF-Quartz.gdml",
+  "bytes": 992,
+  "sha256": "3ccfe3926649d818ee33166e0b6ea081d059a117d6876df683a4e8623dda22a1"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R3-FF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "b539ded711223989cecfb42655f4f1e24d290509ba4c7c1194e594fd213c70bb"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R4-FF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "5baade3f94cdd8769f33acfff672a569d7c75cf7923192c1bcbc53c876af2b3d"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R5-BF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "bafed141f51b54502049d28abc08feffd7b63381c4ae1dd883ddeede37da654f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R5-FF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "25c855f24453ddd5c256abb78e53ec743fd7e7df347ded037c6fd6efea7129e0"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R5-FF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "fdc33d5f001b1bad3bd145524826c066e8307091f53518631a6864d05e61855a"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg13_R6-FF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "e4c915557b70b1dc3a9dbb54eb9722ac2e4ec7751d20d4cc03b067f8623c30d8"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R1-FF-Quartz.gdml",
+  "bytes": 1272,
+  "sha256": "b50fba9b980a1fd83b3f6cae5b67ade5983af5b1a8a67cc75f966b5e15080fbe"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R2-FF-Quartz.gdml",
+  "bytes": 992,
+  "sha256": "fc31a95460a5c0141985e9b31d70c3016ad9c456e8676c8d07a508364b8ceb89"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R3-FF-Quartz.gdml",
+  "bytes": 976,
+  "sha256": "ead606939295100c7723714ae25c2ebccc26c632f77a26486cc589dc8f2f1890"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R4-FF-Quartz.gdml",
+  "bytes": 1000,
+  "sha256": "c6f3e24a61bbd1360c52bbf47d6a96e5e7cd286fe20c2a884299db022b0e7872"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R5-BF-Quartz_C.gdml",
+  "bytes": 985,
+  "sha256": "ae010d157822c1d4790ad89d75bcd18c95575a9027b3ceec8d91d5debba5dce8"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R5-FF-Quartz_L.gdml",
+  "bytes": 985,
+  "sha256": "d10432e99e7f9c12b6e47d3e1f23580b83f7f11273d396b2b5c7f835a2c7bd85"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R5-FF-Quartz_R.gdml",
+  "bytes": 985,
+  "sha256": "5c42b49fbe87c5c7acaa635efa45fa97ad2b83458dbee168bb3b8be28bda6e41"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg14_R6-FF-Quartz.gdml",
+  "bytes": 984,
+  "sha256": "95c95cc9ce48d82271a0b8bea544f1518a0781772b13daaa53a51046eb50b43c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R1-FF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "eb45e568490c2d1feaac523ddb431d83dba237145fac42415b48635cf196d212"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R2-FF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "f2e1996a622c301e1b3548ad6b1092ac1235712f09392a815087d1371e949ece"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R3-FF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "da5e00665796019a20e4a54eaffd30ab57945e7f8815415b2471c33f1bd65fec"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R4-FF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "db154f31369065997908909b639a64bd86f32e580dfa55307c2acd03f749b642"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R5-BF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "3f91f56b4f62f695bbf9861e704133c030765722c79f96b684bfbf6b139f762f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R5-FF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "15530be50ace2f7787a1e827f55e1da278cc214c651f8f493574e6d025cb05fa"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R5-FF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "fa5a32e0bc174d6f0532ac5a0bf24f71d3f7ca2e0178904f662809780142ddec"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg1_R6-FF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "d66db12ea0c95e9c463ed8c6693e344f0895240a9c611748f4c5411ac3c3870c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R1-FF-Quartz.gdml",
+  "bytes": 1268,
+  "sha256": "325d39ea504ee20254725e7065c0236cbcdb339b2a5573d8fff7a95678d0ebae"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R2-FF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "b8b46b481cede06679ae6c50e388ed5854ed85f4083564d817e90b7fd0c2dffb"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R3-FF-Quartz.gdml",
+  "bytes": 975,
+  "sha256": "ef33b3913e1b40530337968a3b3997c1cabfe33f933ace26ef38957823c1fc6d"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R4-FF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "0318e55fe6709d7ae139c936b44a239244cb2467c06a3190adfe594e8a027fe2"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R5-BF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "3d0c5418b9aca784ab2300c013ecce7e43671ac67e17583ec47dfa2f9b992e35"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R5-FF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "2e8f1e8b9b6b3afde39d4079e9999f1a5488989b9a4f8d33fab679d6e76bb42b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R5-FF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "2dcd6e9fce6cca2908708f7f9818e48a2e788217a51e28a256595d1d0d4ff0e9"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg2_R6-FF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "fe7d08658f6c3d578c9735091d87799c74b1ba2b339a6c22187e553f468a40da"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R1-FF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "324454ee124124dd7493e6a5c5542e3f8d224fec6a43ec1b351b6f7b9732d95d"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R2-FF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "9322ab6c1f97b599d22fa0fbae6a3d15ea5642641259e49d6289cc1c8d7a6ad0"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R3-FF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "6414be1f1c6de6b3e465b7244d16bf8c2195332a328398c807b1e56901c0dfe7"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R4-FF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "b6c577b06eaf4c58b0772512d1b0a779cd9bf9e928ca2fe3bc5ac95daf164f1c"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R5-BF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "5edef0a05f45a6d90576b93f24f881b3c6e100bfb0e88e7a311c4a7cb1cb9ec3"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R5-FF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "f5030ef6fa9a7ddb19c4cf6333ca752c31831ba0faa5a3e740fcac6c9a480211"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R5-FF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "be966bd5d48c63f0c6c92fa393db12ab7502c672cb01c5fa9c486e7d37582601"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg3_R6-FF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "cf68798d2ff8dcf6d3416704fac122f813ff194bf9c6fb3234e9a59dc1f8a81f"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R1-FF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "a05e688b7c7137d255226c72e246ce5b2620e426b28a43d25650ace621e44c55"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R2-FF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "8ef5244a17013cbf8e9af76404b274c7d5dfb23f721d44dd8f7496251469c3be"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R3-FF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "43756ea1048c2065700965c1157fbc0e663ae13af9c70abc380d41a8f7a3ee0e"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R4-FF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "c84856e1cc447caa300d20257608bbdaa14c79b2194cbed06e9b9933db522234"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R5-BF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "fec7c6506796af12f91e74b95b38221be16af5a32142ae370fbff65c4c5ee93e"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R5-FF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "f99b7cce2da8f6cab759f5cdc2312938bfb70c1639d565d9500b57cb533502cf"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R5-FF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "b36f08d50ea1846a34bca6558c9b13896272e04dafe2078f8d255276526441fa"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg4_R6-FF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "b0c95fb38c5fc3f3aea572e391194618494a59071a7fa7bf050887a86022d3ae"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R1-FF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "57cf705f3ec2c9c8e43969a86809d15119aeb1353663e5075d24b6d8107c0832"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R2-FF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "7abe7f1adbec0c7870b432e06259ba9c5f79f6b7277330db5535bf96e97909fb"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R3-FF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "54d958a7b3c4e3f2dd0f09f636d6cdb550f3d6b9225da8ab74b6fa7bf5b043a4"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R4-FF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "256363e891406e240e27570ddb83f067cadb9e86c67542f10076219520163c22"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R5-BF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "1bd96133b8cfefac6ff4c16781ae5880c3fe3f9e546c685908e3dd5504be5d61"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R5-FF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "4f8f722aec7731c9af8eb7bf8c3bb2d100a0b2244b637475a95884303bfff365"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R5-FF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "c3eb620878cfd53d833dba20e87278b84b999def7b51d2752606f42295080489"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg5_R6-FF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "9970d33553be97ba42d455378cca1363ab9ecb8a4436aaba6b01f27c840c3b22"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R1-FF-Quartz.gdml",
+  "bytes": 1261,
+  "sha256": "35fa1f68d4a072c4cef5d00e69115e1cd459c0973dae0a81df4553c4b701e650"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R2-FF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "d34d7df286274c84e26d357f5d49f8336921339e57f92243515bb4d1e924ccf2"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R3-FF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "39aad74f6f262bdab9ededa87f8ea3c7fe344be834e385e603fe796805109758"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R4-FF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "4c0d247a2ffd7dc929962099cc6d0d4ee057afa5a291f3dbef26026046a7a5d9"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R5-BF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "a284bb6e08292cb6b38142b3dba98fd065411cc03d80e8e223f79f0f5e98ba85"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R5-FF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "bc8837efc816f03065a73398e2ab544dd6cdd06e870aeb166da03dfaa98a0e31"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R5-FF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "47500c49fb1073f0636a32731d132802da5e71303376e11989505812d7071aea"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg6_R6-FF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "438850d45bcbb6c9bd6af22d236fba76cf4ec6d614a39f6c4c8cbde8c14c6270"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R1-FF-Quartz.gdml",
+  "bytes": 1270,
+  "sha256": "3f4b10dd3e1dc0a24a792b7a42c5c6d21d4f29df02da647f4b1d177d6a870951"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R2-FF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "9287d13a1dbe1bab236d25ca48edcc5017114e168575dc64c8282cb9022df9f2"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R3-FF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "45caa91c39bf0883267d315ecf6dc1b4f0a77dae838df056d19eee1fcb2e7f50"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R4-FF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "9690d775ead8c447332fa99cfce0cf542ce7c14d9dfe2a360515e6f42df1fb57"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R5-BF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "e4b9f63f8b5158ceaf5227e3177c6b29858fd7e337638c22bd31701bf87c146e"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R5-FF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "69dfc3e2b36d92c5f3b56de50df6e8df87fef13c8138289e36582ad785a58451"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R5-FF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "718900b6994667c346a1118c0b5f162852382edf089509bbfe5eb7c28a0decd8"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg7_R6-FF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "226afeb208854a0a7c0c9c9aa78d3c96b4b5383f0ef685083fbbfc98923ff8ca"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R1-FF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "49f04f9732e0c7f1ec9cd89a26fd6019b2d633fddaa9472718d8792dcf51e671"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R2-FF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "3e8ba37c91f3e20646289bb7d14384040b32b271b544075b43692d9597a4b434"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R3-FF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "c97c4fba76eb80aa94122566c29d32b526a0da60a0477150036015e74a1a6a46"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R4-FF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "229fe4906cd79b1883dd4a935f09d319f0eb64e163b8e6f8939f895025f2f301"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R5-BF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "970365ff298fc06e0e76834c9c0239c58c565edf0c27d6674b8195d69886517b"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R5-FF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "f0d752511b0ff7986404afb9bd99de5c724c81472d6bc8f5ff1a7a5414e2ace2"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R5-FF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "42cebeb71151ebbb168b7c07e83e980730486dba564777ca908fe6afa35a9c46"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg8_R6-FF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "44aab96459796294db9d7f22d4c3e742ec9a70eb6f42ce2f544417bc6fb30f83"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R1-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R1-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R1-FF-Quartz.gdml",
+  "bytes": 1267,
+  "sha256": "b9ebb1dc1736fd64f9295519d586ceee913926c6ccd4fb8afb67a1a289ea422a"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R2-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R2-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R2-FF-Quartz.gdml",
+  "bytes": 988,
+  "sha256": "7b18f7c2d9ce4be1b2486728759c908ad9bebe9264172f8ba860f422ff95f9ac"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R3-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R3-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R3-FF-Quartz.gdml",
+  "bytes": 972,
+  "sha256": "c5fc13d68a5ca02f3aa479c645c4e62425598bf28050a686f03263b97ac1b93e"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R4-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R4-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R4-FF-Quartz.gdml",
+  "bytes": 996,
+  "sha256": "1c7e49622ce656d3d5cd4107875c241d6bc0b08e57424886dd8ba03dfc58a058"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R5-BF-Quartz_C.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R5-BF-Quartz_C.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R5-BF-Quartz_C.gdml",
+  "bytes": 981,
+  "sha256": "7f670f132d21057d69018cda42f3796fe100b3a6be8b9007497b3305bddc96c1"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R5-FF-Quartz_L.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R5-FF-Quartz_L.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R5-FF-Quartz_L.gdml",
+  "bytes": 981,
+  "sha256": "0c705476c0325fd9cea15ff19bef4e508c03e120b60443d353b2d84aed5d6daa"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R5-FF-Quartz_R.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R5-FF-Quartz_R.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R5-FF-Quartz_R.gdml",
+  "bytes": 981,
+  "sha256": "2f88d29f00b3898f021bf8b6d0545fee034bc8c8366fe75b8664ec7d4906169e"
+ },
+ {
+  "local": "moller/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R6-FF-Quartz.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R6-FF-Quartz.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/ThinQuartz/DetectorArray/FFSeg9_R6-FF-Quartz.gdml",
+  "bytes": 980,
+  "sha256": "9178e102473a4781de6dd3e130319cb22167d4fd82d7f945366ace1ddd385849"
+ },
+ {
+  "local": "moller/geometry/detector/detector.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/detector.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/detector.gdml",
+  "bytes": 945082,
+  "sha256": "4f2cb67d032b761eaa3e9a06e7dcfc5917b99e2f15aee80dfd9e615a41e92d4e"
+ },
+ {
+  "local": "moller/geometry/detector/materialsNew.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/materialsNew.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/materialsNew.xml",
+  "bytes": 1638,
+  "sha256": "9b91c5fc3af74fd093ad7efa164d8b73ca507e750cc864bf58b5725cdd940c5b"
+ },
+ {
+  "local": "moller/geometry/detector/matrices.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/matrices.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/matrices.xml",
+  "bytes": 192981,
+  "sha256": "3d4fb0e49ae4bde82607a0d2afa3be31e5761ba22196923c4288d335326d1684"
+ },
+ {
+  "local": "moller/geometry/detector/solids.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/detector/solids.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/detector/solids.xml",
+  "bytes": 1072213,
+  "sha256": "856eb8a7acdee22700b1fa5a79b6049a1696ff75aa69fd8c47a54cd525e73529"
+ },
+ {
+  "local": "moller/geometry/donut/donutConcreteLead.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/donut/donutConcreteLead.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/donut/donutConcreteLead.gdml",
+  "bytes": 49062,
+  "sha256": "ccd2a7d86284f565ddf2db9484dccf0ca69b6df107b69950726ddf3c740c0853"
+ },
+ {
+  "local": "moller/geometry/electronics/subPSbunker.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/electronics/subPSbunker.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/electronics/subPSbunker.gdml",
+  "bytes": 6672,
+  "sha256": "9e80901911411f42ff53444e68dabbcaf51ac4123d585ad9e9e59d72ad1da0a2"
+ },
+ {
+  "local": "moller/geometry/electronics/subSBSbunker.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/electronics/subSBSbunker.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/electronics/subSBSbunker.gdml",
+  "bytes": 4846,
+  "sha256": "e2593859a08719ed307af9068b5d8cbce4c637da117baaa9a9d33ed67f343e62"
+ },
+ {
+  "local": "moller/geometry/hall/hallDaughter_acceptanceDefinition.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hall/hallDaughter_acceptanceDefinition.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hall/hallDaughter_acceptanceDefinition.gdml",
+  "bytes": 11754,
+  "sha256": "26ce326e6bbbd3e1881b3349a1ce7d9b418ff7a064c4ff848382359c54db588b"
+ },
+ {
+  "local": "moller/geometry/hall/hallDaughter_dump.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hall/hallDaughter_dump.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hall/hallDaughter_dump.gdml",
+  "bytes": 33884,
+  "sha256": "4a7058bb347e2f83d14e4765100ec2044c3585053554636a8ada4ff5be79730e"
+ },
+ {
+  "local": "moller/geometry/hall/hallDaughter_merged.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hall/hallDaughter_merged.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hall/hallDaughter_merged.gdml",
+  "bytes": 11809,
+  "sha256": "a0a95cb9eecef5f092129ee4b6464d9e48802f1562e607723280cf85ef2c8073"
+ },
+ {
+  "local": "moller/geometry/hall/hallDaughter_noShlds.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hall/hallDaughter_noShlds.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hall/hallDaughter_noShlds.gdml",
+  "bytes": 11754,
+  "sha256": "26ce326e6bbbd3e1881b3349a1ce7d9b418ff7a064c4ff848382359c54db588b"
+ },
+ {
+  "local": "moller/geometry/hall/subDumpDiffuser.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hall/subDumpDiffuser.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hall/subDumpDiffuser.gdml",
+  "bytes": 6223,
+  "sha256": "25136edd427192f72ddf00d260cd13bf5072701b1d821584520b3d843c4d6413"
+ },
+ {
+  "local": "moller/geometry/huts/lefthut.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/huts/lefthut.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/huts/lefthut.gdml",
+  "bytes": 4159,
+  "sha256": "622b0f47417a9d500d41f1219d4d798b7ae360cd583201ad7fe61f9391b142a9"
+ },
+ {
+  "local": "moller/geometry/huts/righthut.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/huts/righthut.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/huts/righthut.gdml",
+  "bytes": 4176,
+  "sha256": "4e67bb87aeab7fd56d34bce4a6dccbf82f20d0ca36347eddd6859d94bfb398d9"
+ },
+ {
+  "local": "moller/geometry/hybrid/hybridDaughter.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hybrid/hybridDaughter.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hybrid/hybridDaughter.gdml",
+  "bytes": 48900,
+  "sha256": "9a3aeba3467c83e9212524492c7018e7f883bd76d63edd6a0fab7d120ea099d5"
+ },
+ {
+  "local": "moller/geometry/hybrid/hybridDaughter_acceptanceDefinition.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hybrid/hybridDaughter_acceptanceDefinition.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hybrid/hybridDaughter_acceptanceDefinition.gdml",
+  "bytes": 95494,
+  "sha256": "67d2a2870bca37c3f46c7a6d0c2ffc240c0ae9f1001ae7f5228b241577222ef9"
+ },
+ {
+  "local": "moller/geometry/hybrid/hybridDaughter_acceptanceDefinition_includeCol4.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hybrid/hybridDaughter_acceptanceDefinition_includeCol4.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hybrid/hybridDaughter_acceptanceDefinition_includeCol4.gdml",
+  "bytes": 96139,
+  "sha256": "c0311ea86c4571329e9de962fbe6a4fe943b5561faa99a16bbd16437cf8c00f7"
+ },
+ {
+  "local": "moller/geometry/hybrid/hybridDaughter_merged.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hybrid/hybridDaughter_merged.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hybrid/hybridDaughter_merged.gdml",
+  "bytes": 29932,
+  "sha256": "64b0f5c1b8816bf240ac9ddaaad5e9f570fba2054ea7e738dec3f70a10b1c8e8"
+ },
+ {
+  "local": "moller/geometry/hybrid/hybridDaughter_noShlds.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hybrid/hybridDaughter_noShlds.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hybrid/hybridDaughter_noShlds.gdml",
+  "bytes": 95493,
+  "sha256": "ecf6e03dd91e27c0bab84a323765e0e41bdba6051208cd3f7820970c7df9766b"
+ },
+ {
+  "local": "moller/geometry/hybrid/hybridDaughter_unified.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hybrid/hybridDaughter_unified.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hybrid/hybridDaughter_unified.gdml",
+  "bytes": 175167,
+  "sha256": "e5ef7cd74a70d24fa8f21d81bb4bcf37b3ca4e6596241b1499b19c9912badef4"
+ },
+ {
+  "local": "moller/geometry/hybrid/hybridToroid.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hybrid/hybridToroid.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hybrid/hybridToroid.gdml",
+  "bytes": 102087,
+  "sha256": "51415252a9144f571b985facaa1bb6556d500c2e5a3ae741d1c59bd86cb5b37c"
+ },
+ {
+  "local": "moller/geometry/hybrid/hybridToroidSupport.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/hybrid/hybridToroidSupport.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/hybrid/hybridToroidSupport.gdml",
+  "bytes": 31479,
+  "sha256": "606f41cac0c02beb3ffd53d1e54a3516ed21bdda475c07650add1db09e499d97"
+ },
+ {
+  "local": "moller/geometry/issues/issue172.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/issues/issue172.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/issues/issue172.gdml",
+  "bytes": 906,
+  "sha256": "a23168252193f8518792ae61ae875d83f4fd888bbeba3652bbf109242ea00952"
+ },
+ {
+  "local": "moller/geometry/materials.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/materials.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/materials.xml",
+  "bytes": 20460,
+  "sha256": "a9efad0f182b67a3af6477d14f0a422420091f8419afe640a86df10d9aaae5b9"
+ },
+ {
+  "local": "moller/geometry/matrices.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/matrices.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/matrices.xml",
+  "bytes": 192999,
+  "sha256": "a2e5555eaffe683a6af5d7785ed9ec2d724777ba3a46a382e3b4b10779ce0d8e"
+ },
+ {
+  "local": "moller/geometry/misc/surveymarker.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/misc/surveymarker.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/misc/surveymarker.gdml",
+  "bytes": 554,
+  "sha256": "51e0fa84d8d53afea062b2ba00bbdbb2c0b0be05e9dd4af4f89b2cb92e6cd6d6"
+ },
+ {
+  "local": "moller/geometry/mollerMother.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/mollerMother.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/mollerMother.gdml",
+  "bytes": 15380,
+  "sha256": "d4fd71b95902f9aee89cc2befe8dc8d33a966392d97b56e27b81096da006e234"
+ },
+ {
+  "local": "moller/geometry/mollerMother_Clamshell_Optimized.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/mollerMother_Clamshell_Optimized.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/mollerMother_Clamshell_Optimized.gdml",
+  "bytes": 1028,
+  "sha256": "ce92af95ef1b24536fa175f28c23781d7d152ff4702d9b8b1851af40bd1be560"
+ },
+ {
+  "local": "moller/geometry/mollerMother_noShlds.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/mollerMother_noShlds.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/mollerMother_noShlds.gdml",
+  "bytes": 1160,
+  "sha256": "6a84e612ae020cf16c84bbb033be7eb4081ff000b5726b89b436891144a881db"
+ },
+ {
+  "local": "moller/geometry/mollerMother_parametrized.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/mollerMother_parametrized.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/mollerMother_parametrized.gdml",
+  "bytes": 3011,
+  "sha256": "beb7d4323f9a1f62cd9ebfe7ce7cbc68e56dfddee3af8f161a39432a238229f7"
+ },
+ {
+  "local": "moller/geometry/mollerParallel.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/mollerParallel.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/mollerParallel.gdml",
+  "bytes": 73930,
+  "sha256": "8a9211647c6b794f6d90187fa80c4be6a1e5c79dc52effb2f3d1e243e99cdf47"
+ },
+ {
+  "local": "moller/geometry/pion/Calorimeter/pionCalorimeterMaterials.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/Calorimeter/pionCalorimeterMaterials.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/Calorimeter/pionCalorimeterMaterials.xml",
+  "bytes": 1108,
+  "sha256": "e71af8aee5ac82a4e3be575345315b7114736ac33801df033a3182612cb7676b"
+ },
+ {
+  "local": "moller/geometry/pion/Calorimeter/pionCalorimeterMatrices.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/Calorimeter/pionCalorimeterMatrices.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/Calorimeter/pionCalorimeterMatrices.xml",
+  "bytes": 1631,
+  "sha256": "7e444a0dc1bfbad0b50f5c1186db363524ff143fdab9875f2db18cb4438b62eb"
+ },
+ {
+  "local": "moller/geometry/pion/Calorimeter/pionDetectorCalorimeter.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/Calorimeter/pionDetectorCalorimeter.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/Calorimeter/pionDetectorCalorimeter.gdml",
+  "bytes": 5605,
+  "sha256": "32e2ff9173f332f0ea5c2b0b5c4142e7b709ee119f80226b07b7f2de358dd06f"
+ },
+ {
+  "local": "moller/geometry/pion/GEM/pionDetectorGEM.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/GEM/pionDetectorGEM.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/GEM/pionDetectorGEM.gdml",
+  "bytes": 1769,
+  "sha256": "925019b0a541414bc7a3a88fbe93e8295eba09025b2e3d6fd5f3f6bd99674763"
+ },
+ {
+  "local": "moller/geometry/pion/GEM/pionDetectorGEMOpenSector.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/GEM/pionDetectorGEMOpenSector.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/GEM/pionDetectorGEMOpenSector.gdml",
+  "bytes": 2502,
+  "sha256": "1244d133eb046703b22189c41d77b22f3f0e607bd87b06dcd8167adae2b693bb"
+ },
+ {
+  "local": "moller/geometry/pion/Lucite/pionDetectorLucite.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/Lucite/pionDetectorLucite.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/Lucite/pionDetectorLucite.gdml",
+  "bytes": 22794,
+  "sha256": "f4ebca71efa8565db5f83305000b2a97f2cdc425eb61605860c7163ab09befbb"
+ },
+ {
+  "local": "moller/geometry/pion/Lucite/pionDetectorLuciteSector.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/Lucite/pionDetectorLuciteSector.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/Lucite/pionDetectorLuciteSector.gdml",
+  "bytes": 9442,
+  "sha256": "55e88a5931fc3d9adf149ddc7aafc01393abd5c02452bfaa309c5e22608bb74a"
+ },
+ {
+  "local": "moller/geometry/pion/Lucite/pionDetectorLuciteWithoutWedge.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/Lucite/pionDetectorLuciteWithoutWedge.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/Lucite/pionDetectorLuciteWithoutWedge.gdml",
+  "bytes": 33348,
+  "sha256": "e797c6a5f2dd52a996c82e86614c710fc8d3e7beac1134d9d2c9df14d09ccd96"
+ },
+ {
+  "local": "moller/geometry/pion/Lucite/pionDetectorLucite_world.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/Lucite/pionDetectorLucite_world.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/Lucite/pionDetectorLucite_world.gdml",
+  "bytes": 1049,
+  "sha256": "82894c885a30bc6d82a7782ee10d286fe3ed474317d1002dbb47a20f512cdc1c"
+ },
+ {
+  "local": "moller/geometry/pion/Lucite/pionLuciteMaterials.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/Lucite/pionLuciteMaterials.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/Lucite/pionLuciteMaterials.xml",
+  "bytes": 2153,
+  "sha256": "3798f972e0784ffab34599608ead59c3bc508dce959ca3a7382fe0dd20dcd5a6"
+ },
+ {
+  "local": "moller/geometry/pion/Lucite/pionLuciteMatrices.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/Lucite/pionLuciteMatrices.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/Lucite/pionLuciteMatrices.xml",
+  "bytes": 3571,
+  "sha256": "50a20d9951ee8c6d5859f5e18546a13a32f2a4e461c18228a8df55ce451b6743"
+ },
+ {
+  "local": "moller/geometry/pion/TS/pionDetectorTS.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/TS/pionDetectorTS.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/TS/pionDetectorTS.gdml",
+  "bytes": 1607,
+  "sha256": "afec5fef783f83a22dfe2cfd9b036043a0ba2911a1a1d116e98bfe7c59c2cbed"
+ },
+ {
+  "local": "moller/geometry/pion/TS/pionDetectorTSOpenSector.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/TS/pionDetectorTSOpenSector.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/TS/pionDetectorTSOpenSector.gdml",
+  "bytes": 2475,
+  "sha256": "86abb2630ddad82539d23cea3592f2d5f49ce5416d5c53374f22a0398527693e"
+ },
+ {
+  "local": "moller/geometry/pion/pionDetectorSystem.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/pionDetectorSystem.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/pionDetectorSystem.gdml",
+  "bytes": 2948,
+  "sha256": "8529cad342984bfb244b9aed2dbf946cd59f98448e7244e9df230d6b8a7716e4"
+ },
+ {
+  "local": "moller/geometry/pion/pionDetectorSystem_world.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/pionDetectorSystem_world.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/pionDetectorSystem_world.gdml",
+  "bytes": 758,
+  "sha256": "3b2fbeb32f0bf9ec555899e001cd8f139dbb9da91e76549b8095c7bac531d018"
+ },
+ {
+  "local": "moller/geometry/pion/pionDetectorVirtualDet.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/pion/pionDetectorVirtualDet.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/pion/pionDetectorVirtualDet.gdml",
+  "bytes": 1613,
+  "sha256": "98b1058cf0c428cf5a61d5c9a5e5e039df1b0b74c51a23df8f9dfd2c1053af1d"
+ },
+ {
+  "local": "moller/geometry/positions.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/positions.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/positions.xml",
+  "bytes": 9154,
+  "sha256": "82ec47d121bbdc571850743a8a5f1505cf8691fd23f5ed51fe11b7c26e51a62e"
+ },
+ {
+  "local": "moller/geometry/sbms/DBM_final.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/sbms/DBM_final.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/sbms/DBM_final.gdml",
+  "bytes": 4195,
+  "sha256": "fc1e8858046012b7843f7342e9c65a8ba0aa04e27f0d13386ee7b34400a7c0e0"
+ },
+ {
+  "local": "moller/geometry/sbms/diffuseBeamMonitorSys.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/sbms/diffuseBeamMonitorSys.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/sbms/diffuseBeamMonitorSys.gdml",
+  "bytes": 75094,
+  "sha256": "dbf638fa70d7defff0f86b0a30b5346654b7cb4ecc67e08bab812f91156ecda3"
+ },
+ {
+  "local": "moller/geometry/sbms/largeAngleMonitorSys.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/sbms/largeAngleMonitorSys.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/sbms/largeAngleMonitorSys.gdml",
+  "bytes": 84716,
+  "sha256": "fd6a068d74d8fe2284b7e557aaf35a239df298fb470b1690bb76d870fc1d4b6c"
+ },
+ {
+  "local": "moller/geometry/sbms/showerMaxMaterials.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/sbms/showerMaxMaterials.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/sbms/showerMaxMaterials.xml",
+  "bytes": 2970,
+  "sha256": "df974f868b2f2c7b4bda8cddd191902d8be1aa0dc5d7dd5c07618bfc85138bdb"
+ },
+ {
+  "local": "moller/geometry/sbms/showerMaxMatrices.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/sbms/showerMaxMatrices.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/sbms/showerMaxMatrices.xml",
+  "bytes": 25774,
+  "sha256": "42199a3ccf4c970284cab6f8df52707b093b4b0ef261699e71baeb6cc03f815f"
+ },
+ {
+  "local": "moller/geometry/shielding/shielding.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/shielding/shielding.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/shielding/shielding.gdml",
+  "bytes": 22787,
+  "sha256": "1c38a9afe1829f61d2dbc99e2c45bf17d3911055c03aa584b261cb8c1630e20e"
+ },
+ {
+  "local": "moller/geometry/showermax/PMT.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/showermax/PMT.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/showermax/PMT.gdml",
+  "bytes": 4112,
+  "sha256": "1d7b787d4020f262befff67d7b0bc29c44b61a833f21193781f7ae3bb6d5c48c"
+ },
+ {
+  "local": "moller/geometry/showermax/showerMaxDetector.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/showermax/showerMaxDetector.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/showermax/showerMaxDetector.gdml",
+  "bytes": 28737,
+  "sha256": "1def2df6edec4b670d44dedf43657646ae958a0ccde7875febdf23a31ac54d6d"
+ },
+ {
+  "local": "moller/geometry/showermax/showerMaxDetectorSystem.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/showermax/showerMaxDetectorSystem.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/showermax/showerMaxDetectorSystem.gdml",
+  "bytes": 511963,
+  "sha256": "d2a3c82e0e47c404fc5d09ad807651165f472ebd31966691faa17b7e847fefc1"
+ },
+ {
+  "local": "moller/geometry/showermax/showerMaxMaterials.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/showermax/showerMaxMaterials.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/showermax/showerMaxMaterials.xml",
+  "bytes": 2088,
+  "sha256": "8d28d60cf8193d86f273a17b651c76928908902304185609c6bf67cdf03cb0be"
+ },
+ {
+  "local": "moller/geometry/showermax/showerMaxMatrices.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/showermax/showerMaxMatrices.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/showermax/showerMaxMatrices.xml",
+  "bytes": 15580,
+  "sha256": "5cbb9a55806eebf1a7d1a76cd64a79f5809c1a5a78742de2d18b6a5c7dd449e9"
+ },
+ {
+  "local": "moller/geometry/showermax/showerMaxParallel.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/showermax/showerMaxParallel.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/showermax/showerMaxParallel.gdml",
+  "bytes": 5465,
+  "sha256": "6bdcdca6d935ae926d959dbe8bea1b6c0f283a233bcc6c8975f4921480af4f9d"
+ },
+ {
+  "local": "moller/geometry/showermax/smRetroQsim.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/showermax/smRetroQsim.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/showermax/smRetroQsim.gdml",
+  "bytes": 13142,
+  "sha256": "d952d65e1e2a5ae972bd810db4bdf6777fe8c47e71ed3d3694cb7bacea771bd6"
+ },
+ {
+  "local": "moller/geometry/solids/world.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/solids/world.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/solids/world.xml",
+  "bytes": 383,
+  "sha256": "f5e1cf0d28d8c6a9d7b38639a1f6344f3266583978d48b0e5f907def40684610"
+ },
+ {
+  "local": "moller/geometry/target/subTargetRegion.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/target/subTargetRegion.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/target/subTargetRegion.gdml",
+  "bytes": 20192,
+  "sha256": "c5e8fd5b79f9bd67f5f21089b662f58835115b91f902e5985dff0045deae7a10"
+ },
+ {
+  "local": "moller/geometry/target/subTargetRegion_v4.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/target/subTargetRegion_v4.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/target/subTargetRegion_v4.gdml",
+  "bytes": 19020,
+  "sha256": "60a2716a19b6c7a3d74223dc90c6655453dc73e93958e8627cbcfeb26c21e351"
+ },
+ {
+  "local": "moller/geometry/target/targetDaughter.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/target/targetDaughter.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/target/targetDaughter.gdml",
+  "bytes": 2352,
+  "sha256": "d9933d80bfa0bfeb5bcb5e64f0f8278ac820471e8c7a8b7aa26164402b869256"
+ },
+ {
+  "local": "moller/geometry/target/targetDaughter_Clamshell_Optimized.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/target/targetDaughter_Clamshell_Optimized.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/target/targetDaughter_Clamshell_Optimized.gdml",
+  "bytes": 27037,
+  "sha256": "6455fbfcd51d228b132e726da8ff6083cdeb7a9f45b82e203b74fa5058c8be43"
+ },
+ {
+  "local": "moller/geometry/target/targetDaughter_acceptanceDefinition.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/target/targetDaughter_acceptanceDefinition.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/target/targetDaughter_acceptanceDefinition.gdml",
+  "bytes": 27037,
+  "sha256": "6455fbfcd51d228b132e726da8ff6083cdeb7a9f45b82e203b74fa5058c8be43"
+ },
+ {
+  "local": "moller/geometry/target/targetDaughter_merged.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/target/targetDaughter_merged.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/target/targetDaughter_merged.gdml",
+  "bytes": 17883,
+  "sha256": "886cb32da14b1129fe1448c7fbb97f474bf99c4eeff45a52632119c2e4c103a2"
+ },
+ {
+  "local": "moller/geometry/target/targetDaughter_noShlds.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/target/targetDaughter_noShlds.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/target/targetDaughter_noShlds.gdml",
+  "bytes": 17524,
+  "sha256": "3846a1bfbc69172dc68ff508bbf7c4c2d1438e02de67765c19ba2aea83367552"
+ },
+ {
+  "local": "moller/geometry/target/targetLadder.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/target/targetLadder.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/target/targetLadder.gdml",
+  "bytes": 10722,
+  "sha256": "e20ac6e2b20435843aebb62c42872cb91e1d1af10502ddd6847edc6b78bb803a"
+ },
+ {
+  "local": "moller/geometry/tid.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/tid.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/tid.gdml",
+  "bytes": 2721,
+  "sha256": "c0729478673a48b33667ae211736c5c7ccb2eced10f5245ef68539eae71e0af1"
+ },
+ {
+  "local": "moller/geometry/tracking/GEMDetectors.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/tracking/GEMDetectors.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/tracking/GEMDetectors.gdml",
+  "bytes": 14029,
+  "sha256": "313159910dd34a20abe2e5c14c81c90abae2fb74e707701eeef116db0bd9a490"
+ },
+ {
+  "local": "moller/geometry/tracking/GEMTSDetectors.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/tracking/GEMTSDetectors.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/tracking/GEMTSDetectors.gdml",
+  "bytes": 28818,
+  "sha256": "88053f9363232a632c3dd55be2736ca14920f3addebaae5205aa5db515f3931b"
+ },
+ {
+  "local": "moller/geometry/tracking/trackingDaughter.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/tracking/trackingDaughter.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/tracking/trackingDaughter.gdml",
+  "bytes": 6081,
+  "sha256": "a6de0b3aac607d40474e76f79e266fd0d3563dd0eed76a4c4833a8fbf2d96542"
+ },
+ {
+  "local": "moller/geometry/tracking/trigscintMaterials.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/tracking/trigscintMaterials.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/tracking/trigscintMaterials.xml",
+  "bytes": 5442,
+  "sha256": "027d27c5b700a4b1779771ab7a46edf7e24abec0b28de03dfba633b4a68f695e"
+ },
+ {
+  "local": "moller/geometry/tracking/trigscintMatrices.xml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/tracking/trigscintMatrices.xml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/tracking/trigscintMatrices.xml",
+  "bytes": 7699,
+  "sha256": "15626c7e3ab64d2b9b74b43b5335bb50787fe91e0f8ce9d50edab76e136d19ff"
+ },
+ {
+  "local": "moller/geometry/upstream/blocker.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/blocker.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/blocker.gdml",
+  "bytes": 1400,
+  "sha256": "ab7ff45efbabb92628861f847ba78808c6ebe41da37254327ad30eea34d7c599"
+ },
+ {
+  "local": "moller/geometry/upstream/inner_upstream_nose_shield_beampipe.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/inner_upstream_nose_shield_beampipe.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/inner_upstream_nose_shield_beampipe.gdml",
+  "bytes": 3298,
+  "sha256": "48af1f489bcfb38b38b72e59b788f95a7b6443eb6298f61d020e7c9511175e28"
+ },
+ {
+  "local": "moller/geometry/upstream/sieve.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/sieve.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/sieve.gdml",
+  "bytes": 12287,
+  "sha256": "e88579d8d7eabbb068c366260770768dd2fc13af3a38edbc040dca07ec261ddc"
+ },
+ {
+  "local": "moller/geometry/upstream/upstream.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstream.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstream.gdml",
+  "bytes": 17568,
+  "sha256": "c43a9eb0aad5acabc938f0d8aa5e4f8dda8cf059c9542bfed0b1523fb9d968b3"
+ },
+ {
+  "local": "moller/geometry/upstream/upstreamBeampipe.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstreamBeampipe.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstreamBeampipe.gdml",
+  "bytes": 1730,
+  "sha256": "d060babcce42fa7cd7fa179872868dbe6f61604bf920c6805b3f7e4ae8da6ccc"
+ },
+ {
+  "local": "moller/geometry/upstream/upstreamDaughter.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstreamDaughter.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstreamDaughter.gdml",
+  "bytes": 15480,
+  "sha256": "430db09c6003a0ba74c4fc64f5dd0822b5fead040583c0dd92a97a01489226de"
+ },
+ {
+  "local": "moller/geometry/upstream/upstreamDaughter_acceptanceDefinition.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstreamDaughter_acceptanceDefinition.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstreamDaughter_acceptanceDefinition.gdml",
+  "bytes": 50428,
+  "sha256": "02a1dd8ea1ca457e9cd96c0be6fde1bc5371f10d81e1201c919d255da2c70a2a"
+ },
+ {
+  "local": "moller/geometry/upstream/upstreamDaughter_merged.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstreamDaughter_merged.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstreamDaughter_merged.gdml",
+  "bytes": 5229,
+  "sha256": "d3f836aeacd57dfefb14099b81580d6f4400c1e04b463eaa0b4b04e0412e7f44"
+ },
+ {
+  "local": "moller/geometry/upstream/upstreamDaughter_noShlds.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstreamDaughter_noShlds.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstreamDaughter_noShlds.gdml",
+  "bytes": 47861,
+  "sha256": "906ac2567869ed7390a84a1108d1ddcd7ea2908416afa3dd54bd17f6a5b8c5ee"
+ },
+ {
+  "local": "moller/geometry/upstream/upstreamToroid.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstreamToroid.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstreamToroid.gdml",
+  "bytes": 73999,
+  "sha256": "a7d829e381015ad9d3459292a83bb536a82996da85e0c862f137807be8865055"
+ },
+ {
+  "local": "moller/geometry/upstream/upstreamTorusRegion.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstreamTorusRegion.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstreamTorusRegion.gdml",
+  "bytes": 53930,
+  "sha256": "4b01bb41cebcee4241d1b86eef0948cb58b15bd9c266b511a42a8fff4014786d"
+ },
+ {
+  "local": "moller/geometry/upstream/upstream_Conf6.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstream_Conf6.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstream_Conf6.gdml",
+  "bytes": 4670,
+  "sha256": "4ffb017aecd9d3d0e52d04f89eb30f63840ed6f3f9895e920ea6a42baf3241fb"
+ },
+ {
+  "local": "moller/geometry/upstream/upstream_Conf7.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstream_Conf7.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstream_Conf7.gdml",
+  "bytes": 5165,
+  "sha256": "e3a104cd51f70de7770740a7206a82053899088d95d0eed9c889cbf8cf248062"
+ },
+ {
+  "local": "moller/geometry/upstream/upstream_Conf8.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstream_Conf8.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstream_Conf8.gdml",
+  "bytes": 9220,
+  "sha256": "f7f6706ffd6477bc8453d4050fc9828cdad929fffed4d0bc40138f6706c026cb"
+ },
+ {
+  "local": "moller/geometry/upstream/upstream_nose_shield_beampipe.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstream_nose_shield_beampipe.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstream_nose_shield_beampipe.gdml",
+  "bytes": 1692,
+  "sha256": "1202745fd484414d7f7594434ff5b6bc20ffed24b3d4e7a3fd8c30e4cdd01f51"
+ },
+ {
+  "local": "moller/geometry/upstream/upstreamconcreteshielding.gdml",
+  "repo": "JeffersonLab/remoll",
+  "commit": "ea2cafd40b8489168b7127951d085fc1ca4dc037",
+  "path": "geometry/upstream/upstreamconcreteshielding.gdml",
+  "url": "https://github.com/JeffersonLab/remoll/blob/ea2cafd40b8489168b7127951d085fc1ca4dc037/geometry/upstream/upstreamconcreteshielding.gdml",
+  "bytes": 4642,
+  "sha256": "c4db700b0538b12f0dc5815a298196f7b00e2a46b19a458f8cce6323c0ed29d9"
+ },
+ {
+  "local": "ldmx/constants.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/constants.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/constants.gdml",
+  "bytes": 17267,
+  "sha256": "09d7987cb0ac2a6f95232cd2c4a8f1b25a7f6992f82a114c04dd8f827d1d5c6c"
+ },
+ {
+  "local": "ldmx/detector.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/detector.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/detector.gdml",
+  "bytes": 5604,
+  "sha256": "1f1231287d7130e67870a5f9f220445b7c44397ef30f1631524860cae2f53f3f"
+ },
+ {
+  "local": "ldmx/ecal.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/ecal.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/ecal.gdml",
+  "bytes": 44999,
+  "sha256": "63475726da429d1b5db90cb1957f0c855306ba9d962c7b28f7badbe4e9c78038"
+ },
+ {
+  "local": "ldmx/ecal_motherboard5_assembly.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/ecal_motherboard5_assembly.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/ecal_motherboard5_assembly.gdml",
+  "bytes": 35441,
+  "sha256": "438be36c45890b4583f5787c47052bb40f5cbe67194b88b07d00ce293bf2ada7"
+ },
+ {
+  "local": "ldmx/ecal_motherboard6_assembly.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/ecal_motherboard6_assembly.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/ecal_motherboard6_assembly.gdml",
+  "bytes": 46901,
+  "sha256": "e5cdc699b8184a921f483b71a92018f815805f0a15eb57404392f50aad0382cb"
+ },
+ {
+  "local": "ldmx/ecal_support_box.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/ecal_support_box.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/ecal_support_box.gdml",
+  "bytes": 142522,
+  "sha256": "2d47f9b5bc781875376bad0d45601d5ade1954111723b873b71a528d80c499bc"
+ },
+ {
+  "local": "ldmx/hcal.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/hcal.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/hcal.gdml",
+  "bytes": 19952,
+  "sha256": "e28c0a423ee38e17d60849529293f1c0b716dfc01d6784db97eabe65d98d588c"
+ },
+ {
+  "local": "ldmx/magnet.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/magnet.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/magnet.gdml",
+  "bytes": 898261,
+  "sha256": "e8f0725ee34b05f50dabedb222a1f74a8d99bd6e8a8f540ff24b047de2280c25"
+ },
+ {
+  "local": "ldmx/recoil.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/recoil.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/recoil.gdml",
+  "bytes": 7071,
+  "sha256": "9978d86c953b095ff21acc32a7f1a739dc29c0fd487794450507c57a927e9bf2"
+ },
+ {
+  "local": "ldmx/scoring_planes.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/scoring_planes.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/scoring_planes.gdml",
+  "bytes": 16123,
+  "sha256": "4e1cbffd6a877d16c6426d1194113190888336e4ecdc6d8850d7c70539e245c9"
+ },
+ {
+  "local": "ldmx/tagger.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/tagger.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/tagger.gdml",
+  "bytes": 4272,
+  "sha256": "0c2cff83b1cb211b9377e428acc2785bf4a7c9e3d56101f6cd308c29ce0b342d"
+ },
+ {
+  "local": "ldmx/target.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/target.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/target.gdml",
+  "bytes": 1802,
+  "sha256": "1edbc9c4492a03482c8be55847c9eb5092fc3ff60a8bd0e3ad293d3445b8dc32"
+ },
+ {
+  "local": "ldmx/trig_scint.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/trig_scint.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/trig_scint.gdml",
+  "bytes": 1940,
+  "sha256": "3f946bd41962bb3ca0c7cff09a7ab0ceefb0572788588f5b35c8e2d7a1a89ce4"
+ },
+ {
+  "local": "ldmx/tspad1_assembly.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/tspad1_assembly.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/tspad1_assembly.gdml",
+  "bytes": 6315,
+  "sha256": "c43dc0da8cc02db169a56291a848aa0bac31c97e775fca052dbbafd0004e21fa"
+ },
+ {
+  "local": "ldmx/tspad2_assembly.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/tspad2_assembly.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/tspad2_assembly.gdml",
+  "bytes": 6315,
+  "sha256": "e8ef74e2c9ded72cb18751424612d0198464892c25be02e1e5c9271926422dfc"
+ },
+ {
+  "local": "ldmx/tspad3_assembly.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/ldmx-det-v15-8gev/tspad3_assembly.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/ldmx-det-v15-8gev/tspad3_assembly.gdml",
+  "bytes": 6311,
+  "sha256": "3e981f59dd1abfde0d82d65a357ad87328d9edd667665c1c974901a5eb5940b8"
+ },
+ {
+  "local": "ldmx/shared_gdml_files/materials.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/shared_gdml_files/materials.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/shared_gdml_files/materials.gdml",
+  "bytes": 8803,
+  "sha256": "98bbd5f73e66942d8de675e4057cc5224b3d389e371ec2e829b7e8164d6e5022"
+ },
+ {
+  "local": "ldmx/shared_gdml_files/visattributes.gdml",
+  "repo": "LDMX-Software/ldmx-sw",
+  "commit": "98b28b7fba1f2581a09bbbb89543113f5b6add02",
+  "path": "Detectors/data/shared_gdml_files/visattributes.gdml",
+  "url": "https://github.com/LDMX-Software/ldmx-sw/blob/98b28b7fba1f2581a09bbbb89543113f5b6add02/Detectors/data/shared_gdml_files/visattributes.gdml",
+  "bytes": 15013,
+  "sha256": "df3911d9f6eaeb76458958b250f0a90f6a5a21a990620e32765f57484c9511f8"
+ }
+]

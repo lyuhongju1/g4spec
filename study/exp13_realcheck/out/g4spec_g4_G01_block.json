@@ -1,0 +1,40 @@
+{
+ "file": "block.gdml",
+ "stats": {
+  "placements": 4,
+  "placements_checked_overlap": 4,
+  "placements_checked_containment": 4
+ },
+ "unique_logical_volumes": 3,
+ "skipped_solid_types": {},
+ "coverage": {
+  "world_volume": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "av_2_impr_2_SiliconBlockUpper_vol_pv_0~0#1",
+    "av_2_impr_2_SiliconBlockDown_vol_pv_1~1#2",
+    "av_2_impr_3_SiliconBlockUpper_vol_pv_0~2#101",
+    "av_2_impr_3_SiliconBlockDown_vol_pv_1~3#102"
+   ],
+   "all": [
+    "av_2_impr_2_SiliconBlockUpper_vol_pv_0~0#1",
+    "av_2_impr_2_SiliconBlockDown_vol_pv_1~1#2",
+    "av_2_impr_3_SiliconBlockUpper_vol_pv_0~2#101",
+    "av_2_impr_3_SiliconBlockDown_vol_pv_1~3#102"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 4
+ },
+ "issues": [],
+ "read_s": 0.02,
+ "check_s": 0.02,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

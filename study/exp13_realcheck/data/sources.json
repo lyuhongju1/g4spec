@@ -1,0 +1,218 @@
+[
+ {
+  "local": "sbnd/sbnd_v02_06_nowires.gdml",
+  "repo": "SBNSoftware/sbndcode",
+  "commit": "cf4a58ff40d47e876f21047a738079d56dfe5990",
+  "path": "sbndcode/Geometry/gdml/sbnd_v02_06_nowires.gdml",
+  "url": "https://github.com/SBNSoftware/sbndcode/blob/cf4a58ff40d47e876f21047a738079d56dfe5990/sbndcode/Geometry/gdml/sbnd_v02_06_nowires.gdml",
+  "bytes": 1243230,
+  "sha256": "2fab5b53dafb606caf73793ad5b6ca9480022240ed16b60a5c9897434066ca5c"
+ },
+ {
+  "local": "microboone/microboonev12_nowires.gdml",
+  "repo": "uboone/ubcore",
+  "commit": "3f2c428c65b6fb92fb3efa387dc4127d40ba8826",
+  "path": "ubcore/Geometry/gdml/microboonev12_nowires.gdml",
+  "url": "https://github.com/uboone/ubcore/blob/3f2c428c65b6fb92fb3efa387dc4127d40ba8826/ubcore/Geometry/gdml/microboonev12_nowires.gdml",
+  "bytes": 1547920,
+  "sha256": "a33e1d1d17b148bd2ecffe5fd79e7fdbb4b904f7b4e636258fa562caa7d0215c"
+ },
+ {
+  "local": "dune/dune10kt_v1_nowires.gdml",
+  "repo": "DUNE/dunecore",
+  "commit": "3fe06c711b75627117b50759296ba7dbf821d927",
+  "path": "dunecore/Geometry/gdml/dune10kt_v1_nowires.gdml",
+  "url": "https://github.com/DUNE/dunecore/blob/3fe06c711b75627117b50759296ba7dbf821d927/dunecore/Geometry/gdml/dune10kt_v1_nowires.gdml",
+  "bytes": 1142154,
+  "sha256": "07f38e287ee51a15d4f0f29b12d07e0e4a634cc148eef637507a03818495f1d6"
+ },
+ {
+  "local": "lariat/lariat.gdml",
+  "repo": "LArIAT/lariatsoft",
+  "commit": "6711b99239fc6d1485b18bc89268525a5e2d1069",
+  "path": "Geo/gdml/lariat.gdml",
+  "url": "https://github.com/LArIAT/lariatsoft/blob/6711b99239fc6d1485b18bc89268525a5e2d1069/Geo/gdml/lariat.gdml",
+  "bytes": 374021,
+  "sha256": "2dd00dcf3d167aff345571db478ab7df87b3b7a483d275d0002cd0aa58005b2e"
+ },
+ {
+  "local": "g4_G01/assembly.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/assembly.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/assembly.gdml",
+  "bytes": 1962,
+  "sha256": "815701fd4bd6c130f53fd51467dc730f91c6fba53fee17cd857f3a6ec6b4e5ad"
+ },
+ {
+  "local": "g4_G01/auxiliary.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/auxiliary.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/auxiliary.gdml",
+  "bytes": 2473,
+  "sha256": "c8d99168014a85f2402b493a5019250527b5648de263a8d4f6d441c17cbed1c8"
+ },
+ {
+  "local": "g4_G01/axes.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/axes.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/axes.gdml",
+  "bytes": 3701,
+  "sha256": "e5415437da5d1bbd0a796e34a5468afb6b0aeee7f9a897da8d1a276897f2f072"
+ },
+ {
+  "local": "g4_G01/block.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/block.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/block.gdml",
+  "bytes": 3305,
+  "sha256": "4564f0c39f47e917b870fc49311a788fd412a6913a24be45d4fc1c1d8d646dcf"
+ },
+ {
+  "local": "g4_G01/divisionvol.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/divisionvol.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/divisionvol.gdml",
+  "bytes": 1320,
+  "sha256": "21ba08969b2bba09c39ae1919660fc1a32b4f76049fca922bd18d2009ef67492"
+ },
+ {
+  "local": "g4_G01/entity.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/entity.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/entity.gdml",
+  "bytes": 1137,
+  "sha256": "997186d1100d92f524e45e1b4988cfd5debcd76fb3f9baa8bed2d5a06e521f71"
+ },
+ {
+  "local": "g4_G01/loop.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/loop.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/loop.gdml",
+  "bytes": 2030,
+  "sha256": "db645d16c42e20111e758820547f19bcbafddef0ed4d2f60628efde59e261b7a"
+ },
+ {
+  "local": "g4_G01/mat_nist.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/mat_nist.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/mat_nist.gdml",
+  "bytes": 886,
+  "sha256": "d562a8919720b858858cdc24567010eb286f11230bda0def0a91905b703676d4"
+ },
+ {
+  "local": "g4_G01/materials.xml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/materials.xml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/materials.xml",
+  "bytes": 544,
+  "sha256": "6e6c9b0d9001f4552fdd8570ba626cf315b772018c94195ee4466f877b9e0b51"
+ },
+ {
+  "local": "g4_G01/matricesandloops.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/matricesandloops.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/matricesandloops.gdml",
+  "bytes": 2482,
+  "sha256": "abb4ed8628008dbe836a334f9a589e25c5f69f2c88abb0b8c452c7f4fcd670d3"
+ },
+ {
+  "local": "g4_G01/multiUnion.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/multiUnion.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/multiUnion.gdml",
+  "bytes": 1632,
+  "sha256": "5eaa8a1854f90888db2685ee2948772682a9898529264f6cebbc2ae02701c88c"
+ },
+ {
+  "local": "g4_G01/opticalsurfaces.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/opticalsurfaces.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/opticalsurfaces.gdml",
+  "bytes": 2421,
+  "sha256": "4962bfe14e13eaf47b529163f4c3a3532e59302e23460116b4ebf5bfbca67327"
+ },
+ {
+  "local": "g4_G01/pTube.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/pTube.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/pTube.gdml",
+  "bytes": 3457,
+  "sha256": "4315fe9b38758ba6a45b36f86ac7e870bd7daf6d4e6891d1435d60a235d182aa"
+ },
+ {
+  "local": "g4_G01/parameterized.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/parameterized.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/parameterized.gdml",
+  "bytes": 3120,
+  "sha256": "27341eb3df5e33f33b54ccf27314a5c18f14e1106f1623e32add27578ee907f1"
+ },
+ {
+  "local": "g4_G01/replicated.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/replicated.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/replicated.gdml",
+  "bytes": 1527,
+  "sha256": "be291f855269225f76ee1113faa958a4814a90e48006454cc6a1cd5a47ee65da"
+ },
+ {
+  "local": "g4_G01/scale.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/scale.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/scale.gdml",
+  "bytes": 3029,
+  "sha256": "67f34206aa99585fd6c813dc8c5c7c27335fa913457669e6c14d549ec3b43ac2"
+ },
+ {
+  "local": "g4_G01/scaledSolids.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/scaledSolids.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/scaledSolids.gdml",
+  "bytes": 10980,
+  "sha256": "8d3e0fbe2a5adc517c8a3dddd89b5296c45c53f1ec8b696a53e37d542face9f1"
+ },
+ {
+  "local": "g4_G01/scaledTube.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/scaledTube.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/scaledTube.gdml",
+  "bytes": 3232,
+  "sha256": "13dff7f05d73f6840b43af206a43492e33d22e61601c5f3e1b3c767df210238a"
+ },
+ {
+  "local": "g4_G01/solids.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/solids.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/solids.gdml",
+  "bytes": 13267,
+  "sha256": "cb3cc95390632920c98a80028c3517efee78f839e03301aa6df29e0b1f196ce2"
+ },
+ {
+  "local": "g4_G01/tess.gdml",
+  "repo": "geant4/geant4",
+  "commit": "fa6599bdfb5e87df16513f09129c692d1805bf13",
+  "path": "examples/extended/persistency/gdml/G01/tess.gdml",
+  "url": "https://github.com/geant4/geant4/blob/fa6599bdfb5e87df16513f09129c692d1805bf13/examples/extended/persistency/gdml/G01/tess.gdml",
+  "bytes": 2030,
+  "sha256": "bf780f0b1ba94a02c12f0c4c6455c7b44a22cf8d8e8b5de97800063b9825e9bb"
+ }
+]

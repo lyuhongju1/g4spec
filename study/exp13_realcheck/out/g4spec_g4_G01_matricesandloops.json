@@ -1,0 +1,306 @@
+{
+ "file": "matricesandloops.gdml",
+ "stats": {
+  "placements": 9,
+  "skipped_unsupported_solid": 1,
+  "placements_checked_overlap": 8,
+  "placements_checked_containment": 8
+ },
+ "unique_logical_volumes": 3,
+ "skipped_solid_types": {
+  "G4Tet": 1
+ },
+ "coverage": {
+  "World": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "LoopVol_PV~1#0",
+    "LoopVol_PV~2#0",
+    "LoopVol_PV~3#0",
+    "LoopVol_PV~4#0",
+    "LoopVol_PV~5#0",
+    "LoopVol_PV~6#0",
+    "LoopVol_PV~7#0",
+    "LoopVol_PV~8#0"
+   ],
+   "all": [
+    "Tetvol_PV~0#0",
+    "LoopVol_PV~1#0",
+    "LoopVol_PV~2#0",
+    "LoopVol_PV~3#0",
+    "LoopVol_PV~4#0",
+    "LoopVol_PV~5#0",
+    "LoopVol_PV~6#0",
+    "LoopVol_PV~7#0",
+    "LoopVol_PV~8#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 8,
+  "G4Tet": 1
+ },
+ "issues": [
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r0' and 'World/LoopVol/r1' overlap by 25.4521 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~1#0",
+    "LoopVol_PV~2#0"
+   ],
+   "depth_mm": 25.452076485,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r0' and 'World/LoopVol/r2' overlap by 24.0472 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~1#0",
+    "LoopVol_PV~3#0"
+   ],
+   "depth_mm": 24.04716243,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r0' and 'World/LoopVol/r3' overlap by 12.78 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~1#0",
+    "LoopVol_PV~4#0"
+   ],
+   "depth_mm": 12.779954945,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r0' and 'World/LoopVol/r4' overlap by 5.88029 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~1#0",
+    "LoopVol_PV~5#0"
+   ],
+   "depth_mm": 5.880290656,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r0' and 'World/LoopVol/r5' overlap by 13.7667 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~1#0",
+    "LoopVol_PV~6#0"
+   ],
+   "depth_mm": 13.766748006,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r0' and 'World/LoopVol/r6' overlap by 1.06497 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~1#0",
+    "LoopVol_PV~7#0"
+   ],
+   "depth_mm": 1.064968246,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r1' and 'World/LoopVol/r2' overlap by 25.1587 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~2#0",
+    "LoopVol_PV~3#0"
+   ],
+   "depth_mm": 25.158712275,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r1' and 'World/LoopVol/r3' overlap by 22.7431 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~2#0",
+    "LoopVol_PV~4#0"
+   ],
+   "depth_mm": 22.743057253,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r1' and 'World/LoopVol/r4' overlap by 19.8966 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~2#0",
+    "LoopVol_PV~5#0"
+   ],
+   "depth_mm": 19.8966346,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r1' and 'World/LoopVol/r5' overlap by 14.0054 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~2#0",
+    "LoopVol_PV~6#0"
+   ],
+   "depth_mm": 14.005368364,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r1' and 'World/LoopVol/r6' overlap by 5.43205 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~2#0",
+    "LoopVol_PV~7#0"
+   ],
+   "depth_mm": 5.432048124,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r1' and 'World/LoopVol/r7' overlap by 2.7616 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~2#0",
+    "LoopVol_PV~8#0"
+   ],
+   "depth_mm": 2.761596763,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r2' and 'World/LoopVol/r3' overlap by 22.5339 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~3#0",
+    "LoopVol_PV~4#0"
+   ],
+   "depth_mm": 22.533862707,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r2' and 'World/LoopVol/r4' overlap by 21.6286 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~3#0",
+    "LoopVol_PV~5#0"
+   ],
+   "depth_mm": 21.6285969,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r2' and 'World/LoopVol/r5' overlap by 22.0171 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~3#0",
+    "LoopVol_PV~6#0"
+   ],
+   "depth_mm": 22.017140312,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r2' and 'World/LoopVol/r6' overlap by 4.60554 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~3#0",
+    "LoopVol_PV~7#0"
+   ],
+   "depth_mm": 4.605536328,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r3' and 'World/LoopVol/r4' overlap by 25.3561 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~4#0",
+    "LoopVol_PV~5#0"
+   ],
+   "depth_mm": 25.356077485,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r3' and 'World/LoopVol/r5' overlap by 10.0075 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~4#0",
+    "LoopVol_PV~6#0"
+   ],
+   "depth_mm": 10.007521672,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r4' and 'World/LoopVol/r5' overlap by 11.038 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~5#0",
+    "LoopVol_PV~6#0"
+   ],
+   "depth_mm": 11.037994793,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r5' and 'World/LoopVol/r6' overlap by 6.30583 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~6#0",
+    "LoopVol_PV~7#0"
+   ],
+   "depth_mm": 6.305829256,
+   "n": 1
+  },
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'World/LoopVol/r6' and 'World/LoopVol/r7' overlap by 8.80295 mm.",
+   "mother": "World",
+   "volumes": [
+    "LoopVol_PV~7#0",
+    "LoopVol_PV~8#0"
+   ],
+   "depth_mm": 8.802950913,
+   "n": 1
+  }
+ ],
+ "read_s": 0.02,
+ "check_s": 0.03,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

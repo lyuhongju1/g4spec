@@ -1,0 +1,2917 @@
+{
+ "file": "lariat.gdml",
+ "resolution": 10000,
+ "placements": 800,
+ "skipped": 0,
+ "bad": [
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volCryostat_PV~1#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volOuter_ring_PV~2#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volOuter_ring2_PV~3#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "voltheX_PV~6#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "voltheX_PV~7#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volArgon_cap_L_PV~0#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMTHmmWindow_e_PV~1#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMTEtlWindow_e_PV~2#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMTEtl_ph1_PV~4#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMTHmm_ph1_PV~5#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volInnerSteelTube_PV~8#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volArgonTubeMinusTPC_PV~9#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volInner_ring_PV~11#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volInner_ring2_PV~12#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volOuter_endcap_front_PV~16#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire0_PV~0#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire1_PV~1#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire2_PV~2#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire3_PV~3#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire4_PV~4#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire5_PV~5#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire6_PV~6#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire7_PV~7#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire8_PV~8#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire9_PV~9#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire10_PV~10#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire11_PV~11#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire12_PV~12#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire13_PV~13#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire14_PV~14#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire15_PV~15#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire16_PV~16#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire17_PV~17#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire18_PV~18#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire19_PV~19#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire20_PV~20#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire21_PV~21#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire22_PV~22#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire23_PV~23#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire24_PV~24#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire25_PV~25#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire26_PV~26#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire27_PV~27#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire28_PV~28#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire29_PV~29#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire30_PV~30#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire31_PV~31#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire32_PV~32#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire33_PV~33#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire34_PV~34#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire35_PV~35#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire36_PV~36#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire37_PV~37#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire38_PV~38#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire39_PV~39#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire40_PV~40#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire41_PV~41#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire42_PV~42#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire43_PV~43#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire44_PV~44#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire45_PV~45#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~46#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~47#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~48#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~49#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~50#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~51#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~52#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~53#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~54#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~55#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~56#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~57#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~58#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~59#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~60#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~61#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~62#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~63#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~64#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~65#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~66#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~67#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~68#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~69#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~70#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~71#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~72#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~73#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~74#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~75#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~76#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~77#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~78#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~79#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~80#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~81#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~82#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~83#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~84#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~85#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~86#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~87#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~88#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~89#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~90#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~91#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~92#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~93#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~94#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~95#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~96#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~97#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~98#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~99#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~100#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~101#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~102#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~103#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~104#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~105#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~106#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~107#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~108#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~109#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~110#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~111#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~112#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~113#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~114#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~115#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~116#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~117#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~118#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~119#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~120#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~121#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~122#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~123#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~124#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~125#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~126#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~127#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~128#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~129#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~130#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~131#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~132#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~133#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~134#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~135#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~136#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~137#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~138#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~139#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~140#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~141#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~142#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~143#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~144#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~145#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~146#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~147#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~148#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~149#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~150#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~151#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~152#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~153#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~154#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~155#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~156#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~157#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~158#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~159#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~160#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~161#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~162#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~163#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~164#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~165#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~166#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~167#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~168#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~169#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~170#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~171#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~172#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~173#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~174#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~175#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~176#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~177#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~178#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~179#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~180#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~181#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~182#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~183#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~184#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~185#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~186#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~187#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~188#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~189#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWireCommon_PV~190#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire191_PV~191#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire192_PV~192#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire193_PV~193#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire194_PV~194#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire195_PV~195#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire196_PV~196#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire197_PV~197#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire198_PV~198#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire199_PV~199#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire200_PV~200#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire201_PV~201#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire202_PV~202#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire203_PV~203#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire204_PV~204#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire205_PV~205#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire206_PV~206#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire207_PV~207#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire208_PV~208#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire209_PV~209#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire210_PV~210#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire211_PV~211#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire212_PV~212#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire213_PV~213#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire214_PV~214#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire215_PV~215#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire216_PV~216#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire217_PV~217#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire218_PV~218#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire219_PV~219#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire220_PV~220#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire221_PV~221#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire222_PV~222#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire223_PV~223#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire224_PV~224#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire225_PV~225#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire226_PV~226#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire227_PV~227#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire228_PV~228#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire229_PV~229#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire230_PV~230#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire231_PV~231#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire232_PV~232#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire233_PV~233#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire234_PV~234#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire235_PV~235#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire236_PV~236#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire237_PV~237#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire238_PV~238#0"
+  },
+  {
+   "mother": "volTPCPlaneCollection",
+   "volume": "volTPCWire239_PV~239#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire0_PV~0#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire1_PV~1#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire2_PV~2#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire3_PV~3#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire4_PV~4#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire5_PV~5#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire6_PV~6#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire7_PV~7#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire8_PV~8#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire9_PV~9#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire10_PV~10#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire11_PV~11#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire12_PV~12#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire13_PV~13#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire14_PV~14#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire15_PV~15#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire16_PV~16#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire17_PV~17#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire18_PV~18#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire19_PV~19#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire20_PV~20#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire21_PV~21#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire22_PV~22#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire23_PV~23#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire24_PV~24#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire25_PV~25#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire26_PV~26#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire27_PV~27#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire28_PV~28#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire29_PV~29#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire30_PV~30#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire31_PV~31#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire32_PV~32#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire33_PV~33#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire34_PV~34#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire35_PV~35#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire36_PV~36#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire37_PV~37#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire38_PV~38#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire39_PV~39#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire40_PV~40#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire41_PV~41#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire42_PV~42#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire43_PV~43#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire44_PV~44#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire45_PV~45#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~46#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~47#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~48#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~49#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~50#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~51#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~52#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~53#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~54#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~55#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~56#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~57#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~58#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~59#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~60#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~61#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~62#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~63#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~64#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~65#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~66#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~67#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~68#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~69#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~70#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~71#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~72#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~73#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~74#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~75#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~76#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~77#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~78#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~79#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~80#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~81#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~82#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~83#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~84#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~85#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~86#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~87#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~88#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~89#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~90#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~91#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~92#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~93#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~94#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~95#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~96#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~97#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~98#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~99#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~100#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~101#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~102#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~103#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~104#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~105#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~106#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~107#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~108#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~109#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~110#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~111#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~112#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~113#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~114#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~115#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~116#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~117#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~118#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~119#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~120#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~121#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~122#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~123#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~124#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~125#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~126#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~127#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~128#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~129#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~130#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~131#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~132#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~133#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~134#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~135#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~136#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~137#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~138#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~139#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~140#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~141#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~142#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~143#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~144#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~145#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~146#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~147#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~148#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~149#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~150#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~151#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~152#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~153#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~154#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~155#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~156#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~157#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~158#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~159#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~160#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~161#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~162#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~163#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~164#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~165#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~166#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~167#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~168#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~169#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~170#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~171#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~172#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~173#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~174#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~175#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~176#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~177#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~178#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~179#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~180#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~181#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~182#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~183#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~184#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~185#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~186#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~187#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~188#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~189#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWireCommon_PV~190#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire191_PV~191#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire192_PV~192#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire193_PV~193#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire194_PV~194#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire195_PV~195#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire196_PV~196#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire197_PV~197#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire198_PV~198#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire199_PV~199#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire200_PV~200#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire201_PV~201#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire202_PV~202#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire203_PV~203#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire204_PV~204#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire205_PV~205#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire206_PV~206#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire207_PV~207#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire208_PV~208#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire209_PV~209#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire210_PV~210#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire211_PV~211#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire212_PV~212#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire213_PV~213#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire214_PV~214#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire215_PV~215#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire216_PV~216#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire217_PV~217#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire218_PV~218#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire219_PV~219#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire220_PV~220#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire221_PV~221#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire222_PV~222#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire223_PV~223#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire224_PV~224#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire225_PV~225#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire226_PV~226#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire227_PV~227#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire228_PV~228#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire229_PV~229#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire230_PV~230#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire231_PV~231#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire232_PV~232#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire233_PV~233#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire234_PV~234#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire235_PV~235#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire236_PV~236#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire237_PV~237#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire238_PV~238#0"
+  },
+  {
+   "mother": "volTPCPlaneInduction",
+   "volume": "volTPCWire239_PV~239#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~0#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~1#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~2#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~3#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~4#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~5#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~6#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~7#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~8#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~9#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~10#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~11#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~12#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~13#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~14#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~15#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~16#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~17#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~18#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~19#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~20#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~21#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~22#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~23#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~24#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~25#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~26#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~27#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~28#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~29#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~30#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~31#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~32#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~33#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~34#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~35#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~36#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~37#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~38#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~39#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~40#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~41#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~42#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~43#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~44#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~45#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~46#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~47#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~48#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~49#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~50#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~51#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~52#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~53#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~54#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~55#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~56#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~57#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~58#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~59#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~60#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~61#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~62#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~63#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~64#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~65#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~66#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~67#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~68#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~69#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~70#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~71#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~72#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~73#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~74#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~75#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~76#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~77#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~78#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~79#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~80#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~81#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~82#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~83#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~84#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~85#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~86#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~87#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~88#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~89#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~90#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~91#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~92#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~93#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~94#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~95#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~96#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~97#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~98#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~99#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~100#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~101#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~102#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~103#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~104#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~105#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~106#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~107#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~108#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~109#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~110#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~111#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~112#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~113#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~114#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~115#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~116#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~117#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~118#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~119#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~120#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~121#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~122#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~123#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~124#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~125#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~126#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~127#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~128#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~129#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~130#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~131#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~132#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~133#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~134#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~135#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~136#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~137#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~138#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~139#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~140#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~141#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~142#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~143#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~144#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~145#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~146#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~147#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~148#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~149#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~150#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~151#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~152#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~153#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~154#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~155#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~156#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~157#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~158#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~159#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~160#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~161#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~162#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~163#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~164#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~165#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~166#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~167#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~168#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~169#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~170#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~171#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~172#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~173#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~174#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~175#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~176#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~177#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~178#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~179#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~180#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~181#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~182#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~183#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~184#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~185#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~186#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~187#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~188#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~189#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~190#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~191#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~192#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~193#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~194#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~195#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~196#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~197#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~198#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~199#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~200#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~201#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~202#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~203#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~204#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~205#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~206#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~207#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~208#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~209#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~210#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~211#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~212#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~213#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~214#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~215#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~216#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~217#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~218#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~219#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~220#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~221#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~222#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~223#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~224#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneWire_PV~225#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneLengthSide_PV~226#0"
+  },
+  {
+   "mother": "volTPCShieldPlane",
+   "volume": "volTPCShieldPlaneLengthSide_PV~227#0"
+  },
+  {
+   "mother": "volAuxDetPunchPaddles",
+   "volume": "volAuxDetSensitivePunchUL_PV~0#0"
+  },
+  {
+   "mother": "volAuxDetPunchPaddles",
+   "volume": "volAuxDetSensitivePunchLR_PV~1#0"
+  },
+  {
+   "mother": "volAuxDetPunchPaddles",
+   "volume": "volAuxDetSensitivePunchUR_PV~2#0"
+  },
+  {
+   "mother": "volAuxDetPunchPaddles",
+   "volume": "volAuxDetSensitivePunchLL_PV~3#0"
+  }
+ ],
+ "check_s": 4.21
+}

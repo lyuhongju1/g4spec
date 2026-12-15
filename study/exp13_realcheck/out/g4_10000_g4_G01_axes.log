@@ -1,0 +1,26 @@
+G4GDML: Reading 'axes.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+G4GDML: Reading solids...
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomSolids1001
+      issued by : G4TessellatedSolid::SetSolidClosed()
+Defects in solid: Arrow - some facets have wrong orientation!
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'axes.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+@@CHECK TOP pvXAxis~0#0
+@@CHECK TOP vYBox_PV~1#0
+@@CHECK TOP vZBox_PV~2#0
+@@CHECK TOP vOrigin_PV~3#0
+@@CHECK TOP vArrow_PV~4#0
+@@CHECK TOP vArrow_PV~5#0
+@@CHECK TOP vArrow_PV~6#0
+RESULT 7 placements 0 flagged 0.0 s

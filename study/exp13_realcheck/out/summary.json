@@ -1,0 +1,8243 @@
+{
+ "dune_dune10kt_v1_nowires": {
+  "placements": 3714,
+  "checked_overlap": 3111,
+  "checked_containment": 3111,
+  "skipped_types": {
+   "G4SubtractionSolid": 603
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_assembly": {
+  "placements": 2,
+  "checked_overlap": 2,
+  "checked_containment": 2,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_auxiliary": {
+  "placements": 1,
+  "checked_overlap": 1,
+  "checked_containment": 1,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_axes": {
+  "placements": 7,
+  "checked_overlap": 4,
+  "checked_containment": 4,
+  "skipped_types": {
+   "G4TessellatedSolid": 3
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_block": {
+  "placements": 4,
+  "checked_overlap": 4,
+  "checked_containment": 4,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_divisionvol": {
+  "placements": 2,
+  "checked_overlap": 1,
+  "checked_containment": 1,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_entity": {
+  "placements": 1,
+  "checked_overlap": 1,
+  "checked_containment": 1,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_loop": {
+  "placements": 125,
+  "checked_overlap": 125,
+  "checked_containment": 125,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_mat_nist": {
+  "placements": 1,
+  "checked_overlap": 1,
+  "checked_containment": 1,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_matricesandloops": {
+  "placements": 9,
+  "checked_overlap": 8,
+  "checked_containment": 8,
+  "skipped_types": {
+   "G4Tet": 1
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 21,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 7,
+   ">=10 mm": 14
+  },
+  "g4_1000_all": 1,
+  "g4_1000_in_scope": 1,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 1,
+   ">=10 mm": 0
+  },
+  "both_1000": 1,
+  "g4spec_only_vs_1000": [
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~1#0",
+     "LoopVol_PV~2#0"
+    ],
+    25.452076485
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~4#0",
+     "LoopVol_PV~5#0"
+    ],
+    25.356077485
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~2#0",
+     "LoopVol_PV~3#0"
+    ],
+    25.158712275
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~1#0",
+     "LoopVol_PV~3#0"
+    ],
+    24.04716243
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~2#0",
+     "LoopVol_PV~4#0"
+    ],
+    22.743057253
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~3#0",
+     "LoopVol_PV~6#0"
+    ],
+    22.017140312
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~3#0",
+     "LoopVol_PV~5#0"
+    ],
+    21.6285969
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~2#0",
+     "LoopVol_PV~5#0"
+    ],
+    19.8966346
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~2#0",
+     "LoopVol_PV~6#0"
+    ],
+    14.005368364
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~1#0",
+     "LoopVol_PV~6#0"
+    ],
+    13.766748006
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~1#0",
+     "LoopVol_PV~4#0"
+    ],
+    12.779954945
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~5#0",
+     "LoopVol_PV~6#0"
+    ],
+    11.037994793
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~4#0",
+     "LoopVol_PV~6#0"
+    ],
+    10.007521672
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~7#0",
+     "LoopVol_PV~8#0"
+    ],
+    8.802950913
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~6#0",
+     "LoopVol_PV~7#0"
+    ],
+    6.305829256
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~1#0",
+     "LoopVol_PV~5#0"
+    ],
+    5.880290656
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~2#0",
+     "LoopVol_PV~7#0"
+    ],
+    5.432048124
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~3#0",
+     "LoopVol_PV~7#0"
+    ],
+    4.605536328
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~2#0",
+     "LoopVol_PV~8#0"
+    ],
+    2.761596763
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~1#0",
+     "LoopVol_PV~7#0"
+    ],
+    1.064968246
+   ]
+  ],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 7,
+   ">=10 mm": 13
+  },
+  "g4_10000_all": 16,
+  "g4_10000_in_scope": 16,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 2,
+   "1-10 mm": 14,
+   ">=10 mm": 0
+  },
+  "both_10000": 16,
+  "g4spec_only_vs_10000": [
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~1#0",
+     "LoopVol_PV~6#0"
+    ],
+    13.766748006
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~4#0",
+     "LoopVol_PV~6#0"
+    ],
+    10.007521672
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~2#0",
+     "LoopVol_PV~7#0"
+    ],
+    5.432048124
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~3#0",
+     "LoopVol_PV~7#0"
+    ],
+    4.605536328
+   ],
+   [
+    "overlap",
+    "World",
+    [
+     "LoopVol_PV~1#0",
+     "LoopVol_PV~7#0"
+    ],
+    1.064968246
+   ]
+  ],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 3,
+   ">=10 mm": 2
+  },
+  "g4_union_in_scope": 16,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_multiUnion": {
+  "placements": 1,
+  "checked_overlap": 0,
+  "checked_containment": 0,
+  "skipped_types": {
+   "G4MultiUnion": 1
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_opticalsurfaces": {
+  "placements": 2,
+  "checked_overlap": 2,
+  "checked_containment": 2,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_parameterized": {
+  "placements": 3,
+  "checked_overlap": 2,
+  "checked_containment": 2,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_pTube": {
+  "placements": 3,
+  "checked_overlap": 2,
+  "checked_containment": 2,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_replicated": {
+  "placements": 2,
+  "checked_overlap": 1,
+  "checked_containment": 1,
+  "skipped_types": {},
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_scale": {
+  "placements": 20,
+  "checked_overlap": 2,
+  "checked_containment": 2,
+  "skipped_types": {
+   "G4ReflectedSolid": 10,
+   "G4ExtrudedSolid": 8
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 1,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 1,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {
+   "overlap": 1
+  }
+ },
+ "g4_G01_scaledSolids": {
+  "placements": 16,
+  "checked_overlap": 0,
+  "checked_containment": 0,
+  "skipped_types": {
+   "G4ScaledSolid": 15,
+   "G4UnionSolid": 1
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_scaledTube": {
+  "placements": 20,
+  "checked_overlap": 1,
+  "checked_containment": 1,
+  "skipped_types": {
+   "G4ReflectedSolid": 10,
+   "G4ExtrudedSolid": 8,
+   "G4ScaledSolid": 1
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 1,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 1,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {
+   "overlap": 1
+  }
+ },
+ "g4_G01_solids": {
+  "placements": 26,
+  "checked_overlap": 6,
+  "checked_containment": 6,
+  "skipped_types": {
+   "G4Para": 1,
+   "G4Trap": 1,
+   "G4SubtractionSolid": 1,
+   "G4Polycone": 1,
+   "G4GenericPolycone": 1,
+   "G4Ellipsoid": 1,
+   "G4Tet": 1,
+   "G4TwistedBox": 1,
+   "G4TwistedTrd": 1,
+   "G4TwistedTrap": 1,
+   "G4TwistedTubs": 1,
+   "G4TessellatedSolid": 1,
+   "G4Torus": 1,
+   "G4Polyhedra": 2,
+   "G4Hype": 1,
+   "G4EllipticalTube": 1,
+   "G4EllipticalCone": 1,
+   "G4GenericTrap": 2
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "g4_G01_tess": {
+  "placements": 2,
+  "checked_overlap": 1,
+  "checked_containment": 1,
+  "skipped_types": {
+   "G4TessellatedSolid": 1
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 0,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 0,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {}
+ },
+ "lariat_lariat": {
+  "placements": 800,
+  "checked_overlap": 778,
+  "checked_containment": 774,
+  "skipped_types": {
+   "G4SubtractionSolid": 5,
+   "G4Trap": 4,
+   "G4UnionSolid": 7,
+   "G4ExtrudedSolid": 2,
+   "G4Ellipsoid": 2,
+   "G4Sphere (partial angles)": 2
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [
+   "more than 4000 close pairs of curved volumes inside 'LV:volTPCPlaneCollection'; the rest were not tested",
+   "more than 4000 close pairs of curved volumes inside 'LV:volTPCPlaneInduction'; the rest were not tested"
+  ],
+  "g4spec_findings": 1021,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 1014,
+   "0.1-1 mm": 2,
+   "1-10 mm": 1,
+   ">=10 mm": 4
+  },
+  "g4_1000_all": 785,
+  "g4_1000_in_scope": 780,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 1,
+   "1-100 um": 772,
+   "0.1-1 mm": 2,
+   "1-10 mm": 1,
+   ">=10 mm": 4
+  },
+  "both_1000": 744,
+  "g4spec_only_vs_1000": [
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire39_PV~39#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire16_PV~16#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire34_PV~34#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire34_PV~34#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire3_PV~3#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire7_PV~7#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire30_PV~30#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire30_PV~30#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire25_PV~25#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire39_PV~39#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire43_PV~43#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire17_PV~17#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire21_PV~21#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire29_PV~29#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire10_PV~10#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire43_PV~43#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire23_PV~23#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire19_PV~19#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire6_PV~6#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire11_PV~11#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire27_PV~27#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire10_PV~10#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire23_PV~23#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire45_PV~45#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire13_PV~13#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire29_PV~29#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire5_PV~5#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire6_PV~6#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire44_PV~44#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire27_PV~27#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire26_PV~26#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire37_PV~37#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire22_PV~22#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire13_PV~13#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire42_PV~42#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire22_PV~22#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire37_PV~37#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire5_PV~5#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire44_PV~44#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire33_PV~33#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire41_PV~41#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire32_PV~32#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire24_PV~24#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire4_PV~4#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire40_PV~40#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire41_PV~41#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire32_PV~32#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire24_PV~24#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire36_PV~36#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire42_PV~42#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire28_PV~28#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire8_PV~8#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire33_PV~33#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire35_PV~35#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire36_PV~36#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire0_PV~0#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire31_PV~31#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire14_PV~14#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire8_PV~8#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire4_PV~4#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire40_PV~40#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire18_PV~18#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire35_PV~35#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire28_PV~28#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire20_PV~20#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire9_PV~9#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire26_PV~26#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire12_PV~12#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire15_PV~15#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire14_PV~14#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire17_PV~17#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire38_PV~38#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire9_PV~9#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire18_PV~18#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire12_PV~12#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire15_PV~15#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire20_PV~20#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire19_PV~19#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire21_PV~21#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire11_PV~11#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~56#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~59#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~50#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~62#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~75#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire11_PV~11#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~66#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire41_PV~41#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~63#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire24_PV~24#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~50#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~74#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~48#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~62#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire0_PV~0#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire19_PV~19#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire1_PV~1#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire2_PV~2#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~57#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire45_PV~45#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~50#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~70#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~62#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire31_PV~31#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~69#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~52#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire41_PV~41#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire13_PV~13#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire35_PV~35#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~63#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~53#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~50#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~47#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~48#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire7_PV~7#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire32_PV~32#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire26_PV~26#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~74#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~48#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire22_PV~22#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~54#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~57#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~63#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~66#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire44_PV~44#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~72#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~56#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~69#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~66#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire3_PV~3#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire37_PV~37#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire18_PV~18#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire21_PV~21#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~68#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire21_PV~21#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWireCommon_PV~46#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~71#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire32_PV~32#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~46#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~48#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~63#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~72#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire44_PV~44#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~64#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~72#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~70#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~70#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire8_PV~8#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~52#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire43_PV~43#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWireCommon_PV~46#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~69#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~47#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~58#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire40_PV~40#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire29_PV~29#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire6_PV~6#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~64#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~74#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire26_PV~26#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~49#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire30_PV~30#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire43_PV~43#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire38_PV~38#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire18_PV~18#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire37_PV~37#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~69#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~60#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~58#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~49#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~71#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~73#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire40_PV~40#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~68#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~46#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire6_PV~6#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~61#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~64#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~57#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~75#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire20_PV~20#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire23_PV~23#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~64#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire27_PV~27#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~72#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire28_PV~28#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~71#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~46#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~73#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire9_PV~9#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~61#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~57#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire10_PV~10#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~73#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire17_PV~17#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~56#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~65#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire33_PV~33#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~49#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire39_PV~39#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire30_PV~30#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire28_PV~28#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~46#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~60#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire38_PV~38#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~67#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~49#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire9_PV~9#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~55#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~53#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire20_PV~20#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire23_PV~23#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~75#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire42_PV~42#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~73#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire25_PV~25#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire27_PV~27#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire33_PV~33#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~71#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire16_PV~16#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~54#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~67#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire14_PV~14#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire12_PV~12#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~53#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~47#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~52#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~51#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~56#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~68#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire39_PV~39#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire12_PV~12#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~55#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~47#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~55#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~65#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~58#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire42_PV~42#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire25_PV~25#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~67#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire5_PV~5#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~68#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~60#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire16_PV~16#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~59#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~75#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~59#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~65#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire24_PV~24#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire34_PV~34#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire15_PV~15#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~61#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~62#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~67#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire5_PV~5#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire19_PV~19#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~51#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~52#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire36_PV~36#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~60#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire45_PV~45#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire31_PV~31#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~59#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire35_PV~35#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~53#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~55#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire34_PV~34#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire15_PV~15#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire2_PV~2#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~61#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~51#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~74#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire1_PV~1#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire36_PV~36#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire22_PV~22#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire4_PV~4#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~66#0"
+    ],
+    0.033464836
+   ]
+  ],
+  "g4_1000_only_in_scope": [
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire235_PV~235#0"
+    ],
+    0.035555300000000005
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire218_PV~218#0"
+    ],
+    0.0349017
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire238_PV~238#0"
+    ],
+    0.033537500000000005
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire236_PV~236#0"
+    ],
+    0.0308036
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire203_PV~203#0"
+    ],
+    0.0258859
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire239_PV~239#0"
+    ],
+    0.0257902
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire239_PV~239#0"
+    ],
+    0.025554900000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire237_PV~237#0"
+    ],
+    0.0249195
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~115#0"
+    ],
+    0.0224837
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire232_PV~232#0"
+    ],
+    0.0219879
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire194_PV~194#0"
+    ],
+    0.0203461
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire238_PV~238#0"
+    ],
+    0.019046
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire211_PV~211#0"
+    ],
+    0.0179465
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~130#0"
+    ],
+    0.0176435
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire234_PV~234#0"
+    ],
+    0.0153138
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire220_PV~220#0"
+    ],
+    0.0150629
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire237_PV~237#0"
+    ],
+    0.014367800000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire236_PV~236#0"
+    ],
+    0.0135189
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire222_PV~222#0"
+    ],
+    0.0126321
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~143#0"
+    ],
+    0.012597200000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~119#0"
+    ],
+    0.0116055
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire237_PV~237#0"
+    ],
+    0.0110426
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire232_PV~232#0"
+    ],
+    0.0101095
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~137#0"
+    ],
+    0.0100441
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~181#0"
+    ],
+    0.009820249999999999
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire206_PV~206#0"
+    ],
+    0.00751002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire223_PV~223#0"
+    ],
+    0.00524944
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~83#0"
+    ],
+    0.00449929
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire209_PV~209#0"
+    ],
+    0.00418478
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~161#0"
+    ],
+    0.004027040000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire205_PV~205#0"
+    ],
+    0.0035276900000000004
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire239_PV~239#0"
+    ],
+    0.00296055
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire234_PV~234#0"
+    ],
+    0.00115039
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire238_PV~238#0"
+    ],
+    0.00110796
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire231_PV~231#0"
+    ],
+    0.00105679
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire234_PV~234#0"
+    ],
+    2.30804e-06
+   ]
+  ],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 277,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 1129,
+  "g4_10000_in_scope": 1122,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 8,
+   "1-100 um": 1107,
+   "0.1-1 mm": 2,
+   "1-10 mm": 1,
+   ">=10 mm": 4
+  },
+  "both_10000": 867,
+  "g4spec_only_vs_10000": [
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire39_PV~39#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire34_PV~34#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire39_PV~39#0"
+    ],
+    0.049019826
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire43_PV~43#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire45_PV~45#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire43_PV~43#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire23_PV~23#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire45_PV~45#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire44_PV~44#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire27_PV~27#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire22_PV~22#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire42_PV~42#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire37_PV~37#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire33_PV~33#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire40_PV~40#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire32_PV~32#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire24_PV~24#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire42_PV~42#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire33_PV~33#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire35_PV~35#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire40_PV~40#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire31_PV~31#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire12_PV~12#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire14_PV~14#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire18_PV~18#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire38_PV~38#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire21_PV~21#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~240#0",
+     "volTPCWire11_PV~11#0"
+    ],
+    0.049019825
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~56#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~50#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~62#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~50#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire19_PV~19#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~57#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire45_PV~45#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~50#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire31_PV~31#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~52#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire41_PV~41#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire13_PV~13#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~53#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~50#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~51#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire32_PV~32#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire26_PV~26#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~74#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~57#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~63#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~72#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~66#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire44_PV~44#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~56#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~69#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~66#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~68#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~71#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire32_PV~32#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~46#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~48#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~54#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~72#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~64#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~72#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~70#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~52#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire43_PV~43#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~58#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire40_PV~40#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~64#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~74#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~49#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire30_PV~30#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire43_PV~43#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire38_PV~38#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire18_PV~18#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~60#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire21_PV~21#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~58#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~71#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~73#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire40_PV~40#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~57#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~61#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire20_PV~20#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire23_PV~23#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~64#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire17_PV~17#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire27_PV~27#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~72#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire28_PV~28#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~46#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~54#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~73#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire9_PV~9#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~57#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~61#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~73#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~56#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~65#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~49#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire39_PV~39#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire30_PV~30#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire28_PV~28#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~46#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~60#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire38_PV~38#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~67#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~49#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire9_PV~9#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~53#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire20_PV~20#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire23_PV~23#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~75#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire27_PV~27#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire16_PV~16#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~54#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire14_PV~14#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~58#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~52#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~51#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~56#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire39_PV~39#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire14_PV~14#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~55#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~47#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~65#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire42_PV~42#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire25_PV~25#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire5_PV~5#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire16_PV~16#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~75#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~59#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~65#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire24_PV~24#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire34_PV~34#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire15_PV~15#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~61#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~62#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~67#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire19_PV~19#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~51#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~52#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire36_PV~36#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire4_PV~4#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire45_PV~45#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire31_PV~31#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire13_PV~13#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~59#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~53#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire34_PV~34#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~61#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire36_PV~36#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWire2_PV~2#0"
+    ],
+    0.033464836
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~66#0"
+    ],
+    0.033464836
+   ]
+  ],
+  "g4_10000_only_in_scope": [
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire239_PV~239#0"
+    ],
+    0.0471003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire216_PV~216#0"
+    ],
+    0.046114600000000006
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire236_PV~236#0"
+    ],
+    0.0455112
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire236_PV~236#0"
+    ],
+    0.04528
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire212_PV~212#0"
+    ],
+    0.044653700000000004
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire196_PV~196#0"
+    ],
+    0.044606200000000006
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire228_PV~228#0"
+    ],
+    0.043207999999999996
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire238_PV~238#0"
+    ],
+    0.0429873
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire195_PV~195#0"
+    ],
+    0.0424816
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire231_PV~231#0"
+    ],
+    0.042353800000000004
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire198_PV~198#0"
+    ],
+    0.041862
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire239_PV~239#0"
+    ],
+    0.0416916
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire193_PV~193#0"
+    ],
+    0.039741500000000006
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire232_PV~232#0"
+    ],
+    0.037761
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire230_PV~230#0"
+    ],
+    0.037623
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire209_PV~209#0"
+    ],
+    0.0368481
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire238_PV~238#0"
+    ],
+    0.0368403
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire231_PV~231#0"
+    ],
+    0.0366218
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire227_PV~227#0"
+    ],
+    0.036421300000000004
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire215_PV~215#0"
+    ],
+    0.0364088
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire206_PV~206#0"
+    ],
+    0.035034
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire226_PV~226#0"
+    ],
+    0.0349662
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire209_PV~209#0"
+    ],
+    0.034540999999999995
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire219_PV~219#0"
+    ],
+    0.034526400000000006
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire237_PV~237#0"
+    ],
+    0.0335142
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire213_PV~213#0"
+    ],
+    0.033255400000000004
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire199_PV~199#0"
+    ],
+    0.0331941
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire199_PV~199#0"
+    ],
+    0.032355400000000006
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire227_PV~227#0"
+    ],
+    0.0322742
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire225_PV~225#0"
+    ],
+    0.0318643
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire226_PV~226#0"
+    ],
+    0.030442
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~79#0"
+    ],
+    0.030393899999999998
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire233_PV~233#0"
+    ],
+    0.0302311
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire238_PV~238#0"
+    ],
+    0.030152
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~126#0"
+    ],
+    0.029878900000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~101#0"
+    ],
+    0.029632000000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire219_PV~219#0"
+    ],
+    0.0295751
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire197_PV~197#0"
+    ],
+    0.0289007
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire234_PV~234#0"
+    ],
+    0.028629500000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~84#0"
+    ],
+    0.0281379
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~94#0"
+    ],
+    0.028083100000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire233_PV~233#0"
+    ],
+    0.028069
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~186#0"
+    ],
+    0.0276563
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~122#0"
+    ],
+    0.0275963
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~121#0"
+    ],
+    0.027433
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire224_PV~224#0"
+    ],
+    0.027318000000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire231_PV~231#0"
+    ],
+    0.0272468
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~177#0"
+    ],
+    0.0271845
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire230_PV~230#0"
+    ],
+    0.0270462
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire222_PV~222#0"
+    ],
+    0.0268339
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~159#0"
+    ],
+    0.0265723
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire233_PV~233#0"
+    ],
+    0.0265094
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire234_PV~234#0"
+    ],
+    0.026427700000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~136#0"
+    ],
+    0.0263847
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire234_PV~234#0"
+    ],
+    0.0262802
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire203_PV~203#0"
+    ],
+    0.0262622
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire208_PV~208#0"
+    ],
+    0.0259047
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire226_PV~226#0"
+    ],
+    0.0258734
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire229_PV~229#0"
+    ],
+    0.0255032
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~109#0"
+    ],
+    0.025460100000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire237_PV~237#0"
+    ],
+    0.025192
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire232_PV~232#0"
+    ],
+    0.0251373
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire223_PV~223#0"
+    ],
+    0.0249851
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire208_PV~208#0"
+    ],
+    0.024857900000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire239_PV~239#0"
+    ],
+    0.024637000000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~86#0"
+    ],
+    0.0245137
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire232_PV~232#0"
+    ],
+    0.0241271
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~149#0"
+    ],
+    0.024125499999999998
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~172#0"
+    ],
+    0.024113
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~141#0"
+    ],
+    0.0239869
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire216_PV~216#0"
+    ],
+    0.023933199999999998
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~179#0"
+    ],
+    0.023927600000000004
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~138#0"
+    ],
+    0.0235901
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire214_PV~214#0"
+    ],
+    0.02346
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~163#0"
+    ],
+    0.023174600000000004
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~167#0"
+    ],
+    0.022833
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire223_PV~223#0"
+    ],
+    0.0224748
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~110#0"
+    ],
+    0.0223058
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~136#0"
+    ],
+    0.0216935
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~103#0"
+    ],
+    0.0216349
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire228_PV~228#0"
+    ],
+    0.021447
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire237_PV~237#0"
+    ],
+    0.021014
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire225_PV~225#0"
+    ],
+    0.0209838
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~179#0"
+    ],
+    0.0208848
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire236_PV~236#0"
+    ],
+    0.020634200000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire221_PV~221#0"
+    ],
+    0.0206141
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~85#0"
+    ],
+    0.020585799999999998
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~102#0"
+    ],
+    0.0204346
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire204_PV~204#0"
+    ],
+    0.020413900000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~114#0"
+    ],
+    0.020305700000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire221_PV~221#0"
+    ],
+    0.0201452
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire202_PV~202#0"
+    ],
+    0.0197594
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~95#0"
+    ],
+    0.0196591
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire206_PV~206#0"
+    ],
+    0.0195619
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~139#0"
+    ],
+    0.019471699999999998
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire224_PV~224#0"
+    ],
+    0.0194678
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire235_PV~235#0"
+    ],
+    0.0193587
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~184#0"
+    ],
+    0.0193066
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire213_PV~213#0"
+    ],
+    0.0193033
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~189#0"
+    ],
+    0.0192649
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire239_PV~239#0"
+    ],
+    0.0191756
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~143#0"
+    ],
+    0.0190337
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~149#0"
+    ],
+    0.0190303
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~78#0"
+    ],
+    0.019017600000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire193_PV~193#0"
+    ],
+    0.018956700000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~173#0"
+    ],
+    0.018921900000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~77#0"
+    ],
+    0.0188754
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire235_PV~235#0"
+    ],
+    0.0188627
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~121#0"
+    ],
+    0.018859300000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire200_PV~200#0"
+    ],
+    0.018666799999999997
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire229_PV~229#0"
+    ],
+    0.018339400000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire201_PV~201#0"
+    ],
+    0.018328900000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~77#0"
+    ],
+    0.0182534
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~108#0"
+    ],
+    0.018053200000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~152#0"
+    ],
+    0.017970700000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~168#0"
+    ],
+    0.0179626
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~117#0"
+    ],
+    0.017933700000000004
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire220_PV~220#0"
+    ],
+    0.0177115
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire207_PV~207#0"
+    ],
+    0.0176462
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~100#0"
+    ],
+    0.0175261
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~170#0"
+    ],
+    0.0175142
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire222_PV~222#0"
+    ],
+    0.0173616
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire233_PV~233#0"
+    ],
+    0.0172791
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire214_PV~214#0"
+    ],
+    0.017278300000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~122#0"
+    ],
+    0.0169557
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~190#0"
+    ],
+    0.0167042
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire235_PV~235#0"
+    ],
+    0.0166648
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire237_PV~237#0"
+    ],
+    0.0165383
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire231_PV~231#0"
+    ],
+    0.0162111
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~137#0"
+    ],
+    0.0161432
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~169#0"
+    ],
+    0.0161309
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~101#0"
+    ],
+    0.0158111
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire215_PV~215#0"
+    ],
+    0.0155865
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~155#0"
+    ],
+    0.0155762
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~167#0"
+    ],
+    0.0155217
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~113#0"
+    ],
+    0.0152912
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~92#0"
+    ],
+    0.0152538
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~111#0"
+    ],
+    0.0149796
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire227_PV~227#0"
+    ],
+    0.0149786
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~183#0"
+    ],
+    0.014966100000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~182#0"
+    ],
+    0.014888199999999999
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~118#0"
+    ],
+    0.0148232
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~180#0"
+    ],
+    0.0147938
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~146#0"
+    ],
+    0.0147111
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~123#0"
+    ],
+    0.0146212
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire198_PV~198#0"
+    ],
+    0.0145761
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire215_PV~215#0"
+    ],
+    0.014471500000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire197_PV~197#0"
+    ],
+    0.0144673
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire203_PV~203#0"
+    ],
+    0.014253700000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~144#0"
+    ],
+    0.0141267
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire218_PV~218#0"
+    ],
+    0.0138358
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire227_PV~227#0"
+    ],
+    0.013637600000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire224_PV~224#0"
+    ],
+    0.0136008
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~165#0"
+    ],
+    0.0135351
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire200_PV~200#0"
+    ],
+    0.0133613
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~93#0"
+    ],
+    0.013180500000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~170#0"
+    ],
+    0.0130176
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~84#0"
+    ],
+    0.0126693
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~152#0"
+    ],
+    0.0125046
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~186#0"
+    ],
+    0.0124797
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~134#0"
+    ],
+    0.0124632
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~89#0"
+    ],
+    0.012410299999999999
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~92#0"
+    ],
+    0.0123874
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire217_PV~217#0"
+    ],
+    0.012173400000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~102#0"
+    ],
+    0.0120123
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~115#0"
+    ],
+    0.0120064
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~150#0"
+    ],
+    0.0117354
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~106#0"
+    ],
+    0.011684400000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~98#0"
+    ],
+    0.0114707
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire225_PV~225#0"
+    ],
+    0.011432900000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire209_PV~209#0"
+    ],
+    0.011266700000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~166#0"
+    ],
+    0.0111741
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire223_PV~223#0"
+    ],
+    0.0109976
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire238_PV~238#0"
+    ],
+    0.0108326
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire198_PV~198#0"
+    ],
+    0.0106204
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~100#0"
+    ],
+    0.0106189
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~108#0"
+    ],
+    0.0104874
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire230_PV~230#0"
+    ],
+    0.0103308
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~86#0"
+    ],
+    0.0100692
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~79#0"
+    ],
+    0.0100588
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~145#0"
+    ],
+    0.0100365
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire232_PV~232#0"
+    ],
+    0.00977091
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire236_PV~236#0"
+    ],
+    0.00965961
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~114#0"
+    ],
+    0.00956372
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~147#0"
+    ],
+    0.0093475
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire234_PV~234#0"
+    ],
+    0.00931597
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~154#0"
+    ],
+    0.0092754
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire195_PV~195#0"
+    ],
+    0.00889935
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire199_PV~199#0"
+    ],
+    0.0087995
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~145#0"
+    ],
+    0.00875314
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~107#0"
+    ],
+    0.008722899999999999
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~124#0"
+    ],
+    0.00871398
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~98#0"
+    ],
+    0.008669280000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~162#0"
+    ],
+    0.00853699
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~135#0"
+    ],
+    0.00832992
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire217_PV~217#0"
+    ],
+    0.008246610000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~162#0"
+    ],
+    0.00821068
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire207_PV~207#0"
+    ],
+    0.008129200000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire230_PV~230#0"
+    ],
+    0.00808728
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire201_PV~201#0"
+    ],
+    0.00806474
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~179#0"
+    ],
+    0.00789643
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire226_PV~226#0"
+    ],
+    0.00784573
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~168#0"
+    ],
+    0.007840080000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~125#0"
+    ],
+    0.00741934
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~159#0"
+    ],
+    0.00734122
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~164#0"
+    ],
+    0.007325669999999999
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire192_PV~192#0"
+    ],
+    0.00719948
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire211_PV~211#0"
+    ],
+    0.006710079999999999
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~101#0"
+    ],
+    0.00658711
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire220_PV~220#0"
+    ],
+    0.00652301
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire221_PV~221#0"
+    ],
+    0.00617178
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~153#0"
+    ],
+    0.006161310000000001
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire229_PV~229#0"
+    ],
+    0.0061160500000000005
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~138#0"
+    ],
+    0.00603363
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~109#0"
+    ],
+    0.00602863
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~153#0"
+    ],
+    0.00570709
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~87#0"
+    ],
+    0.00542695
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire218_PV~218#0"
+    ],
+    0.0053779000000000006
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire223_PV~223#0"
+    ],
+    0.00534265
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~134#0"
+    ],
+    0.00530154
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~77#0"
+    ],
+    0.0052737
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~114#0"
+    ],
+    0.00523938
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~82#0"
+    ],
+    0.00508611
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~117#0"
+    ],
+    0.00499147
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~184#0"
+    ],
+    0.00465444
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire221_PV~221#0"
+    ],
+    0.0046244300000000006
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire235_PV~235#0"
+    ],
+    0.0046149500000000005
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire209_PV~209#0"
+    ],
+    0.00432113
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~136#0"
+    ],
+    0.00412893
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~135#0"
+    ],
+    0.0040450799999999995
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~102#0"
+    ],
+    0.0035735800000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~156#0"
+    ],
+    0.00336994
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire201_PV~201#0"
+    ],
+    0.00333657
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire196_PV~196#0"
+    ],
+    0.00324337
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~112#0"
+    ],
+    0.0031309800000000002
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~105#0"
+    ],
+    0.0031244000000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~186#0"
+    ],
+    0.00266189
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~141#0"
+    ],
+    0.00265048
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~166#0"
+    ],
+    0.0025564100000000003
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~178#0"
+    ],
+    0.00245799
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~158#0"
+    ],
+    0.00245116
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire204_PV~204#0"
+    ],
+    0.0023742
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWire219_PV~219#0"
+    ],
+    0.00235906
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire211_PV~211#0"
+    ],
+    0.00218058
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~98#0"
+    ],
+    0.0021241500000000004
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~130#0"
+    ],
+    0.00211827
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~114#0"
+    ],
+    0.00200106
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~88#0"
+    ],
+    0.00178749
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~96#0"
+    ],
+    0.0016535
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneLengthSide_PV~241#0",
+     "volTPCWire229_PV~229#0"
+    ],
+    0.00142463
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~175#0"
+    ],
+    0.00126899
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~83#0"
+    ],
+    0.000615018
+   ],
+   [
+    "overlap",
+    "volTPCPlaneCollection",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~121#0"
+    ],
+    0.000508725
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~243#0",
+     "volTPCWireCommon_PV~99#0"
+    ],
+    0.000113183
+   ],
+   [
+    "overlap",
+    "volTPCPlaneInduction",
+    [
+     "volTPCWPlaneWidthSide_PV~242#0",
+     "volTPCWireCommon_PV~127#0"
+    ],
+    1.1619400000000001e-05
+   ]
+  ],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 154,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 1146,
+  "g4_out_of_scope_10000_kinds": {
+   "overlap": 6,
+   "outside": 1
+  }
+ },
+ "ldmx_det_v15": {
+  "placements": 7840,
+  "checked_overlap": 6606,
+  "checked_containment": 518,
+  "skipped_types": {
+   "G4SubtractionSolid": 2,
+   "G4TessellatedSolid": 67,
+   "G4Polyhedra": 1120,
+   "G4ExtrudedSolid": 45
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 0,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 1,
+  "g4_1000_in_scope": 0,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 0,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 1,
+  "g4_10000_in_scope": 0,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 0,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 0,
+  "g4_out_of_scope_10000_kinds": {
+   "outside": 1
+  }
+ },
+ "microboone_microboonev12_nowires": {
+  "placements": 3945,
+  "checked_overlap": 3863,
+  "checked_containment": 293,
+  "skipped_types": {
+   "G4SubtractionSolid": 65,
+   "G4UnionSolid": 16,
+   "G4IntersectionSolid": 1
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 32,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 27,
+   ">=10 mm": 5
+  },
+  "g4_1000_all": 53,
+  "g4_1000_in_scope": 32,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 1,
+   "1-100 um": 0,
+   "0.1-1 mm": 19,
+   "1-10 mm": 10,
+   ">=10 mm": 2
+  },
+  "both_1000": 32,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 53,
+  "g4_10000_in_scope": 32,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 1,
+   "1-100 um": 0,
+   "0.1-1 mm": 18,
+   "1-10 mm": 11,
+   ">=10 mm": 2
+  },
+  "both_10000": 32,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 32,
+  "g4_out_of_scope_10000_kinds": {
+   "overlap": 9,
+   "outside": 12
+  }
+ },
+ "moller_mollerMother": {
+  "placements": 2496,
+  "checked_overlap": 981,
+  "checked_containment": 265,
+  "skipped_types": {
+   "G4SubtractionSolid": 625,
+   "G4Polycone": 104,
+   "G4UnionSolid": 155,
+   "G4ExtrudedSolid": 334,
+   "G4Trap": 2,
+   "G4GenericTrap": 287,
+   "G4Sphere (partial angles)": 8
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 1,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 1,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_1000_all": 35,
+  "g4_1000_in_scope": 1,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 1,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_1000": 1,
+  "g4spec_only_vs_1000": [],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 36,
+  "g4_10000_in_scope": 1,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 1,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "both_10000": 1,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 1,
+  "g4_out_of_scope_10000_kinds": {
+   "overlap": 35
+  }
+ },
+ "sbnd_sbnd_v02_06_nowires": {
+  "placements": 3303,
+  "checked_overlap": 3063,
+  "checked_containment": 2780,
+  "skipped_types": {
+   "G4SubtractionSolid": 213,
+   "G4UnionSolid": 25,
+   "G4Sphere (partial angles)": 2
+  },
+  "duplicate_pv_names_within_a_mother": 0,
+  "g4spec_truncation_warnings": [],
+  "g4spec_findings": 54,
+  "g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 22,
+   "1-10 mm": 12,
+   ">=10 mm": 20
+  },
+  "g4_1000_all": 935,
+  "g4_1000_in_scope": 50,
+  "g4_1000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 1,
+   "0.1-1 mm": 22,
+   "1-10 mm": 9,
+   ">=10 mm": 18
+  },
+  "both_1000": 50,
+  "g4spec_only_vs_1000": [
+   [
+    "outside",
+    "volTPC_West",
+    "volTPCPlane_U_PV~2#0",
+    1.5762
+   ],
+   [
+    "outside",
+    "volTPC_East",
+    "volTPCPlane_V_PV~1#0",
+    1.5762
+   ],
+   [
+    "outside",
+    "volTPC_West",
+    "volTPCPlane_V_PV~1#0",
+    1.5762
+   ],
+   [
+    "outside",
+    "volTPC_East",
+    "volTPCPlaneVert_PV~3#0",
+    1.5762
+   ]
+  ],
+  "g4_1000_only_in_scope": [],
+  "g4spec_only_vs_1000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 4,
+   ">=10 mm": 0
+  },
+  "g4_10000_all": 1706,
+  "g4_10000_in_scope": 54,
+  "g4_10000_in_scope_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 22,
+   "1-10 mm": 14,
+   ">=10 mm": 18
+  },
+  "both_10000": 54,
+  "g4spec_only_vs_10000": [],
+  "g4_10000_only_in_scope": [],
+  "g4spec_only_vs_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "g4_union_in_scope": 54,
+  "g4_out_of_scope_10000_kinds": {
+   "overlap": 1650,
+   "outside": 2
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "file": "assembly.gdml",
+ "stats": {
+  "placements": 2,
+  "placements_checked_overlap": 2,
+  "placements_checked_containment": 2
+ },
+ "unique_logical_volumes": 2,
+ "skipped_solid_types": {},
+ "coverage": {
+  "World": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "av_1_impr_1_TubeVol_pv_0~0#1",
+    "av_1_impr_1_TubeVol_pv_1~1#2"
+   ],
+   "all": [
+    "av_1_impr_1_TubeVol_pv_0~0#1",
+    "av_1_impr_1_TubeVol_pv_1~1#2"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 0,
+  "G4Tubs": 2
+ },
+ "issues": [],
+ "read_s": 0.02,
+ "check_s": 0.02,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

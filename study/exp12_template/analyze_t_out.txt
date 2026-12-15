@@ -1,0 +1,34 @@
+runs graded: {'raw': 210, 'g4spec': 210, 'raw_guide': 210, 'raw_guide2': 210}
+== primary (families 1 to 5, both models pooled)
+raw_guide2 181/192 vs g4spec 182/192: Fisher p 1; tasks raw_guide2 ahead 3, behind 3, tied 26 of 32; Wilcoxon p 1; mean per-task difference -0.01 [-0.05, +0.04]
+raw_guide2 181/192 vs raw_guide 149/192: Fisher p 3e-06; tasks raw_guide2 ahead 13, behind 1, tied 18 of 32; Wilcoxon p 0.0014; mean per-task difference +0.17 [+0.08, +0.26]
+share of the raw_guide-to-g4spec gap closed: (181/192 - 149/192)/(182/192 - 149/192) = 0.97
+== secondary
+range families F1-F2 raw: 5/78
+range families F1-F2 g4spec: 69/78
+range families F1-F2 raw_guide: 37/78
+range families F1-F2 raw_guide2: 69/78
+raw per family {'F1': '4/48', 'F2': '1/30', 'F3': '16/42', 'F4': '17/48', 'F5': '4/24', 'F6': '5/18'}
+g4spec per family {'F1': '44/48', 'F2': '25/30', 'F3': '42/42', 'F4': '48/48', 'F5': '23/24', 'F6': '6/18'}
+raw_guide per family {'F1': '26/48', 'F2': '11/30', 'F3': '42/42', 'F4': '47/48', 'F5': '23/24', 'F6': '15/18'}
+raw_guide2 per family {'F1': '45/48', 'F2': '24/30', 'F3': '42/42', 'F4': '48/48', 'F5': '22/24', 'F6': '16/18'}
+gpt-oss-120b | raw 31/96, median turns 22, median s 357, 50-turn runs 2, $1.03 | g4spec 87/96, median turns 10, median s 98, 50-turn runs 0, $0.38 | raw_guide 63/96, median turns 3, median s 69, 50-turn runs 0, $0.14 | raw_guide2 86/96, median turns 3, median s 72, 50-turn runs 0, $0.12
+qwen3.6-27b | raw 11/96, median turns 50, median s 641, 50-turn runs 84, $43.69 | g4spec 95/96, median turns 14, median s 158, 50-turn runs 1, $13.98 | raw_guide 86/96, median turns 6, median s 227, 50-turn runs 0, $13.42 | raw_guide2 95/96, median turns 3, median s 111, 50-turn runs 0, $8.18
+family 6 raw: 5/18; verdicts F1-5 {'false_alarm': 34, 'wrong': 26, 'no_answer': 90, 'correct': 42}
+family 6 g4spec: 6/18; verdicts F1-5 {'correct': 182, 'wrong': 8, 'false_alarm': 1, 'no_answer': 1}
+family 6 raw_guide: 15/18; verdicts F1-5 {'wrong': 42, 'correct': 149, 'false_alarm': 1}
+family 6 raw_guide2: 16/18; verdicts F1-5 {'correct': 181, 'wrong': 10, 'false_alarm': 1}
+== raw_guide2 misses (all families)
+  openai_gpt-oss-120b__raw_guide2__f1_fe_70mev__r1 wrong raw=8.3 mm ref=7.686
+  openai_gpt-oss-120b__raw_guide2__f1_polyethylene_30mev__r1 wrong raw=9.3 mm ref=8.759
+  openai_gpt-oss-120b__raw_guide2__f2_cesium_iodide_15mev__r1 wrong raw=1350 µm ref=132
+  openai_gpt-oss-120b__raw_guide2__f2_ge_15mev__r1 wrong raw=83 µm ref=88
+  openai_gpt-oss-120b__raw_guide2__f2_kapton_15mev__r0 wrong raw=160 um ref=172.9
+  openai_gpt-oss-120b__raw_guide2__f2_kapton_15mev__r1 wrong raw=162.5 um ref=172.9
+  openai_gpt-oss-120b__raw_guide2__f2_kapton_15mev__r2 wrong raw=160 um ref=172.9
+  openai_gpt-oss-120b__raw_guide2__f2_mylar_15mev__r2 wrong raw=57.5 µm ref=172.1
+  openai_gpt-oss-120b__raw_guide2__f5_b4a_gap__r0 wrong raw=0.18 MeV per electron ref=14.31
+  openai_gpt-oss-120b__raw_guide2__f5_testem11_si__r0 false_alarm raw=none ref=447.3
+  qwen_qwen3.6-27b__raw_guide2__f1_ag_200mev__r1 wrong raw=3.75 cm ref=4.109
+  qwen_qwen3.6-27b__raw_guide2__f6_field_p__r1 no_answer raw=None ref=17.21
+  qwen_qwen3.6-27b__raw_guide2__f6_field_p__r2 no_answer raw=None ref=17.21

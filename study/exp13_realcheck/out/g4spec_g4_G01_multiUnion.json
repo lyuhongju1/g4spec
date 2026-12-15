@@ -1,0 +1,34 @@
+{
+ "file": "multiUnion.gdml",
+ "stats": {
+  "placements": 1,
+  "skipped_unsupported_solid": 1
+ },
+ "unique_logical_volumes": 2,
+ "skipped_solid_types": {
+  "G4MultiUnion": 1
+ },
+ "coverage": {
+  "TOP": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [],
+   "all": [
+    "lvCube_phys~0#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 0,
+  "G4MultiUnion": 1
+ },
+ "issues": [],
+ "read_s": 0.03,
+ "check_s": 0.02,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

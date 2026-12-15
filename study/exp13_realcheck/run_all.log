@@ -1,0 +1,70 @@
+11:39:53 g4spec sbnd_sbnd_v02_06_nowires RESULT {"stats": {"placements": 3303, "skipped_unsupported_solid": 240, "placements_checked_overlap": 3063, "placements_checked_containment": 2780, "mothers_unsupported": 5}, "check_s": 0.71} 54 issue
+11:39:54 g4 1000 sbnd_sbnd_v02_06_nowires RESULT 3303 placements 366 flagged 0.4 s
+11:39:57 g4 10000 sbnd_sbnd_v02_06_nowires RESULT 3303 placements 392 flagged 2.3 s
+11:40:00 g4spec microboone_microboonev12_nowires RESULT {"stats": {"placements": 3945, "skipped_unsupported_solid": 82, "placements_checked_overlap": 3863, "placements_checked_containment": 293, "mothers_unsupported": 3}, "check_s": 1.03} 32 issues
+11:40:02 g4 1000 microboone_microboonev12_nowires RESULT 3945 placements 85 flagged 0.8 s
+11:40:06 g4 10000 microboone_microboonev12_nowires RESULT 3945 placements 90 flagged 3.0 s
+11:40:10 g4spec lariat_lariat RESULT {"stats": {"placements": 800, "placements_checked_overlap": 778, "placements_checked_containment": 774, "skipped_unsupported_solid": 22, "mothers_unsupported": 1}, "check_s": 3.17} 1023 issues
+11:40:11 g4 1000 lariat_lariat RESULT 800 placements 724 flagged 0.4 s
+11:40:16 g4 10000 lariat_lariat RESULT 800 placements 727 flagged 4.2 s
+11:40:18 g4spec dune_dune10kt_v1_nowires RESULT {"stats": {"placements": 3714, "placements_checked_overlap": 3111, "placements_checked_containment": 3111, "skipped_unsupported_solid": 603}, "check_s": 0.3} 0 issues
+11:40:20 g4 1000 dune_dune10kt_v1_nowires RESULT 3714 placements 0 flagged 0.6 s
+11:40:23 g4 10000 dune_dune10kt_v1_nowires RESULT 3714 placements 0 flagged 3.0 s
+11:40:25 g4spec g4_G01_assembly RESULT {"stats": {"placements": 2, "placements_checked_overlap": 2, "placements_checked_containment": 2}, "check_s": 0.02} 0 issues
+11:40:25 g4 1000 g4_G01_assembly RESULT 2 placements 0 flagged 0.0 s
+11:40:26 g4 10000 g4_G01_assembly RESULT 2 placements 0 flagged 0.0 s
+11:40:28 g4spec g4_G01_auxiliary RESULT {"stats": {"placements": 1, "placements_checked_overlap": 1, "placements_checked_containment": 1}, "check_s": 0.02} 0 issues
+11:40:28 g4 1000 g4_G01_auxiliary RESULT 1 placements 0 flagged 0.0 s
+11:40:29 g4 10000 g4_G01_auxiliary RESULT 1 placements 0 flagged 0.0 s
+11:40:31 g4spec g4_G01_axes RESULT {"stats": {"placements": 7, "placements_checked_overlap": 4, "placements_checked_containment": 4, "skipped_unsupported_solid": 3}, "check_s": 0.02} 0 issues
+11:40:31 g4 1000 g4_G01_axes RESULT 7 placements 0 flagged 0.0 s
+11:40:32 g4 10000 g4_G01_axes RESULT 7 placements 0 flagged 0.0 s
+11:40:34 g4spec g4_G01_block RESULT {"stats": {"placements": 4, "placements_checked_overlap": 4, "placements_checked_containment": 4}, "check_s": 0.02} 0 issues
+11:40:34 g4 1000 g4_G01_block RESULT 4 placements 0 flagged 0.0 s
+11:40:35 g4 10000 g4_G01_block RESULT 4 placements 0 flagged 0.0 s
+11:40:36 g4spec g4_G01_divisionvol RESULT {"stats": {"placements": 2, "placements_checked_overlap": 1, "placements_checked_containment": 1, "skipped_replica_or_param": 1}, "check_s": 0.01} 0 issues
+11:40:37 g4 1000 g4_G01_divisionvol RESULT 1 placements 0 flagged 0.0 s
+11:40:38 g4 10000 g4_G01_divisionvol RESULT 1 placements 0 flagged 0.0 s
+11:40:39 g4spec g4_G01_entity RESULT {"stats": {"placements": 1, "placements_checked_overlap": 1, "placements_checked_containment": 1}, "check_s": 0.01} 0 issues
+11:40:40 g4 1000 g4_G01_entity RESULT 1 placements 0 flagged 0.0 s
+11:40:41 g4 10000 g4_G01_entity RESULT 1 placements 0 flagged 0.0 s
+11:40:42 g4spec g4_G01_loop RESULT {"stats": {"placements": 125, "placements_checked_overlap": 125, "placements_checked_containment": 125}, "check_s": 0.02} 0 issues
+11:40:43 g4 1000 g4_G01_loop RESULT 125 placements 0 flagged 0.0 s
+11:40:44 g4 10000 g4_G01_loop RESULT 125 placements 0 flagged 0.1 s
+11:40:45 g4spec g4_G01_mat_nist RESULT {"stats": {"placements": 1, "placements_checked_overlap": 1, "placements_checked_containment": 1}, "check_s": 0.02} 0 issues
+11:40:46 g4 1000 g4_G01_mat_nist RESULT 1 placements 0 flagged 0.0 s
+11:40:47 g4 10000 g4_G01_mat_nist RESULT 1 placements 0 flagged 0.0 s
+11:40:48 g4spec g4_G01_matricesandloops RESULT {"stats": {"placements": 9, "skipped_unsupported_solid": 1, "placements_checked_overlap": 8, "placements_checked_containment": 8}, "check_s": 0.03} 21 issues
+11:40:49 g4 1000 g4_G01_matricesandloops RESULT 9 placements 1 flagged 0.0 s
+11:40:50 g4 10000 g4_G01_matricesandloops RESULT 9 placements 8 flagged 0.0 s
+11:40:51 g4spec g4_G01_multiUnion RESULT {"stats": {"placements": 1, "skipped_unsupported_solid": 1}, "check_s": 0.02} 0 issues
+11:40:52 g4 1000 g4_G01_multiUnion RESULT 1 placements 0 flagged 0.0 s
+11:40:53 g4 10000 g4_G01_multiUnion RESULT 1 placements 0 flagged 0.0 s
+11:40:54 g4spec g4_G01_opticalsurfaces RESULT {"stats": {"placements": 2, "placements_checked_overlap": 2, "placements_checked_containment": 2}, "check_s": 0.02} 0 issues
+11:40:55 g4 1000 g4_G01_opticalsurfaces RESULT 2 placements 0 flagged 0.0 s
+11:40:56 g4 10000 g4_G01_opticalsurfaces RESULT 2 placements 0 flagged 0.0 s
+11:40:57 g4spec g4_G01_parameterized RESULT {"stats": {"placements": 3, "placements_checked_overlap": 2, "placements_checked_containment": 2, "skipped_replica_or_param": 1}, "check_s": 0.01} 0 issues
+11:40:58 g4 1000 g4_G01_parameterized RESULT 2 placements 0 flagged 0.0 s
+11:40:59 g4 10000 g4_G01_parameterized RESULT 2 placements 0 flagged 0.0 s
+11:41:00 g4spec g4_G01_pTube RESULT {"stats": {"placements": 3, "placements_checked_overlap": 2, "placements_checked_containment": 2, "skipped_replica_or_param": 1}, "check_s": 0.02} 0 issues
+11:41:01 g4 1000 g4_G01_pTube RESULT 2 placements 0 flagged 0.0 s
+11:41:02 g4 10000 g4_G01_pTube RESULT 2 placements 0 flagged 0.0 s
+11:41:03 g4spec g4_G01_replicated RESULT {"stats": {"placements": 2, "placements_checked_overlap": 1, "placements_checked_containment": 1, "skipped_replica_or_param": 1}, "check_s": 0.02} 0 issues
+11:41:04 g4 1000 g4_G01_replicated RESULT 1 placements 0 flagged 0.0 s
+11:41:05 g4 10000 g4_G01_replicated RESULT 1 placements 0 flagged 0.0 s
+11:41:06 g4spec g4_G01_scale RESULT {"stats": {"placements": 20, "placements_checked_overlap": 2, "placements_checked_containment": 2, "skipped_unsupported_solid": 18, "mothers_unsupported": 2}, "check_s": 0.01} 0 issues
+11:41:07 g4 1000 g4_G01_scale RESULT 20 placements 2 flagged 0.0 s
+11:41:08 g4 10000 g4_G01_scale RESULT 20 placements 2 flagged 0.0 s
+11:41:09 g4spec g4_G01_scaledSolids RESULT {"stats": {"placements": 16, "skipped_unsupported_solid": 16}, "check_s": 0.02} 0 issues
+11:41:10 g4 1000 g4_G01_scaledSolids RESULT 16 placements 0 flagged 0.0 s
+11:41:10 g4 10000 g4_G01_scaledSolids RESULT 16 placements 0 flagged 0.0 s
+11:41:12 g4spec g4_G01_scaledTube RESULT {"stats": {"placements": 20, "placements_checked_overlap": 1, "placements_checked_containment": 1, "skipped_unsupported_solid": 19, "mothers_unsupported": 3}, "check_s": 0.01} 0 issues
+11:41:13 g4 1000 g4_G01_scaledTube RESULT 20 placements 2 flagged 0.0 s
+11:41:13 g4 10000 g4_G01_scaledTube RESULT 20 placements 2 flagged 0.0 s
+11:41:15 g4spec g4_G01_solids RESULT {"stats": {"placements": 26, "placements_checked_overlap": 6, "placements_checked_containment": 6, "skipped_unsupported_solid": 20}, "check_s": 0.02} 0 issues
+11:41:15 g4 1000 g4_G01_solids RESULT 26 placements 0 flagged 0.0 s
+11:41:16 g4 10000 g4_G01_solids RESULT 26 placements 0 flagged 0.0 s
+11:41:18 g4spec g4_G01_tess RESULT {"stats": {"placements": 2, "placements_checked_overlap": 1, "placements_checked_containment": 1, "skipped_unsupported_solid": 1}, "check_s": 0.01} 0 issues
+11:41:18 g4 1000 g4_G01_tess RESULT 2 placements 0 flagged 0.0 s
+11:41:19 g4 10000 g4_G01_tess RESULT 2 placements 0 flagged 0.0 s
+ALLDONE

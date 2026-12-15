@@ -1,0 +1,278 @@
+{
+ "g4_G01_matricesandloops": {
+  "findings_any_run": 21,
+  "disputed": 20,
+  "confirmed": 21,
+  "unconfirmed": 0,
+  "new_at_1e6_not_in_any_run": 0,
+  "g4spec": {
+   "reported": 21,
+   "confirmed": 21,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4spec_nolimits": {
+   "reported": 21,
+   "confirmed": 21,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4_1000": {
+   "reported": 1,
+   "confirmed": 1,
+   "missed": 20,
+   "unconfirmed": 0
+  },
+  "g4_10000": {
+   "reported": 16,
+   "confirmed": 16,
+   "missed": 5,
+   "unconfirmed": 0
+  },
+  "unconfirmed_examples": [],
+  "missed_by_g4_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 3,
+   ">=10 mm": 2
+  },
+  "missed_by_g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  }
+ },
+ "sbnd_sbnd_v02_06_nowires": {
+  "findings_any_run": 54,
+  "disputed": 4,
+  "confirmed": 54,
+  "unconfirmed": 0,
+  "new_at_1e6_not_in_any_run": 0,
+  "g4spec": {
+   "reported": 54,
+   "confirmed": 54,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4spec_nolimits": {
+   "reported": 54,
+   "confirmed": 54,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4_1000": {
+   "reported": 50,
+   "confirmed": 50,
+   "missed": 4,
+   "unconfirmed": 0
+  },
+  "g4_10000": {
+   "reported": 54,
+   "confirmed": 54,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "unconfirmed_examples": [],
+  "missed_by_g4_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "missed_by_g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  }
+ },
+ "lariat_lariat": {
+  "findings_any_run": 1677,
+  "disputed": 944,
+  "confirmed": 1677,
+  "unconfirmed": 0,
+  "new_at_1e6_not_in_any_run": 0,
+  "g4spec": {
+   "reported": 1021,
+   "confirmed": 1021,
+   "missed": 656,
+   "unconfirmed": 0
+  },
+  "g4spec_nolimits": {
+   "reported": 1677,
+   "confirmed": 1677,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4_1000": {
+   "reported": 780,
+   "confirmed": 780,
+   "missed": 897,
+   "unconfirmed": 0
+  },
+  "g4_10000": {
+   "reported": 1122,
+   "confirmed": 1122,
+   "missed": 555,
+   "unconfirmed": 0
+  },
+  "unconfirmed_examples": [],
+  "missed_by_g4_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 555,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "missed_by_g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 656,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  }
+ },
+ "microboone_microboonev12_nowires": {
+  "findings_any_run": 32,
+  "disputed": 0,
+  "confirmed": 32,
+  "unconfirmed": 0,
+  "new_at_1e6_not_in_any_run": 0,
+  "g4spec": {
+   "reported": 32,
+   "confirmed": 32,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4spec_nolimits": {
+   "reported": 32,
+   "confirmed": 32,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4_1000": {
+   "reported": 32,
+   "confirmed": 32,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4_10000": {
+   "reported": 32,
+   "confirmed": 32,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "unconfirmed_examples": [],
+  "missed_by_g4_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "missed_by_g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  }
+ },
+ "moller_mollerMother": {
+  "findings_any_run": 1,
+  "disputed": 0,
+  "confirmed": 1,
+  "unconfirmed": 0,
+  "new_at_1e6_not_in_any_run": 0,
+  "g4spec": {
+   "reported": 1,
+   "confirmed": 1,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4spec_nolimits": {
+   "reported": 1,
+   "confirmed": 1,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4_1000": {
+   "reported": 1,
+   "confirmed": 1,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4_10000": {
+   "reported": 1,
+   "confirmed": 1,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "unconfirmed_examples": [],
+  "missed_by_g4_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "missed_by_g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  }
+ },
+ "ldmx_det_v15": {
+  "findings_any_run": 0,
+  "disputed": 0,
+  "confirmed": 0,
+  "unconfirmed": 0,
+  "new_at_1e6_not_in_any_run": 0,
+  "g4spec": {
+   "reported": 0,
+   "confirmed": 0,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4spec_nolimits": {
+   "reported": 0,
+   "confirmed": 0,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4_1000": {
+   "reported": 0,
+   "confirmed": 0,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "g4_10000": {
+   "reported": 0,
+   "confirmed": 0,
+   "missed": 0,
+   "unconfirmed": 0
+  },
+  "unconfirmed_examples": [],
+  "missed_by_g4_10000_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  },
+  "missed_by_g4spec_depths": {
+   "<1 um": 0,
+   "1-100 um": 0,
+   "0.1-1 mm": 0,
+   "1-10 mm": 0,
+   ">=10 mm": 0
+  }
+ }
+}

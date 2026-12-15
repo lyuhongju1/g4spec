@@ -1,0 +1,17 @@
+{
+ "file": "scaledTube.gdml",
+ "resolution": 10000,
+ "placements": 20,
+ "skipped": 0,
+ "bad": [
+  {
+   "mother": "TOP",
+   "volume": "VMother_PV~0#0"
+  },
+  {
+   "mother": "TOP",
+   "volume": "VMother_refl_PV~1#0"
+  }
+ ],
+ "check_s": 0.02
+}

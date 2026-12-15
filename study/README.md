@@ -14,6 +14,8 @@ repository root.
 | `exp9_external/` | Tasks with external answer keys | task generator, candidate grids, NIST tables as downloaded, calibration, Geant4 example sources and reference simulations |
 | `exp10_guide/` | Raw bindings with a usage guide | the geant4-pybind guide, harness, runner, pre-registration and hash file, grading and analysis outputs, results |
 | `exp11_nocheck/` | g4spec with its checks switched off | the `sitecustomize.py` that disables the checks, harness, runner, re-validation of executed specifications, pre-registration and hash file, grading and analysis outputs, results |
+| `exp12_template/` | Raw bindings with a corrected-template guide | the corrected guide, harness, runner, pre-registration and hash file, grading and analysis outputs, results |
+| `exp13_realcheck/` | Published detector geometries | the GDML importer that feeds Geant4's volume tree to the g4spec checks, the Geant4 overlap-check and adjudication scripts, the source list with commits and hashes, a fetch script, release-history scan, all check outputs and results, and the count of agent runs that switched on Geant4's check |
 | `linux_replication/` | Linux replication | the non-agent experiments repeated on a Linux node |
 | `figures/` | Figures | plotting scripts and the figures |
 | `human_check/` | Blind grading check | hand-graded sample of 24 runs and its agreement with the script |
@@ -77,3 +79,14 @@ and the agreement (`RESULT.md`).
 The agent runs used Geant4 11.4.1 through geant4-pybind 0.1.3 on Windows 11, with g4spec 0.1.0 (0.1.1 for the
 external-key, guide and no-check experiments). Claude models were called through the Anthropic API; the open-weight models through
 OpenRouter. API keys are read from the environment and are not part of this repository.
+
+## Exp 12 and Exp 13 data
+
+The Exp 12 runs are in `transcripts/g4spec_agent_transcripts_exp12.tar.gz` (3 MB); extracting it from inside `study/`
+restores `exp12_template/main_t/` and the two folders of runs cut off by the host's low-memory guard. The paths in
+`exp12_template/PREREGISTRATION_T.sha256` resolve from `study/`.
+
+The published GDML files of Exp 13 are not redistributed. `exp13_realcheck/fetch_sources.py` downloads each from GitHub
+at the recorded commit and checks its SHA-256 against `data/sources.json` and `data2/sources.json`. Two earlier passes
+of the scan, before the duplicate-name fix and before Geant4's report limit was raised, are not included; their
+findings are superseded by `out/` and `adjudicate/`.

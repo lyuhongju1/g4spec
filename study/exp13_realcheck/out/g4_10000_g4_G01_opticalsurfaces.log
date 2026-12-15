@@ -1,0 +1,47 @@
+G4GDML: Reading 'opticalsurfaces.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : mat219
+      issued by : G4MaterialPropertiesTable::AddProperty()
+AddProperty warning. A material property vector must have more than one value.
+Unless you will later add an entry, this is an error.
+Property name: RINDEX
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : mat219
+      issued by : G4MaterialPropertiesTable::AddProperty()
+AddProperty warning. A material property vector must have more than one value.
+Unless you will later add an entry, this is an error.
+Property name: GROUPVEL
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+G4GDML: Reading solids...
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : mat219
+      issued by : G4MaterialPropertiesTable::AddProperty()
+AddProperty warning. A material property vector must have more than one value.
+Unless you will later add an entry, this is an error.
+Property name: REFLECTIVITY
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'opticalsurfaces.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+@@CHECK World pv1~0#0
+@@CHECK World pv2~1#0
+RESULT 2 placements 0 flagged 0.0 s

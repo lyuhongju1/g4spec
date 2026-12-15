@@ -1,0 +1,90 @@
+{
+ "file": "scale.gdml",
+ "stats": {
+  "placements": 20,
+  "placements_checked_overlap": 2,
+  "placements_checked_containment": 2,
+  "skipped_unsupported_solid": 18,
+  "mothers_unsupported": 2
+ },
+ "unique_logical_volumes": 7,
+ "skipped_solid_types": {
+  "G4ReflectedSolid": 10,
+  "G4ExtrudedSolid": 8
+ },
+ "coverage": {
+  "TOP": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "VMother_PV~0#0"
+   ],
+   "all": [
+    "VMother_PV~0#0",
+    "VMother_refl_PV~1#0"
+   ]
+  },
+  "VMother_refl": {
+   "mother_supported": false,
+   "mother_type": "G4ReflectedSolid",
+   "checked": [],
+   "all": [
+    "VDiamond_PV~0#0"
+   ]
+  },
+  "VDiamond_refl": {
+   "mother_supported": false,
+   "mother_type": "G4ReflectedSolid",
+   "checked": [],
+   "all": [
+    "VExtruded_PV~0#0",
+    "VExtruded_refl_PV~1#0",
+    "VExtruded_refl_PV~2#0",
+    "VExtruded_PV~3#0",
+    "VExtruded_refl_PV~4#0",
+    "VExtruded_PV~5#0",
+    "VExtruded_PV~6#0",
+    "VExtruded_refl_PV~7#0"
+   ]
+  },
+  "VMother": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "VDiamond_PV~0#0"
+   ],
+   "all": [
+    "VDiamond_PV~0#0"
+   ]
+  },
+  "VDiamond": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [],
+   "all": [
+    "VExtruded_PV~0#0",
+    "VExtruded_refl_PV~1#0",
+    "VExtruded_refl_PV~2#0",
+    "VExtruded_PV~3#0",
+    "VExtruded_refl_PV~4#0",
+    "VExtruded_PV~5#0",
+    "VExtruded_PV~6#0",
+    "VExtruded_refl_PV~7#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 2,
+  "G4ReflectedSolid": 10,
+  "G4ExtrudedSolid": 8
+ },
+ "issues": [],
+ "read_s": 0.02,
+ "check_s": 0.01,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

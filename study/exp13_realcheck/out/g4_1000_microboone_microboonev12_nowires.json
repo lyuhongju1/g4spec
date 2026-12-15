@@ -1,0 +1,349 @@
+{
+ "file": "microboonev12_nowires.gdml",
+ "resolution": 1000,
+ "placements": 3945,
+ "skipped": 0,
+ "bad": [
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volInsulation_PV~1#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volStandSubtraction_PV~5#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volStandSubtraction_PV~6#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volStandConcrete_PV~7#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volStandConcrete_PV~8#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_49_strip_0_PV~816#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_49_strip_15_PV~831#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_50_strip_0_PV~832#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_50_strip_15_PV~847#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_51_strip_0_PV~848#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_51_strip_15_PV~863#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_52_strip_0_PV~864#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_52_strip_15_PV~879#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_53_strip_0_PV~880#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_54_strip_0_PV~896#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_54_strip_15_PV~911#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_55_strip_15_PV~927#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_59_strip_15_PV~991#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_64_strip_0_PV~1056#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_64_strip_1_PV~1057#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_64_strip_2_PV~1058#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_66_strip_15_PV~1103#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_67_strip_0_PV~1104#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_68_strip_0_PV~1120#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_71_strip_0_PV~1168#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_71_strip_15_PV~1183#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volAuxDet_Module_72_strip_15_PV~1199#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_49_strip_0_PV~1984#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_49_strip_15_PV~1999#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_50_strip_0_PV~2000#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_50_strip_15_PV~2015#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_51_strip_0_PV~2016#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_51_strip_15_PV~2031#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_52_strip_0_PV~2032#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_52_strip_15_PV~2047#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_53_strip_0_PV~2048#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_54_strip_0_PV~2064#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_54_strip_15_PV~2079#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_55_strip_15_PV~2095#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_59_strip_15_PV~2159#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_64_strip_0_PV~2224#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_64_strip_1_PV~2225#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_64_strip_2_PV~2226#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_66_strip_15_PV~2271#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_67_strip_0_PV~2272#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_68_strip_0_PV~2288#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_71_strip_0_PV~2336#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_71_strip_15_PV~2351#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_72_strip_15_PV~2367#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_49_strip_0_PV~3152#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_49_strip_15_PV~3167#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_50_strip_0_PV~3168#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_50_strip_15_PV~3183#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_51_strip_0_PV~3184#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_51_strip_15_PV~3199#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_52_strip_0_PV~3200#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_52_strip_15_PV~3215#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_53_strip_0_PV~3216#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_54_strip_0_PV~3232#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_54_strip_15_PV~3247#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_55_strip_15_PV~3263#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_59_strip_15_PV~3327#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_64_strip_0_PV~3392#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_64_strip_1_PV~3393#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_64_strip_2_PV~3394#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_66_strip_15_PV~3439#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_67_strip_0_PV~3440#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_68_strip_0_PV~3456#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_71_strip_0_PV~3504#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_71_strip_15_PV~3519#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volModule_72_strip_15_PV~3535#0"
+  },
+  {
+   "mother": "volPlatformSpace",
+   "volume": "volIBeam53_PV~34#0"
+  },
+  {
+   "mother": "volPlatformSpace",
+   "volume": "volIBeam53_PV~39#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMT_PV~31#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMT_PV~32#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMT_PV~38#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPaddle_PMT_PV~48#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPaddle_PMT_PV~50#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPaddle_PMT_PV~51#0"
+  },
+  {
+   "mother": "volPMT",
+   "volume": "vol_PMT_Lens_PV~4#0"
+  },
+  {
+   "mother": "volPMT",
+   "volume": "vol_PMT_Underside_PV~5#0"
+  },
+  {
+   "mother": "volRoofPlusBars",
+   "volume": "volConcreteDiscRoof_PV~1#0"
+  },
+  {
+   "mother": "volRoofPlusBars",
+   "volume": "volConcreteSteelBeam_PV~2#0"
+  },
+  {
+   "mother": "volRoofPlusBars",
+   "volume": "volConcreteSteelBeam_PV~3#0"
+  },
+  {
+   "mother": "volRoofPlusBars",
+   "volume": "volRemovableRoof_PV~4#0"
+  }
+ ],
+ "check_s": 0.82
+}

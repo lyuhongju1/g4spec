@@ -1,0 +1,13 @@
+{
+ "file": "detector.gdml",
+ "resolution": 1000,
+ "placements": 7840,
+ "skipped": 0,
+ "bad": [
+  {
+   "mother": "em_calorimeters",
+   "volume": "support_box_PV~0#0"
+  }
+ ],
+ "check_s": 3.16
+}

@@ -1,0 +1,521 @@
+G4GDML: Reading 'matricesandloops.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+G4GDML: Reading solids...
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'matricesandloops.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+@@CHECK World LoopVol_PV~1#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~1:0 (G4Box) with LoopVol_PV~2:0 (G4Box)
+          overlap at local point (-0.0175513,-38.7133,-6.2919) by 4.73245 mm  (max of 193 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~1:0 (G4Box) with LoopVol_PV~3:0 (G4Box)
+          overlap at local point (0.0423692,-23.8532,-1.76407) by 4.70763 mm  (max of 134 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~1:0 (G4Box) with LoopVol_PV~4:0 (G4Box)
+          overlap at local point (-0.00373288,-43.4696,6.02407) by 4.74627 mm  (max of 71 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~1:0 (G4Box) with LoopVol_PV~5:0 (G4Box)
+          overlap at local point (-1.32762,-47.9774,9.42284) by 3.42238 mm  (max of 20 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~1:0 (G4Box) with LoopVol_PV~6:0 (G4Box)
+          overlap at local point (-0.128803,-69.2747,0.000794438) by 4.6212 mm  (max of 90 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~1:0 (G4Box) with LoopVol_PV~7:0 (G4Box)
+          overlap at local point (3.95242,-64.4514,-5.37673) by 797.578 um  (max of 17 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK World LoopVol_PV~2#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~2:0 (G4Box) with LoopVol_PV~1:0 (G4Box)
+          overlap at local point (-0.0179038,-9.40911,3.63342) by 4.7321 mm  (max of 212 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~2:0 (G4Box) with LoopVol_PV~3:0 (G4Box)
+          overlap at local point (-0.0305183,16.5754,4.76437) by 4.71948 mm  (max of 238 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~2:0 (G4Box) with LoopVol_PV~4:0 (G4Box)
+          overlap at local point (0.021328,-11.098,-0.657085) by 4.72867 mm  (max of 127 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~2:0 (G4Box) with LoopVol_PV~5:0 (G4Box)
+          overlap at local point (-0.00675696,2.15226,-5.94445) by 4.74324 mm  (max of 104 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~2:0 (G4Box) with LoopVol_PV~6:0 (G4Box)
+          overlap at local point (-0.0380773,-6.22196,5.28365) by 4.71192 mm  (max of 118 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~2:0 (G4Box) with LoopVol_PV~7:0 (G4Box)
+          overlap at local point (0.0113884,-6.40738,-4.16117) by 4.73861 mm  (max of 78 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~2:0 (G4Box) with LoopVol_PV~8:0 (G4Box)
+          overlap at local point (2.12659,6.50554,-5.75671) by 2.62341 mm  (max of 53 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK World LoopVol_PV~3#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~3:0 (G4Box) with LoopVol_PV~1:0 (G4Box)
+          overlap at local point (-0.0144605,30.5433,7.30292) by 4.73554 mm  (max of 135 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~3:0 (G4Box) with LoopVol_PV~2:0 (G4Box)
+          overlap at local point (0.0527181,30.3743,-5.77331) by 4.69728 mm  (max of 216 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~3:0 (G4Box) with LoopVol_PV~4:0 (G4Box)
+          overlap at local point (-0.00185612,29.9544,7.13925) by 4.74814 mm  (max of 210 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~3:0 (G4Box) with LoopVol_PV~5:0 (G4Box)
+          overlap at local point (-0.0128825,18.2116,-8.63619) by 4.73712 mm  (max of 112 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~3:0 (G4Box) with LoopVol_PV~6:0 (G4Box)
+          overlap at local point (-0.371178,20.0482,8.07843) by 4.37882 mm  (max of 104 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~3:0 (G4Box) with LoopVol_PV~7:0 (G4Box)
+          overlap at local point (-1.75087,28.9564,10.1126) by 2.99913 mm  (max of 25 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK World LoopVol_PV~4#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~4:0 (G4Box) with LoopVol_PV~1:0 (G4Box)
+          overlap at local point (0.115023,41.4738,-1.66633) by 4.63498 mm  (max of 64 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~4:0 (G4Box) with LoopVol_PV~2:0 (G4Box)
+          overlap at local point (0.261958,36.6283,0.315572) by 4.48804 mm  (max of 114 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~4:0 (G4Box) with LoopVol_PV~3:0 (G4Box)
+          overlap at local point (-0.038147,28.4022,-2.33) by 4.71185 mm  (max of 244 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~4:0 (G4Box) with LoopVol_PV~5:0 (G4Box)
+          overlap at local point (-0.0254722,29.5895,-6.76307) by 4.72453 mm  (max of 221 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~4:0 (G4Box) with LoopVol_PV~6:0 (G4Box)
+          overlap at local point (0.0444456,30.2152,8.33196) by 4.70555 mm  (max of 50 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK World LoopVol_PV~5#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~5:0 (G4Box) with LoopVol_PV~1:0 (G4Box)
+          overlap at local point (0.747096,83.2784,-9.95634) by 3.54366 mm  (max of 24 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~5:0 (G4Box) with LoopVol_PV~2:0 (G4Box)
+          overlap at local point (-0.035161,60.3438,3.94298) by 4.71484 mm  (max of 104 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~5:0 (G4Box) with LoopVol_PV~3:0 (G4Box)
+          overlap at local point (0.0221519,50.097,0.714694) by 4.72785 mm  (max of 131 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~5:0 (G4Box) with LoopVol_PV~4:0 (G4Box)
+          overlap at local point (-0.0451075,35.9055,8.09213) by 4.70489 mm  (max of 263 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~5:0 (G4Box) with LoopVol_PV~6:0 (G4Box)
+          overlap at local point (-0.277628,51.7368,4.13321) by 4.47237 mm  (max of 124 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK World LoopVol_PV~6#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~6:0 (G4Box) with LoopVol_PV~1:0 (G4Box)
+          overlap at local point (0.17269,110.518,-7.08119) by 4.57731 mm  (max of 98 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~6:0 (G4Box) with LoopVol_PV~2:0 (G4Box)
+          overlap at local point (-0.0925944,92.0585,2.94569) by 4.65741 mm  (max of 84 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~6:0 (G4Box) with LoopVol_PV~3:0 (G4Box)
+          overlap at local point (-0.057858,74.5862,2.68152) by 4.69214 mm  (max of 124 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~6:0 (G4Box) with LoopVol_PV~4:0 (G4Box)
+          overlap at local point (0.0322026,46.197,-8.35402) by 4.7178 mm  (max of 66 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~6:0 (G4Box) with LoopVol_PV~5:0 (G4Box)
+          overlap at local point (-0.0226899,40.9733,-3.16849) by 4.72731 mm  (max of 136 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~6:0 (G4Box) with LoopVol_PV~7:0 (G4Box)
+          overlap at local point (0.397905,7.22463,9.26479) by 4.23521 mm  (max of 56 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK World LoopVol_PV~7#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~7:0 (G4Box) with LoopVol_PV~1:0 (G4Box)
+          overlap at local point (-4.01002,140.187,12.8294) by 670.583 um  (max of 8 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~7:0 (G4Box) with LoopVol_PV~2:0 (G4Box)
+          overlap at local point (0.289669,115.358,8.76896) by 4.46033 mm  (max of 64 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~7:0 (G4Box) with LoopVol_PV~3:0 (G4Box)
+          overlap at local point (-0.20807,86.3056,-9.98898) by 3.51102 mm  (max of 22 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~7:0 (G4Box) with LoopVol_PV~6:0 (G4Box)
+          overlap at local point (0.181807,2.73221,-9.38316) by 4.11684 mm  (max of 64 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~7:0 (G4Box) with LoopVol_PV~8:0 (G4Box)
+          overlap at local point (-0.576446,-1.53389,8.26804) by 4.17355 mm  (max of 59 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK World LoopVol_PV~8#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~8:0 (G4Box) with LoopVol_PV~2:0 (G4Box)
+          overlap at local point (2.63861,147.764,11.3337) by 2.11139 mm  (max of 36 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume LoopVol_PV~8:0 (G4Box) with LoopVol_PV~7:0 (G4Box)
+          overlap at local point (-0.238479,-3.71279,-6.54864) by 4.51152 mm  (max of 62 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+RESULT adjudicated 8

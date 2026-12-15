@@ -1,0 +1,1577 @@
+{
+ "file": "sbnd_v02_06_nowires.gdml",
+ "resolution": 10000,
+ "placements": 3303,
+ "skipped": 0,
+ "bad": [
+  {
+   "mother": "volWorld",
+   "volume": "volBuilding_PV~0#0"
+  },
+  {
+   "mother": "volWorld",
+   "volume": "volUndergrounds_PV~2#0"
+  },
+  {
+   "mother": "volWorld",
+   "volume": "volBuildingBase_PV~3#0"
+  },
+  {
+   "mother": "volWorld",
+   "volume": "volDetEnclosure_PV~5#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volTaggerNorth_PV~3#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volCryoPlywood_PV~9#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volCryoExt_PV~11#0"
+  },
+  {
+   "mother": "volCryoInsulation",
+   "volume": "volCryoLid_Larger_PV~0#0"
+  },
+  {
+   "mother": "volCryoInsulation",
+   "volume": "volCryoLid_Smaller_PV~1#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volCryoUllage_PV~0#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volFieldCage_PV~1#0"
+  },
+  {
+   "mother": "volTPC_West",
+   "volume": "volTPCPlane_V_PV~1#0"
+  },
+  {
+   "mother": "volTPC_West",
+   "volume": "volTPCPlane_U_PV~2#0"
+  },
+  {
+   "mother": "volTPC_West",
+   "volume": "volTPCPlaneVert_PV~3#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPAMesh_PV~1#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPAMesh_PV~2#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPAMesh_PV~3#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPAMesh_PV~4#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPAMesh_PV~13#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPAMesh_PV~14#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPAMesh_PV~15#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPAMesh_PV~16#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPA_FoilTPB_PV~17#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPA_FoilTPB_PV~18#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPA_FoilTPB_PV~19#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPA_FoilTPB_PV~20#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPA_FoilTPB_PV~29#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPA_FoilTPB_PV~30#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPA_FoilTPB_PV~31#0"
+  },
+  {
+   "mother": "volTPCActive",
+   "volume": "volCPA_FoilTPB_PV~32#0"
+  },
+  {
+   "mother": "volTPC_East",
+   "volume": "volTPCPlane_V_PV~1#0"
+  },
+  {
+   "mother": "volTPC_East",
+   "volume": "volTPCPlane_U_PV~2#0"
+  },
+  {
+   "mother": "volTPC_East",
+   "volume": "volTPCPlaneVert_PV~3#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~1#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~2#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~3#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~4#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~5#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~6#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~7#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~8#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~9#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~10#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~11#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~12#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~13#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~14#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~15#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~16#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~17#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~18#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~19#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~20#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~21#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~22#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~23#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~24#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~25#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~26#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~27#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~28#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~29#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~30#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~31#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~32#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~33#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~34#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~35#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~36#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~37#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~38#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~39#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~40#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~41#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~42#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~43#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~44#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~45#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~46#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~47#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~48#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~49#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~50#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~51#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~52#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~53#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~54#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~55#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~56#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~57#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~58#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~59#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~60#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~61#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~62#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~63#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~64#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~65#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~66#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~67#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~68#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~69#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~70#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~71#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~72#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~73#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~74#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~75#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~76#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~77#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~78#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~79#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~80#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~81#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~82#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~83#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~84#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~85#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~86#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~87#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~88#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~89#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~90#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~91#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~92#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~93#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~94#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~95#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~96#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~97#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~98#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~99#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~100#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~101#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~102#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~103#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~104#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~105#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~106#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~107#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~108#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~109#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~110#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~111#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~112#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~113#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~114#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~115#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~116#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~117#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~118#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~119#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~120#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~121#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~122#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~123#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~124#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~125#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~126#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~127#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~128#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~129#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~130#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~131#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~132#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~133#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~134#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~135#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~136#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~137#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~138#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~139#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~140#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~141#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~142#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~143#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~144#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~145#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~146#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~147#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~148#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~149#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~150#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~151#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~152#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~153#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~154#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~155#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~156#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~157#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~158#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~159#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~160#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~161#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~162#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~163#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~164#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~165#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~166#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~167#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~168#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~169#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~170#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~171#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~172#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~173#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~174#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~175#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~176#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~177#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~178#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~179#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~180#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~181#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~182#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~183#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~184#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~185#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~186#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~187#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~188#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~189#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~190#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~191#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~192#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~193#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~194#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~195#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~196#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~197#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~198#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~199#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~200#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~201#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~202#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~203#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~204#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~205#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~206#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~207#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~208#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~209#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~210#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~211#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~212#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~213#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~214#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~215#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~216#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~217#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~218#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~219#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~220#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~221#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~222#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~223#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~224#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~225#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~226#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~227#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~228#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~229#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~230#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~231#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~232#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~233#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~234#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~235#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~236#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~237#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~238#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~239#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~240#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~241#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~242#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~243#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~244#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~245#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~246#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~247#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~248#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~249#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~250#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~251#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~252#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~253#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~254#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~255#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~256#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~257#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~258#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~259#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~260#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~261#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_hor_PV~262#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~263#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_strip_ver_PV~264#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~265#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~266#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~267#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~268#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~269#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~270#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~271#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~272#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~273#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~274#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~275#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~276#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~277#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~278#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~279#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~280#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~281#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~282#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~283#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~284#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~285#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~286#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~287#0"
+  },
+  {
+   "mother": "volFieldCage",
+   "volume": "volFC_IStructure_PV~288#0"
+  },
+  {
+   "mother": "volTaggerBot",
+   "volume": "volCRTModule126_PV~6#126"
+  },
+  {
+   "mother": "volTaggerBot",
+   "volume": "volCRTModule127_PV~7#127"
+  },
+  {
+   "mother": "volTaggerBot",
+   "volume": "volCRTModule139_PV~19#139"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray145",
+   "volume": "AuxDetSensitiveCRTStrip2340~0#2340"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray144",
+   "volume": "AuxDetSensitiveCRTStrip2320~0#2320"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray143",
+   "volume": "AuxDetSensitiveCRTStrip2300~0#2300"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray142",
+   "volume": "AuxDetSensitiveCRTStrip2280~0#2280"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray141",
+   "volume": "AuxDetSensitiveCRTStrip2260~0#2260"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray140",
+   "volume": "AuxDetSensitiveCRTStrip2240~0#2240"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray139",
+   "volume": "AuxDetSensitiveCRTStrip2239~15#2239"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray138",
+   "volume": "AuxDetSensitiveCRTStrip2223~15#2223"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray137",
+   "volume": "AuxDetSensitiveCRTStrip2207~15#2207"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray136",
+   "volume": "AuxDetSensitiveCRTStrip2191~15#2191"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray135",
+   "volume": "AuxDetSensitiveCRTStrip2175~15#2175"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray134",
+   "volume": "AuxDetSensitiveCRTStrip2159~15#2159"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray133",
+   "volume": "AuxDetSensitiveCRTStrip2143~15#2143"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray132",
+   "volume": "AuxDetSensitiveCRTStrip2127~15#2127"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray131",
+   "volume": "AuxDetSensitiveCRTStrip2111~15#2111"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray130",
+   "volume": "AuxDetSensitiveCRTStrip2095~15#2095"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray129",
+   "volume": "AuxDetSensitiveCRTStrip2079~15#2079"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray128",
+   "volume": "AuxDetSensitiveCRTStrip2063~15#2063"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray127",
+   "volume": "AuxDetSensitiveCRTStrip2047~15#2047"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray126",
+   "volume": "AuxDetSensitiveCRTStrip2031~15#2031"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray125",
+   "volume": "AuxDetSensitiveCRTStrip2015~15#2015"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray124",
+   "volume": "AuxDetSensitiveCRTStrip1999~15#1999"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray123",
+   "volume": "AuxDetSensitiveCRTStrip1983~15#1983"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray122",
+   "volume": "AuxDetSensitiveCRTStrip1967~15#1967"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray121",
+   "volume": "AuxDetSensitiveCRTStrip1951~15#1951"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray120",
+   "volume": "AuxDetSensitiveCRTStrip1935~15#1935"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray83",
+   "volume": "AuxDetSensitiveCRTStrip1343~15#1343"
+  },
+  {
+   "mother": "volAuxDetCRTStripArray82",
+   "volume": "AuxDetSensitiveCRTStrip1327~15#1327"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volCeilingSteelDeck_PV~2#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingWall_NorthSouth_PV~4#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingWall_NorthSouth_PV~5#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingWall_East_PV~7#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~10#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~11#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~12#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~13#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~14#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~15#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~16#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~17#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~18#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_V_PV~19#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_H_PV~20#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuildingIBeam_H_PV~21#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_1_PV~22#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_1_PV~23#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_1_PV~24#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_1_PV~25#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~26#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~27#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~28#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~29#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~30#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~31#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~33#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_V_1_PV~34#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_V_1_PV~35#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_V_1_PV~36#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_V_1_PV~37#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_V_1_PV~38#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_V_1_PV~39#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_V_1_PV~40#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_V_1_PV~41#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~42#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~43#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~44#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~45#0"
+  },
+  {
+   "mother": "volBuilding",
+   "volume": "volBuldingTube_H_2_PV~46#0"
+  }
+ ],
+ "check_s": 2.25
+}

@@ -1,0 +1,17 @@
+Detectors/data/ldmx-det-v15-8gev/constants.gdml
+Detectors/data/ldmx-det-v15-8gev/detector.gdml
+Detectors/data/ldmx-det-v15-8gev/ecal.gdml
+Detectors/data/ldmx-det-v15-8gev/ecal_motherboard5_assembly.gdml
+Detectors/data/ldmx-det-v15-8gev/ecal_motherboard6_assembly.gdml
+Detectors/data/ldmx-det-v15-8gev/ecal_support_box.gdml
+Detectors/data/ldmx-det-v15-8gev/hcal.gdml
+Detectors/data/ldmx-det-v15-8gev/magnet.gdml
+Detectors/data/ldmx-det-v15-8gev/makeTSassemblyfiles.py
+Detectors/data/ldmx-det-v15-8gev/recoil.gdml
+Detectors/data/ldmx-det-v15-8gev/scoring_planes.gdml
+Detectors/data/ldmx-det-v15-8gev/tagger.gdml
+Detectors/data/ldmx-det-v15-8gev/target.gdml
+Detectors/data/ldmx-det-v15-8gev/trig_scint.gdml
+Detectors/data/ldmx-det-v15-8gev/tspad1_assembly.gdml
+Detectors/data/ldmx-det-v15-8gev/tspad2_assembly.gdml
+Detectors/data/ldmx-det-v15-8gev/tspad3_assembly.gdml

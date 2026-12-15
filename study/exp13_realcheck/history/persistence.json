@@ -1,0 +1,98 @@
+{
+ "microboonev10_nowires": {
+  "PMT lens = underside": 1,
+  "PMT vs paddle": 4,
+  "CRT strips overlap": 0,
+  "all": 8
+ },
+ "microboonev11_nowires": {
+  "PMT lens = underside": 1,
+  "PMT vs paddle": 4,
+  "CRT strips overlap": 1024,
+  "all": 1029
+ },
+ "microboonev9_nowires": {
+  "PMT lens = underside": 1,
+  "PMT vs paddle": 0,
+  "CRT strips overlap": 0,
+  "all": 36
+ },
+ "sbnd_v01_05_nowires": {
+  "TPB foil outside active": 0,
+  "CPA mesh outside active": 0,
+  "CRT module overlap": 0,
+  "building walls overlap": 0,
+  "wire planes outside TPC": 0,
+  "CRT strip outside array": 0,
+  "all": 10
+ },
+ "sbnd_v02_00_nowires": {
+  "TPB foil outside active": 0,
+  "CPA mesh outside active": 0,
+  "CRT module overlap": 0,
+  "building walls overlap": 2,
+  "wire planes outside TPC": 0,
+  "CRT strip outside array": 25,
+  "all": 27
+ },
+ "sbnd_v02_01_nowires": {
+  "TPB foil outside active": 0,
+  "CPA mesh outside active": 0,
+  "CRT module overlap": 0,
+  "building walls overlap": 2,
+  "wire planes outside TPC": 0,
+  "CRT strip outside array": 26,
+  "all": 31
+ },
+ "sbnd_v02_02_nowires": {
+  "TPB foil outside active": 0,
+  "CPA mesh outside active": 0,
+  "CRT module overlap": 0,
+  "building walls overlap": 2,
+  "wire planes outside TPC": 0,
+  "CRT strip outside array": 26,
+  "all": 31
+ },
+ "sbnd_v02_03_nowires": {
+  "TPB foil outside active": 0,
+  "CPA mesh outside active": 0,
+  "CRT module overlap": 2,
+  "building walls overlap": 2,
+  "wire planes outside TPC": 0,
+  "CRT strip outside array": 28,
+  "all": 32
+ },
+ "sbnd_v02_04_nowires": {
+  "TPB foil outside active": 0,
+  "CPA mesh outside active": 0,
+  "CRT module overlap": 2,
+  "building walls overlap": 2,
+  "wire planes outside TPC": 0,
+  "CRT strip outside array": 28,
+  "all": 32
+ },
+ "sbnd_v02_05_nowires": {
+  "TPB foil outside active": 8,
+  "CPA mesh outside active": 8,
+  "CRT module overlap": 2,
+  "building walls overlap": 2,
+  "wire planes outside TPC": 6,
+  "CRT strip outside array": 28,
+  "all": 54
+ },
+ "sbnd_v02_06_nowires": {
+  "TPB foil outside active": 8,
+  "CPA mesh outside active": 8,
+  "CRT module overlap": 2,
+  "building walls overlap": 2,
+  "wire planes outside TPC": 6,
+  "CRT strip outside array": 28,
+  "all": 54
+ },
+ "microboonev12_nowires": {
+  "PMT lens = underside": 1,
+  "PMT vs paddle": 4,
+  "CRT strips overlap": 27,
+  "all": 32
+ }
+}

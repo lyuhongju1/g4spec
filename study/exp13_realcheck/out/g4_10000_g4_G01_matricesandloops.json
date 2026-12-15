@@ -1,0 +1,41 @@
+{
+ "file": "matricesandloops.gdml",
+ "resolution": 10000,
+ "placements": 9,
+ "skipped": 0,
+ "bad": [
+  {
+   "mother": "World",
+   "volume": "LoopVol_PV~1#0"
+  },
+  {
+   "mother": "World",
+   "volume": "LoopVol_PV~2#0"
+  },
+  {
+   "mother": "World",
+   "volume": "LoopVol_PV~3#0"
+  },
+  {
+   "mother": "World",
+   "volume": "LoopVol_PV~4#0"
+  },
+  {
+   "mother": "World",
+   "volume": "LoopVol_PV~5#0"
+  },
+  {
+   "mother": "World",
+   "volume": "LoopVol_PV~6#0"
+  },
+  {
+   "mother": "World",
+   "volume": "LoopVol_PV~7#0"
+  },
+  {
+   "mother": "World",
+   "volume": "LoopVol_PV~8#0"
+  }
+ ],
+ "check_s": 0.01
+}

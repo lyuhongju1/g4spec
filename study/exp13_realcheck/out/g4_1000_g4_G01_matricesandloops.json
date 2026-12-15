@@ -1,0 +1,13 @@
+{
+ "file": "matricesandloops.gdml",
+ "resolution": 1000,
+ "placements": 9,
+ "skipped": 0,
+ "bad": [
+  {
+   "mother": "World",
+   "volume": "LoopVol_PV~3#0"
+  }
+ ],
+ "check_s": 0.0
+}

@@ -1,0 +1,25 @@
+G4GDML: Reading 'scaledSolids.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+G4GDML: Reading solids...
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'scaledSolids.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+@@CHECK world boxV~0#0
+@@CHECK world consV~1#0
+@@CHECK world eltuV~2#0
+@@CHECK world paraV~3#0
+@@CHECK world pconeV~4#0
+@@CHECK world phedraV~5#0
+@@CHECK world sphereV~6#0
+@@CHECK world torusV~7#0
+@@CHECK world trapV~8#0
+@@CHECK world trdV~9#0
+@@CHECK world tubsV~10#0
+@@CHECK world ctubsV~11#0
+@@CHECK world xtru1V~12#0
+@@CHECK world xtru2V~13#0
+@@CHECK world hypeV~14#0
+@@CHECK world paraboloidV~15#0
+RESULT 16 placements 0 flagged 0.0 s
