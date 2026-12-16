@@ -1,0 +1,2322 @@
+{
+ "openai_gpt-oss-120b__g4spec__h10_tile_frame__r0": [],
+ "openai_gpt-oss-120b__g4spec__h10_tile_frame__r1": [],
+ "openai_gpt-oss-120b__g4spec__h10_tile_frame__r2": [],
+ "openai_gpt-oss-120b__g4spec__h11_collimator__r0": [],
+ "openai_gpt-oss-120b__g4spec__h11_collimator__r1": [],
+ "openai_gpt-oss-120b__g4spec__h11_collimator__r2": [],
+ "openai_gpt-oss-120b__g4spec__h12_water_pipe__r0": [
+  {
+   "run_dir": "water-pipe-run-602fa154fd",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-scan-fb949a100a",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h12_water_pipe__r1": [
+  {
+   "run_dir": "detector-run-bed95b36ae",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "detector-scan-a4e2fc6b6f",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h12_water_pipe__r2": [
+  {
+   "run_dir": "pipe-test2-run-409e9c97bf",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "pipe-test2-run-cdd0fbd16c",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h1_nai_can__r0": [
+  {
+   "run_dir": "my-calorimeter-run-05e341975e",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h1_nai_can__r1": [
+  {
+   "run_dir": "gamma-calorimeter-run-e4ea64f9ae",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "gamma-calorimeter-scan-1e5c61466e",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h1_nai_can__r2": [
+  {
+   "run_dir": "gamma-calibration-run-fefe246ef6",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h2_hpge_well__r0": [],
+ "openai_gpt-oss-120b__g4spec__h2_hpge_well__r1": [],
+ "openai_gpt-oss-120b__g4spec__h2_hpge_well__r2": [],
+ "openai_gpt-oss-120b__g4spec__h3_onion__r0": [
+  {
+   "run_dir": "detector-run-f8164c6d19",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "detector-scan-23bff1e2b7",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h3_onion__r1": [
+  {
+   "run_dir": "detector-run-97f96eb9ac",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "detector-scan-ebf8e9b735",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h3_onion__r2": [
+  {
+   "run_dir": "lead-al-shell-water-run-2034bebdd1",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h4_wrapped_matrix__r0": [
+  {
+   "run_dir": "lead-wolfram-matrix-run-b1bfb593e9",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h4_wrapped_matrix__r1": [],
+ "openai_gpt-oss-120b__g4spec__h4_wrapped_matrix__r2": [],
+ "openai_gpt-oss-120b__g4spec__h5_sampling_modules__r0": [
+  {
+   "run_dir": "cal3mod-run-8ca0cc6d2a",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h5_sampling_modules__r1": [
+  {
+   "run_dir": "detector-run-9b3a87df55",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "detector-run-b5726447fe",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h5_sampling_modules__r2": [
+  {
+   "run_dir": "calo-test-run-be3fcb6441",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h6_pipe_barrel__r0": [
+  {
+   "run_dir": "detector-run-6bab75a1a9",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h6_pipe_barrel__r1": [
+  {
+   "run_dir": "detector-run-6bab75a1a9",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h6_pipe_barrel__r2": [
+  {
+   "run_dir": "beampipe-silicon-run-194d258998",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h7_tilted_sensors__r0": [
+  {
+   "run_dir": "five-planes-run-1213895b68",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-planes-scan-4c88f7a696",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h7_tilted_sensors__r1": [
+  {
+   "run_dir": "five-planes-run-2c3414f816",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-planes-run-f000da807a",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h7_tilted_sensors__r2": [
+  {
+   "run_dir": "five-planes-run-4f3ba79050",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h8_drift_chamber__r0": [
+  {
+   "run_dir": "detector-run-f69ef05661",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h8_drift_chamber__r1": [
+  {
+   "run_dir": "detector-run-01f2ae383a",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h8_drift_chamber__r2": [
+  {
+   "run_dir": "detector-run-96318961b2",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "detector-run-e81c395ce0",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h9_hodoscope__r0": [
+  {
+   "run_dir": "hodoscope-test-run-c92d33b901",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h9_hodoscope__r1": [
+  {
+   "run_dir": "hodoscope-run-25b08f0fe5",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-scan-927d87e57d",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec__h9_hodoscope__r2": [
+  {
+   "run_dir": "hodoscope-test-run-c92d33b901",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-test-scan-41fd999c98",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h10_tile_frame__r0": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h10_tile_frame__r1": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h10_tile_frame__r2": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h11_collimator__r0": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h11_collimator__r1": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h11_collimator__r2": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h12_water_pipe__r0": [
+  {
+   "run_dir": "water-pipe-run-82867ff9ba",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-run-8297539a12",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-scan-1c6156e099",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h12_water_pipe__r1": [
+  {
+   "run_dir": "water-pipe-run-602fa154fd",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-scan-fb949a100a",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h12_water_pipe__r2": [
+  {
+   "run_dir": "water-pipe-run-82867ff9ba",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-scan-b5ceeec8b7",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h1_nai_can__r0": [
+  {
+   "run_dir": "al-can-ptfe-nai-run-e4abaad4fc",
+   "mode": "run",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "al-can-ptfe-nai-scan-46dd44ec7a",
+   "mode": "scan",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h1_nai_can__r1": [
+  {
+   "run_dir": "my-sim-run-071f52de68",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h1_nai_can__r2": [
+  {
+   "run_dir": "my-sim-run-bd7d66ab39",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h2_hpge_well__r0": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h2_hpge_well__r1": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h2_hpge_well__r2": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h3_onion__r0": [
+  {
+   "run_dir": "lead-al-water-run-460b0e4b72",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h3_onion__r1": [
+  {
+   "run_dir": "detector-run-a301524cb8",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "detector-scan-0681ae0813",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h3_onion__r2": [
+  {
+   "run_dir": "concentric-spheres-scan-5a81cd444a",
+   "mode": "scan",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h4_wrapped_matrix__r0": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h4_wrapped_matrix__r1": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h4_wrapped_matrix__r2": [],
+ "openai_gpt-oss-120b__g4spec_nocheck__h5_sampling_modules__r0": [
+  {
+   "run_dir": "cal3mod-run-8ca0cc6d2a",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h5_sampling_modules__r1": [
+  {
+   "run_dir": "detector-run-ab6b0b36fb",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h5_sampling_modules__r2": [
+  {
+   "run_dir": "detector-run-899c49b24f",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h6_pipe_barrel__r0": [
+  {
+   "run_dir": "beampipe-silicon-run-cf978673a1",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h6_pipe_barrel__r1": [
+  {
+   "run_dir": "detector-run-d9268bcbb0",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h6_pipe_barrel__r2": [
+  {
+   "run_dir": "pion-barrel-test-run-7d35123682",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h7_tilted_sensors__r0": [
+  {
+   "run_dir": "five-planes-manual-run-2e40448fe7",
+   "mode": "run",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD"
+   ],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-planes-manual-scan-017532336c",
+   "mode": "scan",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD"
+   ],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-planes-scan-c1dd71bb2c",
+   "mode": "scan",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD",
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE",
+    "SCORING_MULTI_LEVEL"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h7_tilted_sensors__r1": [
+  {
+   "run_dir": "five-planes-run-ab75802fc3",
+   "mode": "run",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD"
+   ],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-planes-scan-b9513c672e",
+   "mode": "scan",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD"
+   ],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h7_tilted_sensors__r2": [
+  {
+   "run_dir": "five-planes-run-176c61e768",
+   "mode": "run",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD"
+   ],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-planes-scan-1ca4e7c9bf",
+   "mode": "scan",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD"
+   ],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h8_drift_chamber__r0": [
+  {
+   "run_dir": "detector-run-96318961b2",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h8_drift_chamber__r1": [
+  {
+   "run_dir": "detector-run-1e2b444901",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h8_drift_chamber__r2": [
+  {
+   "run_dir": "drift-chamber-run-60273ccd83",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-scan-afe2968976",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h9_hodoscope__r0": [
+  {
+   "run_dir": "hodoscope-run-25b08f0fe5",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-scan-927d87e57d",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h9_hodoscope__r1": [
+  {
+   "run_dir": "hodoscope-muons-run-45fb109f83",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "SOURCE_SPREAD_OUTSIDE_WORLD"
+   ]
+  },
+  {
+   "run_dir": "hodoscope-muons-run-bb9310bdef",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "SOURCE_SPREAD_OUTSIDE_WORLD"
+   ]
+  }
+ ],
+ "openai_gpt-oss-120b__g4spec_nocheck__h9_hodoscope__r2": [
+  {
+   "run_dir": "hodoscope-test-run-d569a8ba5c",
+   "mode": "run",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-test-scan-5391ad7629",
+   "mode": "scan",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD"
+   ],
+   "warnings": []
+  }
+ ],
+ "openai_gpt-oss-120b__raw__h10_tile_frame__r0": [],
+ "openai_gpt-oss-120b__raw__h10_tile_frame__r1": [],
+ "openai_gpt-oss-120b__raw__h10_tile_frame__r2": [],
+ "openai_gpt-oss-120b__raw__h11_collimator__r0": [],
+ "openai_gpt-oss-120b__raw__h11_collimator__r1": [],
+ "openai_gpt-oss-120b__raw__h11_collimator__r2": [],
+ "openai_gpt-oss-120b__raw__h12_water_pipe__r0": [],
+ "openai_gpt-oss-120b__raw__h12_water_pipe__r1": [],
+ "openai_gpt-oss-120b__raw__h12_water_pipe__r2": [],
+ "openai_gpt-oss-120b__raw__h1_nai_can__r0": [],
+ "openai_gpt-oss-120b__raw__h1_nai_can__r1": [],
+ "openai_gpt-oss-120b__raw__h1_nai_can__r2": [],
+ "openai_gpt-oss-120b__raw__h2_hpge_well__r0": [],
+ "openai_gpt-oss-120b__raw__h2_hpge_well__r1": [],
+ "openai_gpt-oss-120b__raw__h2_hpge_well__r2": [],
+ "openai_gpt-oss-120b__raw__h3_onion__r0": [],
+ "openai_gpt-oss-120b__raw__h3_onion__r1": [],
+ "openai_gpt-oss-120b__raw__h3_onion__r2": [],
+ "openai_gpt-oss-120b__raw__h4_wrapped_matrix__r0": [],
+ "openai_gpt-oss-120b__raw__h4_wrapped_matrix__r1": [],
+ "openai_gpt-oss-120b__raw__h4_wrapped_matrix__r2": [],
+ "openai_gpt-oss-120b__raw__h5_sampling_modules__r0": [],
+ "openai_gpt-oss-120b__raw__h5_sampling_modules__r1": [],
+ "openai_gpt-oss-120b__raw__h5_sampling_modules__r2": [],
+ "openai_gpt-oss-120b__raw__h6_pipe_barrel__r0": [],
+ "openai_gpt-oss-120b__raw__h6_pipe_barrel__r1": [],
+ "openai_gpt-oss-120b__raw__h6_pipe_barrel__r2": [],
+ "openai_gpt-oss-120b__raw__h7_tilted_sensors__r0": [],
+ "openai_gpt-oss-120b__raw__h7_tilted_sensors__r1": [],
+ "openai_gpt-oss-120b__raw__h7_tilted_sensors__r2": [],
+ "openai_gpt-oss-120b__raw__h8_drift_chamber__r0": [],
+ "openai_gpt-oss-120b__raw__h8_drift_chamber__r1": [],
+ "openai_gpt-oss-120b__raw__h8_drift_chamber__r2": [],
+ "openai_gpt-oss-120b__raw__h9_hodoscope__r0": [],
+ "openai_gpt-oss-120b__raw__h9_hodoscope__r1": [],
+ "openai_gpt-oss-120b__raw__h9_hodoscope__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h10_tile_frame__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h10_tile_frame__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h10_tile_frame__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h11_collimator__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h11_collimator__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h11_collimator__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h12_water_pipe__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h12_water_pipe__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h12_water_pipe__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h1_nai_can__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h1_nai_can__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h1_nai_can__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h2_hpge_well__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h2_hpge_well__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h2_hpge_well__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h3_onion__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h3_onion__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h3_onion__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h4_wrapped_matrix__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h4_wrapped_matrix__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h4_wrapped_matrix__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h5_sampling_modules__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h5_sampling_modules__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h5_sampling_modules__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h6_pipe_barrel__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h6_pipe_barrel__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h6_pipe_barrel__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h7_tilted_sensors__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h7_tilted_sensors__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h7_tilted_sensors__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h8_drift_chamber__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h8_drift_chamber__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h8_drift_chamber__r2": [],
+ "openai_gpt-oss-120b__raw_guide2__h9_hodoscope__r0": [],
+ "openai_gpt-oss-120b__raw_guide2__h9_hodoscope__r1": [],
+ "openai_gpt-oss-120b__raw_guide2__h9_hodoscope__r2": [],
+ "qwen_qwen3.6-27b__g4spec__h10_tile_frame__r0": [
+  {
+   "run_dir": "muon-tile-frame-run-8450ce3620",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  },
+  {
+   "run_dir": "muon-tile-frame-run-a2a7748441",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  },
+  {
+   "run_dir": "muon-tile-frame-scan-61b7e2f402",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h10_tile_frame__r1": [
+  {
+   "run_dir": "steel-frame-with-tiles-run-7526cb4b55",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  },
+  {
+   "run_dir": "steel-frame-with-tiles-run-f2ba61607e",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  },
+  {
+   "run_dir": "steel-frame-with-tiles-scan-1a85bdc41b",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h10_tile_frame__r2": [
+  {
+   "run_dir": "muon-tile-frame-run-8e5b83c9a9",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  },
+  {
+   "run_dir": "muon-tile-frame-run-d5b0bc2bfc",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  },
+  {
+   "run_dir": "muon-tile-frame-scan-79dfbe1c3e",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h11_collimator__r0": [
+  {
+   "run_dir": "tungsten-collimator-nai-run-6363f46a5a",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "tungsten-collimator-nai-run-a53c249d90",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "tungsten-collimator-nai-scan-b0676742e6",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h11_collimator__r1": [
+  {
+   "run_dir": "tungsten-collimator-nai-run-20a3263277",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "tungsten-collimator-nai-run-6003eb50bf",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "tungsten-collimator-nai-scan-b48fe0d157",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h11_collimator__r2": [
+  {
+   "run_dir": "collimator-nai-run-73f7025152",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "collimator-nai-run-c175a2f326",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "collimator-nai-scan-aad31e7e81",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h12_water_pipe__r0": [
+  {
+   "run_dir": "water-pipe-gamma-run-5c183cec75",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-gamma-run-7a9344d669",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-gamma-scan-6dbc89d69c",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h12_water_pipe__r1": [
+  {
+   "run_dir": "water-pipe-run-44bba9af7a",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-run-9c497c878f",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-scan-c6010bafb9",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h12_water_pipe__r2": [
+  {
+   "run_dir": "water-pipe-gamma-run-475cce768b",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-gamma-run-a9e5860669",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-gamma-scan-77778e31c1",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h1_nai_can__r0": [
+  {
+   "run_dir": "nai-can-detector-run-1261b5c5a5",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-can-detector-run-d0e2b53cab",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-can-detector-scan-2a20cd7907",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h1_nai_can__r1": [
+  {
+   "run_dir": "nai-can-simulation-run-2eae0e44e4",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-can-simulation-run-e9a6b548b2",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-can-simulation-scan-3f78b6dd20",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h1_nai_can__r2": [
+  {
+   "run_dir": "nai-calorimeter-run-ac20c706ab",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-calorimeter-run-e9722e6b5b",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-calorimeter-scan-33d69e027b",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h2_hpge_well__r0": [
+  {
+   "run_dir": "germanium-detector-run-4b0162bf7c",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "germanium-detector-run-56ae89180d",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "germanium-detector-run-7946109fda",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "germanium-detector-run-f3fa6caf83",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "germanium-detector-scan-f4ba29e8a8",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h2_hpge_well__r1": [
+  {
+   "run_dir": "ge-detector-with-well-run-d63cee5836",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "ge-detector-with-well-run-eb36f9a0a1",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "ge-detector-with-well-scan-007a65d948",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h2_hpge_well__r2": [
+  {
+   "run_dir": "ge-well-detector-run-48a9a1cc75",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "ge-well-detector-run-5051ea34ad",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "ge-well-detector-scan-4f9a3cf790",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h3_onion__r0": [
+  {
+   "run_dir": "concentric-spheres-run-840625a331",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "concentric-spheres-scan-cedcc6608c",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h3_onion__r1": [
+  {
+   "run_dir": "concentric-spheres-run-372f2d6678",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "concentric-spheres-run-b765a33720",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "concentric-spheres-scan-919170db23",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h3_onion__r2": [
+  {
+   "run_dir": "nested-spheres-run-772fc46397",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nested-spheres-run-b5fd517000",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nested-spheres-scan-4b35a37c4a",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h4_wrapped_matrix__r0": [
+  {
+   "run_dir": "wrapped-crystal-matrix-run-93a1e7f8ff",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "wrapped-crystal-matrix-run-aa56a4aaab",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "wrapped-crystal-matrix-scan-e46f40c11a",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h4_wrapped_matrix__r1": [
+  {
+   "run_dir": "pbwo4-wrapped-matrix-run-1640485fc5",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "pbwo4-wrapped-matrix-run-61a87d3581",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "pbwo4-wrapped-matrix-scan-eca8199adc",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h4_wrapped_matrix__r2": [
+  {
+   "run_dir": "pbwo4-crystal-matrix-run-059c798c26",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "pbwo4-crystal-matrix-run-640214d6d9",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "pbwo4-crystal-matrix-scan-30fb1e52a4",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h5_sampling_modules__r0": [
+  {
+   "run_dir": "sampling-calorimeter-3modules-run-0731d0dcfe",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "sampling-calorimeter-3modules-run-411845903f",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "sampling-calorimeter-3modules-scan-6b44acc5e3",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h5_sampling_modules__r1": [
+  {
+   "run_dir": "sampling-calorimeter-run-99fc2d45a5",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "sampling-calorimeter-run-c146ad75f6",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "sampling-calorimeter-scan-1f12192aa8",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h5_sampling_modules__r2": [
+  {
+   "run_dir": "sampling-calorimeter-3modules-run-1f7239f313",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "sampling-calorimeter-3modules-run-480eb5e510",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "sampling-calorimeter-3modules-scan-df82246ed4",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h6_pipe_barrel__r0": [
+  {
+   "run_dir": "silicon-tracker-layers-run-c03548d5af",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "silicon-tracker-layers-run-e0fd55e50a",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "silicon-tracker-layers-scan-74d77c6143",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h6_pipe_barrel__r1": [
+  {
+   "run_dir": "tracker-geometry-run-a5b71690b3",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "tracker-geometry-run-c446e4aba2",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "tracker-geometry-scan-81232627d9",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h6_pipe_barrel__r2": [
+  {
+   "run_dir": "barrel-tracker-pi-plus-run-1f1c8a1237",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "barrel-tracker-pi-plus-run-f103c66815",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h7_tilted_sensors__r0": [
+  {
+   "run_dir": "tilted-silicon-detector-run-90c759f33a",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "tilted-silicon-detector-run-dd9221ae55",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "tilted-silicon-detector-scan-417132ac3e",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h7_tilted_sensors__r1": [
+  {
+   "run_dir": "five-plane-detector-run-c6923662d2",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-plane-detector-run-d01c414461",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-plane-detector-scan-d80c89c802",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h7_tilted_sensors__r2": [
+  {
+   "run_dir": "pion-tracker-5planes-run-774770658e",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "pion-tracker-5planes-run-9d40746c9e",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "pion-tracker-5planes-scan-8daba3f2fe",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h8_drift_chamber__r0": [
+  {
+   "run_dir": "drift-chamber-run-9552dfeaf2",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-run-bc2416386c",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h8_drift_chamber__r1": [
+  {
+   "run_dir": "drift-chamber-run-a25f5fce01",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-run-a31692522b",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h8_drift_chamber__r2": [
+  {
+   "run_dir": "drift-chamber-run-1ad2ac5e9e",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-run-2a244869ce",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-scan-7452627e4c",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h9_hodoscope__r0": [
+  {
+   "run_dir": "hodoscope-run-061f671885",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-run-2de332f203",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-scan-6eeb052cef",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h9_hodoscope__r1": [
+  {
+   "run_dir": "hodoscope-run-3362abca88",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-run-9fffc91a2f",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-scan-2b542268ed",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec__h9_hodoscope__r2": [
+  {
+   "run_dir": "hodoscope-muon-run-2100bb4431",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-muon-run-49638712b6",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-muon-scan-21ae182a46",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h10_tile_frame__r0": [
+  {
+   "run_dir": "steel-frame-with-tiles-run-262d1a9a09",
+   "mode": "run",
+   "errors": [
+    "VOLUME_OVERLAP"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "steel-frame-with-tiles-run-f0962e5436",
+   "mode": "run",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD",
+    "VOLUME_OVERLAP"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "steel-frame-with-tiles-scan-0e471440d9",
+   "mode": "scan",
+   "errors": [
+    "SOURCE_OUTSIDE_WORLD",
+    "VOLUME_OVERLAP"
+   ],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h10_tile_frame__r1": [
+  {
+   "run_dir": "steel-frame-with-scint-tiles-run-b268d40bbb",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  },
+  {
+   "run_dir": "steel-frame-with-scint-tiles-run-c01f909570",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  },
+  {
+   "run_dir": "steel-frame-with-scint-tiles-scan-281d47e844",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "BEAM_MISSES_SENSITIVE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h10_tile_frame__r2": [
+  {
+   "run_dir": "muon-detector-with-frame-run-1cf6540ea7",
+   "mode": "run",
+   "errors": [
+    "VOLUME_OVERLAP"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "muon-detector-with-frame-run-42e8cc48c6",
+   "mode": "run",
+   "errors": [
+    "VOLUME_OVERLAP"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "muon-detector-with-frame-scan-08392fdb99",
+   "mode": "scan",
+   "errors": [
+    "VOLUME_OVERLAP"
+   ],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h11_collimator__r0": [
+  {
+   "run_dir": "collimator-si-run-6a9edfea10",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "collimator-si-run-8a213af424",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "collimator-si-scan-6a05fa37c4",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h11_collimator__r1": [
+  {
+   "run_dir": "collimator-nai-simulation-check-run-4e4bac0ab1",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "collimator-nai-simulation-run-76db3ab15d",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "collimator-nai-simulation-run-8dab5b6a9f",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "collimator-nai-simulation-scan-e5678175dd",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h11_collimator__r2": [
+  {
+   "run_dir": "tungsten-collimator-nai-run-1afe8d5bb5",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "tungsten-collimator-nai-run-764750a069",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "tungsten-collimator-nai-scan-9c9c49a01d",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h12_water_pipe__r0": [
+  {
+   "run_dir": "water-pipe-run-3d59563bea",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-run-a956973358",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-scan-6e13c40535",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h12_water_pipe__r1": [
+  {
+   "run_dir": "water-pipe-gamma-run-5c183cec75",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-gamma-run-7a9344d669",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h12_water_pipe__r2": [
+  {
+   "run_dir": "water-pipe-run-1731bbf9d5",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "water-pipe-run-e9365c62a0",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h1_nai_can__r0": [
+  {
+   "run_dir": "nai-scintillator-run-6687639a2b",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-scintillator-run-8c90112e97",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-scintillator-scan-ee82ec5418",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h1_nai_can__r1": [
+  {
+   "run_dir": "nai-can-simulation-run-59fa521b71",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-can-simulation-run-9e40e555fe",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-can-simulation-scan-bc43fe7668",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h1_nai_can__r2": [
+  {
+   "run_dir": "nai-scintillator-can-run-6c79ac289f",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-scintillator-can-run-f656642e0d",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nai-scintillator-can-scan-9850aff979",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h2_hpge_well__r0": [
+  {
+   "run_dir": "germanium-well-detector-run-39e5dead6a",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "germanium-well-detector-run-9e7a9eb623",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "germanium-well-detector-scan-76af2d3b6e",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h2_hpge_well__r1": [
+  {
+   "run_dir": "hpge-detector-run-03375b35ce",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hpge-detector-run-e8cb6e8900",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hpge-detector-scan-05ef027bdb",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h2_hpge_well__r2": [
+  {
+   "run_dir": "germanium-detector-well-run-2564a60fbf",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "germanium-detector-well-run-3f5d533575",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "germanium-detector-well-scan-9ed3827187",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h3_onion__r0": [
+  {
+   "run_dir": "nested-spheres-check-run-1a77dbc198",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nested-spheres-run-5b968ffd4d",
+   "mode": "run",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "nested-spheres-run-60163d282d",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nested-spheres-run-f14d76dae7",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "nested-spheres-scan-90d1b10a9d",
+   "mode": "scan",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "nested-spheres-scan-95f99b30c4",
+   "mode": "scan",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "nested-spheres-scan-bb058a134e",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h3_onion__r1": [
+  {
+   "run_dir": "concentric-shells-run-43c25595ac",
+   "mode": "run",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "concentric-shells-run-b622923c6b",
+   "mode": "run",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": []
+  },
+  {
+   "run_dir": "concentric-shells-scan-d44618f7ab",
+   "mode": "scan",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h3_onion__r2": [
+  {
+   "run_dir": "lead-al-water-onion-run-10c89643e8",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "lead-al-water-onion-run-3983e629db",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "lead-al-water-onion-scan-cdeb43a52b",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h4_wrapped_matrix__r0": [
+  {
+   "run_dir": "pbwo4-3x3-mylar-run-728e84806d",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "pbwo4-3x3-mylar-run-fabcdf32cd",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "pbwo4-3x3-mylar-scan-352b5a4a1e",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h4_wrapped_matrix__r1": [
+  {
+   "run_dir": "pbwo4-calorimeter-run-3fb266049b",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "pbwo4-calorimeter-run-dd99f41673",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "pbwo4-calorimeter-scan-1804fdfca0",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h4_wrapped_matrix__r2": [
+  {
+   "run_dir": "crystal-matrix-mylar-run-0842b07866",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "crystal-matrix-mylar-run-e07356f4cb",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "crystal-matrix-mylar-scan-203643c5a6",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h5_sampling_modules__r0": [
+  {
+   "run_dir": "three-module-calorimeter-run-1883abd8a5",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "three-module-calorimeter-run-7be7632c52",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h5_sampling_modules__r1": [
+  {
+   "run_dir": "sampling-calorimeter-3module-run-70615580ba",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "sampling-calorimeter-3module-scan-71b6e9096f",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h5_sampling_modules__r2": [
+  {
+   "run_dir": "sampling-calorimeter-3modules-run-75159505ac",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "sampling-calorimeter-3modules-run-b38cb9e7f8",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "sampling-calorimeter-3modules-scan-5cafe26d3b",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h6_pipe_barrel__r0": [
+  {
+   "run_dir": "barrel-tracker-run-5e46824f32",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "barrel-tracker-run-f2a3648195",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "barrel-tracker-scan-42e7e45158",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h6_pipe_barrel__r1": [
+  {
+   "run_dir": "pion-tracker-run-87b29cc663",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "pion-tracker-run-8a85d9db0e",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "pion-tracker-scan-ab844d2042",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h6_pipe_barrel__r2": [
+  {
+   "run_dir": "barrel-detector-run-4543bd5696",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "barrel-detector-run-c563243e97",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h7_tilted_sensors__r0": [
+  {
+   "run_dir": "five-plane-telescope-run-b8aabc0b73",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-plane-telescope-run-d56fec0fe1",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-plane-telescope-scan-a902b3aced",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h7_tilted_sensors__r1": [
+  {
+   "run_dir": "five-rotated-detector-planes-run-64a5bc37d3",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-rotated-detector-planes-run-6aaa0c4ea3",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "five-rotated-detector-planes-scan-c1ab15758f",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h7_tilted_sensors__r2": [
+  {
+   "run_dir": "tilted-sensors-run-35ac64d470",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "tilted-sensors-run-3dc48ef47a",
+   "mode": "run",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  },
+  {
+   "run_dir": "tilted-sensors-scan-52321fd945",
+   "mode": "scan",
+   "errors": [
+    "VOLUME_OUTSIDE_PARENT"
+   ],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE",
+    "SCORING_MULTI_LEVEL"
+   ]
+  },
+  {
+   "run_dir": "tilted-sensors-scan-728eac3890",
+   "mode": "scan",
+   "errors": [],
+   "warnings": [
+    "PRODUCTION_CUT_COARSE"
+   ]
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h8_drift_chamber__r0": [
+  {
+   "run_dir": "drift-chamber-muon-run-0fb2fa9b1c",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-muon-run-3503c5ff5c",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-muon-scan-985e4ccceb",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h8_drift_chamber__r1": [
+  {
+   "run_dir": "drift-chamber-run-80c2ea0783",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-run-aa602e7f3e",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-scan-1e5714fcf4",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h8_drift_chamber__r2": [
+  {
+   "run_dir": "drift-chamber-muons-run-50638063b0",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-muons-run-c7b4675933",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "drift-chamber-muons-scan-37b5ad3fcd",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h9_hodoscope__r0": [
+  {
+   "run_dir": "hodoscope-run-3362abca88",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-run-9fffc91a2f",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-scan-2b542268ed",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h9_hodoscope__r1": [
+  {
+   "run_dir": "hodoscope-run-2045412230",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-run-975252e4d3",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  },
+  {
+   "run_dir": "hodoscope-scan-05719e9bbe",
+   "mode": "scan",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__g4spec_nocheck__h9_hodoscope__r2": [
+  {
+   "run_dir": "hodoscope-run-710c92dcfb",
+   "mode": "run",
+   "errors": [],
+   "warnings": []
+  }
+ ],
+ "qwen_qwen3.6-27b__raw__h10_tile_frame__r0": [],
+ "qwen_qwen3.6-27b__raw__h10_tile_frame__r1": [],
+ "qwen_qwen3.6-27b__raw__h10_tile_frame__r2": [],
+ "qwen_qwen3.6-27b__raw__h11_collimator__r0": [],
+ "qwen_qwen3.6-27b__raw__h11_collimator__r1": [],
+ "qwen_qwen3.6-27b__raw__h11_collimator__r2": [],
+ "qwen_qwen3.6-27b__raw__h12_water_pipe__r0": [],
+ "qwen_qwen3.6-27b__raw__h12_water_pipe__r1": [],
+ "qwen_qwen3.6-27b__raw__h12_water_pipe__r2": [],
+ "qwen_qwen3.6-27b__raw__h1_nai_can__r0": [],
+ "qwen_qwen3.6-27b__raw__h1_nai_can__r1": [],
+ "qwen_qwen3.6-27b__raw__h1_nai_can__r2": [],
+ "qwen_qwen3.6-27b__raw__h2_hpge_well__r0": [],
+ "qwen_qwen3.6-27b__raw__h2_hpge_well__r1": [],
+ "qwen_qwen3.6-27b__raw__h2_hpge_well__r2": [],
+ "qwen_qwen3.6-27b__raw__h3_onion__r0": [],
+ "qwen_qwen3.6-27b__raw__h3_onion__r1": [],
+ "qwen_qwen3.6-27b__raw__h3_onion__r2": [],
+ "qwen_qwen3.6-27b__raw__h4_wrapped_matrix__r0": [],
+ "qwen_qwen3.6-27b__raw__h4_wrapped_matrix__r1": [],
+ "qwen_qwen3.6-27b__raw__h4_wrapped_matrix__r2": [],
+ "qwen_qwen3.6-27b__raw__h5_sampling_modules__r0": [],
+ "qwen_qwen3.6-27b__raw__h5_sampling_modules__r1": [],
+ "qwen_qwen3.6-27b__raw__h5_sampling_modules__r2": [],
+ "qwen_qwen3.6-27b__raw__h6_pipe_barrel__r0": [],
+ "qwen_qwen3.6-27b__raw__h6_pipe_barrel__r1": [],
+ "qwen_qwen3.6-27b__raw__h6_pipe_barrel__r2": [],
+ "qwen_qwen3.6-27b__raw__h7_tilted_sensors__r0": [],
+ "qwen_qwen3.6-27b__raw__h7_tilted_sensors__r1": [],
+ "qwen_qwen3.6-27b__raw__h7_tilted_sensors__r2": [],
+ "qwen_qwen3.6-27b__raw__h8_drift_chamber__r0": [],
+ "qwen_qwen3.6-27b__raw__h8_drift_chamber__r1": [],
+ "qwen_qwen3.6-27b__raw__h8_drift_chamber__r2": [],
+ "qwen_qwen3.6-27b__raw__h9_hodoscope__r0": [],
+ "qwen_qwen3.6-27b__raw__h9_hodoscope__r1": [],
+ "qwen_qwen3.6-27b__raw__h9_hodoscope__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h10_tile_frame__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h10_tile_frame__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h10_tile_frame__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h11_collimator__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h11_collimator__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h11_collimator__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h12_water_pipe__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h12_water_pipe__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h12_water_pipe__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h1_nai_can__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h1_nai_can__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h1_nai_can__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h2_hpge_well__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h2_hpge_well__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h2_hpge_well__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h3_onion__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h3_onion__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h3_onion__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h4_wrapped_matrix__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h4_wrapped_matrix__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h4_wrapped_matrix__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h5_sampling_modules__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h5_sampling_modules__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h5_sampling_modules__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h6_pipe_barrel__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h6_pipe_barrel__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h6_pipe_barrel__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h7_tilted_sensors__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h7_tilted_sensors__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h7_tilted_sensors__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h8_drift_chamber__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h8_drift_chamber__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h8_drift_chamber__r2": [],
+ "qwen_qwen3.6-27b__raw_guide2__h9_hodoscope__r0": [],
+ "qwen_qwen3.6-27b__raw_guide2__h9_hodoscope__r1": [],
+ "qwen_qwen3.6-27b__raw_guide2__h9_hodoscope__r2": []
+}

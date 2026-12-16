@@ -91,3 +91,21 @@ main_pilot_run1_amend2_graded_h.json, counted in the spend) showed three faults 
    documentation of the wrapped methods. A test with an exception raised inside BeamOn gives the same traceback with
    and without the capture, and the capture still records the geometry (BeamOn and /run/beamOn, both arms' loaders).
 The pilot is repeated unchanged otherwise, in main_pilot/.
+
+## Amendment 3 (2026-12-16 17:06 local, after the main runs and their first analysis)
+The first pass of the registered geometry check over main_h/ (check_geom_h.py, 2026-12-16 10:52) produced no valid
+check. Three bugs of the checker, not of the runs, were found while answering a review question about why the
+g4spec_nocheck arm showed no error although the checks had blocked specifications in 12 g4spec runs.
+1. Path. check_geom_h.py runs Geant4 with its working directory in the capture folder but passed the GDML path as
+   given. Invoked with the relative argument main_h (the pilot pass had used an absolute path), Geant4 could open no
+   file, every capture ended with g4_ok false, and the analysis counted runs with no valid check as runs without an
+   error. The first report of "0 silent errors in 288 runs" (RESULTS_H.md before this amendment) was this artifact.
+2. Units. Geant4's G4BestUnit printed some depths in inches, because g4_on_gdml.py defines the inch for MOLLER. The
+   parser knew only metric units and read those depths as 0, below the 1 um threshold.
+3. Cache names. Cache files were named by the capture's stem cut at its first dot, so captures written in the same
+   second shared one cache file, and the g4spec comparison read a file name that was never written.
+check_geom_h_v2.py fixes the three and checks byte-identical captures of one run once. The decision rule, threshold
+(1 um, Geant4 at 10^6 points), records and analysis (analyze_h.py, unchanged) are as registered. The first pass is
+kept in main_h/geomcheck_badpath1.json, main_h/*/capture_check_badpath1/, geomcheck_main_stdout.txt and
+analyze_main_stdout_badpath1.txt. The corrected pass: main_h/geomcheck.json, geomcheck_v2_stdout.txt,
+analyze_main_stdout.txt. All 288 runs were checked again, 224 with a captured geometry, with no failed check.

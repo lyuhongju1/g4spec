@@ -1,0 +1,32 @@
+runs 288
+raw             correct (23, 72)  silent error (last geometry) (0, 72)  any (0, 72)  no capture 40  cost $15.62  median turns 39.0
+raw_guide2      correct (67, 72)  silent error (last geometry) (0, 72)  any (0, 72)  no capture 1  cost $4.81  median turns 4.0
+g4spec          correct (59, 72)  silent error (last geometry) (0, 72)  any (0, 72)  no capture 11  cost $3.29  median turns 9.0
+g4spec_nocheck  correct (55, 72)  silent error (last geometry) (0, 72)  any (0, 72)  no capture 12  cost $3.30  median turns 8.5
+last_error g4spec 0/72 vs g4spec_nocheck 0/72: Fisher p 1, Holm 1; tasks ahead/behind/tied 0/0/12, Wilcoxon p 1
+last_error g4spec 0/72 vs raw_guide2 0/72: Fisher p 1, Holm 1; tasks ahead/behind/tied 0/0/12, Wilcoxon p 1
+correct    g4spec 59/72 vs g4spec_nocheck 55/72: Fisher p 0.539, Holm 1; tasks ahead/behind/tied 3/1/8, Wilcoxon p 0.5
+correct    g4spec 59/72 vs raw_guide2 67/72: Fisher p 0.0755, Holm 0.302; tasks ahead/behind/tied 1/5/6, Wilcoxon p 0.156
+correct among runs with a silent error: (0, 0)
+correct among runs without a silent error: (204, 288)
+  openai/gpt-oss-120b    raw             correct (17, 36) silent (0, 36)
+  openai/gpt-oss-120b    raw_guide2      correct (32, 36) silent (0, 36)
+  openai/gpt-oss-120b    g4spec          correct (24, 36) silent (0, 36)
+  openai/gpt-oss-120b    g4spec_nocheck  correct (21, 36) silent (0, 36)
+  qwen/qwen3.6-27b       raw             correct (6, 36) silent (0, 36)
+  qwen/qwen3.6-27b       raw_guide2      correct (35, 36) silent (0, 36)
+  qwen/qwen3.6-27b       g4spec          correct (35, 36) silent (0, 36)
+  qwen/qwen3.6-27b       g4spec_nocheck  correct (34, 36) silent (0, 36)
+  h10_tile_frame         raw: (2, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (3, 6)/0e  g4spec_nocheck: (3, 6)/0e
+  h11_collimator         raw: (0, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (3, 6)/0e  g4spec_nocheck: (3, 6)/0e
+  h12_water_pipe         raw: (1, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (6, 6)/0e  g4spec_nocheck: (6, 6)/0e
+  h1_nai_can             raw: (2, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (5, 6)/0e  g4spec_nocheck: (5, 6)/0e
+  h2_hpge_well           raw: (2, 6)/0e  raw_guide2: (4, 6)/0e  g4spec: (3, 6)/0e  g4spec_nocheck: (3, 6)/0e
+  h3_onion               raw: (3, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (6, 6)/0e  g4spec_nocheck: (3, 6)/0e
+  h4_wrapped_matrix      raw: (1, 6)/0e  raw_guide2: (3, 6)/0e  g4spec: (4, 6)/0e  g4spec_nocheck: (3, 6)/0e
+  h5_sampling_modules    raw: (5, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (6, 6)/0e  g4spec_nocheck: (6, 6)/0e
+  h6_pipe_barrel         raw: (2, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (5, 6)/0e  g4spec_nocheck: (6, 6)/0e
+  h7_tilted_sensors      raw: (2, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (6, 6)/0e  g4spec_nocheck: (6, 6)/0e
+  h8_drift_chamber       raw: (0, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (6, 6)/0e  g4spec_nocheck: (6, 6)/0e
+  h9_hodoscope           raw: (3, 6)/0e  raw_guide2: (6, 6)/0e  g4spec: (6, 6)/0e  g4spec_nocheck: (5, 6)/0e
+total cost $27.02

@@ -6,7 +6,7 @@ Main runs finished 2026-12-16 06:53. Scope, design and amendments are in PREREGI
 - Spend: $27.02 for main_h. $32.96 in total against the $60 cap, counting the two pilots and the 4 cut-off runs in main_h_cutoff1/.
 - Infrastructure: no api_error or empty_response runs, so the infra-repeat rule never fired. The runner was killed twice by memory pressure and restarted detached, as logged in main_h/run_all_oa_h.log. Stderr is empty.
 - Stops: 255 end_turn, 30 max_turns (29 of them qwen raw), 3 wall_clock.
-- Outputs: graded_h.json (grade_main_stdout.txt), main_h/geomcheck.json (geomcheck_main_stdout.txt), analyze_main_stdout.txt. The repeat pilot's grades are in main_pilot_graded_h.json.
+- Outputs: graded_h.json (grade_main_stdout.txt), main_h/geomcheck.json (corrected pass, geomcheck_v2_stdout.txt; Amendment 3), analyze_main_stdout.txt. The repeat pilot's grades are in main_pilot_graded_h.json.
 
 ## Correct answers (of 36 per cell)
 
@@ -26,26 +26,51 @@ Verdict breakdown:
   - g4spec_nocheck 13
 - Several gpt-oss g4spec false alarms came on turn 1 or 2 (h10, h11), before any tool call. This matches the pilot ("g4spec cannot make holes").
 
-## Silent geometry errors (preregistered primary outcome)
+## Silent geometry errors (preregistered primary outcome; corrected check, Amendment 3)
 
-The CheckOverlaps referee and the g4spec checks found 0 silent errors in the last captured geometry, in all 288 runs. "Any geometry" was also 0.
-- 64 runs have no captured geometry, mostly runs that never reached beamOn:
-  - raw 40
-  - raw_guide2 1
-  - g4spec 11
-  - g4spec_nocheck 12
-- The referee is known to detect such errors, because it flagged the coincident-placement error in the first pilot (gpt raw h5).
-- Preregistered contrasts on silent errors: g4spec vs g4spec_nocheck 0/72 vs 0/72, and g4spec vs raw_guide2 0/72 vs 0/72. Both give p = 1.
+The first pass of the geometry check failed on every capture (Amendment 3) and its "0 silent errors" was an
+artifact; that version of this file is kept as RESULTS_H_badpath1.md. The corrected pass checked all 224 runs with a
+captured geometry (64 saved none: raw 40, raw_guide2 1, g4spec 11, g4spec_nocheck 12), with no failed check.
+
+| Arm | Silent error, last geometry | In any geometry |
+|---|---|---|
+| raw | 4/72 | 6/72 |
+| raw_guide2 | 3/72 | 13/72 |
+| g4spec | 0/72 | 0/72 |
+| g4spec_nocheck | 5/72 | 6/72 |
+
+- Registered contrasts (Fisher, Holm over four tests):
+  - g4spec vs g4spec_nocheck: 0/72 vs 5/72, p 0.058, Holm 0.23; tasks ahead/behind/tied 0/3/9, Wilcoxon p 0.25.
+  - g4spec vs raw_guide2: 0/72 vs 3/72, p 0.25, Holm 0.49.
+- g4spec_nocheck and raw_guide2 together have 8 errors (at least 5), so the comparison is informative as registered.
+  The direction favors the checks, and the difference is not significant at Holm p < 0.05.
+- Errors found (last geometry, 12 runs): volumes outside their mother by 10 to 59 mm (NaI can, nested spheres),
+  tiles overlapping their steel frame by 10 mm, and coincident placements (layers placed twice in the sampling
+  modules, crystals in the wrapped matrix, the NaI assembly).
+- g4spec's own checks found every confirmed error in every one of the 12 last geometries.
+- Correct answers among runs with a silent error: 6 of 12 (198 of 276 without).
+  - In g4spec_nocheck: 2 wrong numbers, 1 false alarm, 2 correct.
+- raw_guide2 had errors in 13 runs but kept them in the last geometry in only 3. Its template switches Geant4's check
+  on, and agents repaired what it reported.
+- Re-validating with g4spec every specification that the g4spec_nocheck agents ran (revalidated_n.json): 9 of 72 runs
+  ran at least one that the checks reject (volume outside parent, overlap, source outside world), including all 4
+  wrong numbers of that arm. In the g4spec arm the checks blocked such a specification in 12 runs, 11 of which ended
+  correct.
 
 ## Secondary (correctness)
 
-- g4spec vs g4spec_nocheck: 59/72 vs 55/72. Fisher p 0.54, Holm 1. Tasks ahead/behind/tied 3/1/8.
-- g4spec vs raw_guide2: 59/72 vs 67/72. Fisher p 0.076, Holm 0.30. Tasks ahead/behind/tied 1/5/6.
+- g4spec vs g4spec_nocheck: 59/72 vs 55/72. Fisher p 0.54, Holm 0.54. Tasks ahead/behind/tied 3/1/8.
+- g4spec vs raw_guide2: 59/72 vs 67/72. Fisher p 0.076, Holm 0.23. Tasks ahead/behind/tied 1/5/6.
 
 ## Reading
 
-- On these harder tasks neither model produced a geometry with a silent overlap that the referee could see, so the primary outcome cannot separate the arms.
-- The arms differ instead in whether an answer is reached at all:
-  - Plain Geant4 without guidance fails often (qwen by running out of turns, gpt-oss by false alarms).
-  - Either the guide or g4spec fixes this for qwen.
-  - For gpt-oss, g4spec trails the guide arm because of false alarms about g4spec's abilities.
+- With the checks switched off, agents simulated faulty geometries in 5 of 72 runs (6 in any geometry), and 2 of
+  these gave wrong numbers. With the checks on they simulated none.
+- The difference in the primary outcome points to the checks but is not significant after the Holm correction
+  (p 0.058 before correction).
+- Correctness did not differ significantly between the arms with and without checks (59 vs 55).
+- The guide arm reached the most correct answers (67), and its template's use of Geant4's check removed most of its
+  errors before the last run.
+- Plain geant4-pybind without guidance fails often:
+  - Qwen ran out of turns.
+  - gpt-oss gave false alarms.

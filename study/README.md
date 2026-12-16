@@ -108,3 +108,9 @@ restores `exp15_hard/main_h/`, the four runs cut off by the host's low-memory gu
 Each run keeps its result, transcript, the agent's scripts and specifications, and the referee's verdict on every
 captured geometry. The captured GDML files are not stored. The task set was renamed from `tasks_h.py` to
 `tasks_hard.py` by Amendment 1.
+
+The first pass of the Exp 15 geometry check could not open any captured file, and its "no silent error" result was
+an artifact. Amendment 3 of `exp15_hard/PREREGISTRATION_H.md` describes the three faults; `check_geom_h_v2.py` is
+the corrected checker, `main_h/geomcheck.json` its result, and the first pass is kept as `*_badpath1*`.
+`revalidated_n.json` holds the re-validation, with g4spec's checks, of every specification the agents ran
+(`revalidate_n.py`, from Exp 11). The transcript archive now also holds the corrected `capture_check/` folders.
