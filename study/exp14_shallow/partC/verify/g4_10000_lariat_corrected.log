@@ -1,0 +1,1076 @@
+G4GDML: Reading 'lariat.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+G4Material WARNING: duplicate name of material LUCITE
+G4Material WARNING: duplicate name of material POLYSTYRENE
+G4Material WARNING: duplicate name of material W
+G4GDML: Reading solids...
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'lariat.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+@@CHECK volWorld volAuxDetTOFUS_PV~0#0
+@@CHECK volWorld volAuxDetSensitiveWC1_PV~1#0
+@@CHECK volWorld volAuxDetSensitiveWC2_PV~2#0
+@@CHECK volWorld volAuxDetSensitiveWC3_PV~3#0
+@@CHECK volWorld volAuxDetSensitiveWC4_PV~4#0
+@@CHECK volWorld volAuxDetHalo_PV~5#0
+@@CHECK volWorld volAuxDetTOFDS_PV~6#0
+@@CHECK volWorld volAuxDetPunchPaddles_PV~7#0
+@@CHECK volWorld volAuxDetMuonRangeStack_PV~8#0
+@@CHECK volWorld volAuxDetCosmic3_PV~9#0
+@@CHECK volWorld volAuxDetCosmic1_PV~10#0
+@@CHECK volWorld volAuxDetCosmic4_PV~11#0
+@@CHECK volWorld volAuxDetCosmic2_PV~12#0
+@@CHECK volWorld volDetEnclosure_PV~13#0
+@@CHECK volWorld NDBmagnet1_PV~14#0
+@@CHECK volWorld NDBmagnet2_PV~15#0
+@@CHECK volDetEnclosure volTubBottom_PV~0#0
+@@CHECK volDetEnclosure volCryostat_PV~1#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volCryostat_PV~1:0 (G4UnionSolid) with voltheX_PV~6:0 (G4ExtrudedSolid)
+          overlap at local point (941.888,500.357,45.8669) by 104.415 nm  (max of 1 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volDetEnclosure volOuter_ring_PV~2#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volOuter_ring_PV~2:0 (G4Tubs) with volOuter_ring2_PV~3:0 (G4Tubs)
+          overlap at local point (-74.9455,-562.174,34.85) by 150 um  (max of 2572 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volDetEnclosure volOuter_ring2_PV~3#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volOuter_ring2_PV~3:0 (G4Tubs) with volOuter_ring_PV~2:0 (G4Tubs)
+          overlap at local point (-183.904,-511.848,-34.85) by 150 um  (max of 2548 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volDetEnclosure volBottom_PV~4#0
+@@CHECK volDetEnclosure volBottom_PV~5#0
+@@CHECK volDetEnclosure voltheX_PV~6#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume voltheX_PV~6:0 (G4ExtrudedSolid) with volCryostat_PV~1:0 (G4UnionSolid)
+          overlap at local point (332.286,-417.255,458.387) by 104.459 nm  (max of 2 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volDetEnclosure voltheX_PV~7#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume voltheX_PV~7:0 (G4ExtrudedSolid) with volCryostat_PV~1:0 (G4UnionSolid)
+          overlap at local point (332.191,-417.331,-254.864) by 92.3275 nm  (max of 1 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volArgon_cap_L_PV~0#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volArgon_cap_L_PV~0:0 (G4SubtractionSolid) with volInnerSteelTube_PV~8:0 (G4UnionSolid)
+          overlap at local point (-183.87,330.309,503.27) by 1.79749 mm  (max of 102 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volArgon_cap_L_PV~0:0 (G4SubtractionSolid) with volArgonTubeMinusTPC_PV~9:0 (G4SubtractionSolid)
+          overlap at local point (158.462,265.616,503.27) by 2.38 mm  (max of 4703 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volPMTHmmWindow_e_PV~1#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volPMTHmmWindow_e_PV~1:0 (G4Ellipsoid) with volPMTHmm_ph1_PV~5:0 (G4UnionSolid)
+          overlap at local point (20.4555,30.1659,-62) by 500 um  (max of 4756 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volPMTEtlWindow_e_PV~2#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volPMTEtlWindow_e_PV~2:0 (G4Ellipsoid) with volPMTEtl_ph1_PV~4:0 (G4UnionSolid)
+          overlap at local point (-11.9385,17.063,-62) by 500 um  (max of 4575 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volPMTHolder_PV~3#0
+@@CHECK volCryostat volPMTEtl_ph1_PV~4#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volPMTEtl_ph1_PV~4:0 (G4UnionSolid)
+          apparently fully encapsulating volume volPMTEtlWindow_e_PV~2:0 (G4Ellipsoid) at the same level!
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volPMTHmm_ph1_PV~5#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volPMTHmm_ph1_PV~5:0 (G4UnionSolid)
+          apparently fully encapsulating volume volPMTHmmWindow_e_PV~1:0 (G4Ellipsoid) at the same level!
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volArgon_cap_front_PV~6#0
+@@CHECK volCryostat volOuterSteelTube_PV~7#0
+@@CHECK volCryostat volInnerSteelTube_PV~8#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volInnerSteelTube_PV~8:0 (G4UnionSolid) with volArgon_cap_L_PV~0:0 (G4SubtractionSolid)
+          overlap at local point (371.663,-58.51,503.87) by 598.234 um  (max of 7 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volArgonTubeMinusTPC_PV~9#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volArgonTubeMinusTPC_PV~9:0 (G4SubtractionSolid) with volArgon_cap_L_PV~0:0 (G4SubtractionSolid)
+          overlap at local point (173.978,324.13,505.65) by 2.38 mm  (max of 776 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volTPC_PV~10#0
+@@CHECK volCryostat volInner_ring_PV~11#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volInner_ring_PV~11:0 (G4Tubs) with volInner_ring2_PV~12:0 (G4Tubs)
+          overlap at local point (-358.425,227.102,31.675) by 325 um  (max of 2566 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volInner_ring2_PV~12#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volInner_ring2_PV~12:0 (G4Tubs) with volInner_ring_PV~11:0 (G4Tubs)
+          overlap at local point (-315.768,246.578,-34.675) by 325 um  (max of 2648 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volInner_endcap_front_mod_PV~13#0
+@@CHECK volCryostat volInner_endcap_PV~14#0
+@@CHECK volCryostat volOuter_endcap_PV~15#0
+@@CHECK volCryostat volOuter_endcap_front_PV~16#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with mother volume !
+          Overlap is detected for volume volOuter_endcap_front_PV~16:0 (G4SubtractionSolid) with its mother volume volCryostat (G4UnionSolid)
+          protrusion at mother local point (-81.5623,-90.5575,-850.465) by 64.6643 um  (max of 138 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volCryostat volFlangeWindow_PV~17#0
+@@CHECK volTPC volTPCActive_PV~0#0
+@@CHECK volTPC volTPCWidthFace_PV~1#0
+@@CHECK volTPC volTPCWidthFace_PV~2#0
+@@CHECK volTPC volTPCLengthFace_PV~3#0
+@@CHECK volTPC volTPCLengthFace_PV~4#0
+@@CHECK volTPC volTPCBottomFace_PV~5#0
+@@CHECK volTPC volTPCShieldPlane_PV~6#0
+@@CHECK volTPC volTPCPlaneInduction_PV~7#0
+@@CHECK volTPC volTPCPlaneCollection_PV~8#0
+@@CHECK volTPCPlaneCollection volTPCWire0_cPlaneCollection_0_PV~0#0
+@@CHECK volTPCPlaneCollection volTPCWire1_cPlaneCollection_1_PV~1#0
+@@CHECK volTPCPlaneCollection volTPCWire2_cPlaneCollection_2_PV~2#0
+@@CHECK volTPCPlaneCollection volTPCWire3_cPlaneCollection_3_PV~3#0
+@@CHECK volTPCPlaneCollection volTPCWire4_cPlaneCollection_4_PV~4#0
+@@CHECK volTPCPlaneCollection volTPCWire5_cPlaneCollection_5_PV~5#0
+@@CHECK volTPCPlaneCollection volTPCWire6_cPlaneCollection_6_PV~6#0
+@@CHECK volTPCPlaneCollection volTPCWire7_cPlaneCollection_7_PV~7#0
+@@CHECK volTPCPlaneCollection volTPCWire8_cPlaneCollection_8_PV~8#0
+@@CHECK volTPCPlaneCollection volTPCWire9_cPlaneCollection_9_PV~9#0
+@@CHECK volTPCPlaneCollection volTPCWire10_cPlaneCollection_10_PV~10#0
+@@CHECK volTPCPlaneCollection volTPCWire11_cPlaneCollection_11_PV~11#0
+@@CHECK volTPCPlaneCollection volTPCWire12_cPlaneCollection_12_PV~12#0
+@@CHECK volTPCPlaneCollection volTPCWire13_cPlaneCollection_13_PV~13#0
+@@CHECK volTPCPlaneCollection volTPCWire14_cPlaneCollection_14_PV~14#0
+@@CHECK volTPCPlaneCollection volTPCWire15_cPlaneCollection_15_PV~15#0
+@@CHECK volTPCPlaneCollection volTPCWire16_cPlaneCollection_16_PV~16#0
+@@CHECK volTPCPlaneCollection volTPCWire17_cPlaneCollection_17_PV~17#0
+@@CHECK volTPCPlaneCollection volTPCWire18_cPlaneCollection_18_PV~18#0
+@@CHECK volTPCPlaneCollection volTPCWire19_cPlaneCollection_19_PV~19#0
+@@CHECK volTPCPlaneCollection volTPCWire20_cPlaneCollection_20_PV~20#0
+@@CHECK volTPCPlaneCollection volTPCWire21_cPlaneCollection_21_PV~21#0
+@@CHECK volTPCPlaneCollection volTPCWire22_cPlaneCollection_22_PV~22#0
+@@CHECK volTPCPlaneCollection volTPCWire23_cPlaneCollection_23_PV~23#0
+@@CHECK volTPCPlaneCollection volTPCWire24_cPlaneCollection_24_PV~24#0
+@@CHECK volTPCPlaneCollection volTPCWire25_cPlaneCollection_25_PV~25#0
+@@CHECK volTPCPlaneCollection volTPCWire26_cPlaneCollection_26_PV~26#0
+@@CHECK volTPCPlaneCollection volTPCWire27_cPlaneCollection_27_PV~27#0
+@@CHECK volTPCPlaneCollection volTPCWire28_cPlaneCollection_28_PV~28#0
+@@CHECK volTPCPlaneCollection volTPCWire29_cPlaneCollection_29_PV~29#0
+@@CHECK volTPCPlaneCollection volTPCWire30_cPlaneCollection_30_PV~30#0
+@@CHECK volTPCPlaneCollection volTPCWire31_cPlaneCollection_31_PV~31#0
+@@CHECK volTPCPlaneCollection volTPCWire32_cPlaneCollection_32_PV~32#0
+@@CHECK volTPCPlaneCollection volTPCWire33_cPlaneCollection_33_PV~33#0
+@@CHECK volTPCPlaneCollection volTPCWire34_cPlaneCollection_34_PV~34#0
+@@CHECK volTPCPlaneCollection volTPCWire35_cPlaneCollection_35_PV~35#0
+@@CHECK volTPCPlaneCollection volTPCWire36_cPlaneCollection_36_PV~36#0
+@@CHECK volTPCPlaneCollection volTPCWire37_cPlaneCollection_37_PV~37#0
+@@CHECK volTPCPlaneCollection volTPCWire38_cPlaneCollection_38_PV~38#0
+@@CHECK volTPCPlaneCollection volTPCWire39_cPlaneCollection_39_PV~39#0
+@@CHECK volTPCPlaneCollection volTPCWire40_cPlaneCollection_40_PV~40#0
+@@CHECK volTPCPlaneCollection volTPCWire41_cPlaneCollection_41_PV~41#0
+@@CHECK volTPCPlaneCollection volTPCWire42_cPlaneCollection_42_PV~42#0
+@@CHECK volTPCPlaneCollection volTPCWire43_cPlaneCollection_43_PV~43#0
+@@CHECK volTPCPlaneCollection volTPCWire44_cPlaneCollection_44_PV~44#0
+@@CHECK volTPCPlaneCollection volTPCWire45_cPlaneCollection_45_PV~45#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_46_PV~46#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_47_PV~47#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_48_PV~48#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_49_PV~49#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_50_PV~50#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_51_PV~51#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_52_PV~52#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_53_PV~53#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_54_PV~54#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_55_PV~55#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_56_PV~56#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_57_PV~57#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_58_PV~58#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_59_PV~59#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_60_PV~60#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_61_PV~61#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_62_PV~62#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_63_PV~63#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_64_PV~64#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_65_PV~65#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_66_PV~66#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_67_PV~67#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_68_PV~68#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_69_PV~69#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_70_PV~70#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_71_PV~71#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_72_PV~72#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_73_PV~73#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_74_PV~74#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_75_PV~75#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_76_PV~76#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_77_PV~77#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_78_PV~78#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_79_PV~79#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_80_PV~80#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_81_PV~81#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_82_PV~82#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_83_PV~83#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_84_PV~84#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_85_PV~85#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_86_PV~86#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_87_PV~87#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_88_PV~88#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_89_PV~89#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_90_PV~90#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_91_PV~91#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_92_PV~92#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_93_PV~93#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_94_PV~94#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_95_PV~95#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_96_PV~96#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_97_PV~97#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_98_PV~98#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_99_PV~99#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_100_PV~100#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_101_PV~101#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_102_PV~102#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_103_PV~103#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_104_PV~104#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_105_PV~105#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_106_PV~106#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_107_PV~107#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_108_PV~108#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_109_PV~109#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_110_PV~110#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_111_PV~111#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_112_PV~112#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_113_PV~113#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_114_PV~114#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_115_PV~115#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_116_PV~116#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_117_PV~117#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_118_PV~118#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_119_PV~119#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_120_PV~120#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_121_PV~121#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_122_PV~122#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_123_PV~123#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_124_PV~124#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_125_PV~125#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_126_PV~126#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_127_PV~127#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_128_PV~128#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_129_PV~129#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_130_PV~130#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_131_PV~131#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_132_PV~132#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_133_PV~133#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_134_PV~134#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_135_PV~135#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_136_PV~136#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_137_PV~137#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_138_PV~138#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_139_PV~139#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_140_PV~140#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_141_PV~141#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_142_PV~142#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_143_PV~143#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_144_PV~144#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_145_PV~145#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_146_PV~146#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_147_PV~147#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_148_PV~148#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_149_PV~149#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_150_PV~150#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_151_PV~151#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_152_PV~152#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_153_PV~153#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_154_PV~154#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_155_PV~155#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_156_PV~156#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_157_PV~157#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_158_PV~158#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_159_PV~159#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_160_PV~160#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_161_PV~161#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_162_PV~162#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_163_PV~163#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_164_PV~164#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_165_PV~165#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_166_PV~166#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_167_PV~167#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_168_PV~168#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_169_PV~169#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_170_PV~170#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_171_PV~171#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_172_PV~172#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_173_PV~173#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_174_PV~174#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_175_PV~175#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_176_PV~176#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_177_PV~177#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_178_PV~178#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_179_PV~179#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_180_PV~180#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_181_PV~181#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_182_PV~182#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_183_PV~183#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_184_PV~184#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_185_PV~185#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_186_PV~186#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_187_PV~187#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_188_PV~188#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_189_PV~189#0
+@@CHECK volTPCPlaneCollection volTPCWireCommon_cPlaneCollection_190_PV~190#0
+@@CHECK volTPCPlaneCollection volTPCWire191_cPlaneCollection_191_PV~191#0
+@@CHECK volTPCPlaneCollection volTPCWire192_cPlaneCollection_192_PV~192#0
+@@CHECK volTPCPlaneCollection volTPCWire193_cPlaneCollection_193_PV~193#0
+@@CHECK volTPCPlaneCollection volTPCWire194_cPlaneCollection_194_PV~194#0
+@@CHECK volTPCPlaneCollection volTPCWire195_cPlaneCollection_195_PV~195#0
+@@CHECK volTPCPlaneCollection volTPCWire196_cPlaneCollection_196_PV~196#0
+@@CHECK volTPCPlaneCollection volTPCWire197_cPlaneCollection_197_PV~197#0
+@@CHECK volTPCPlaneCollection volTPCWire198_cPlaneCollection_198_PV~198#0
+@@CHECK volTPCPlaneCollection volTPCWire199_cPlaneCollection_199_PV~199#0
+@@CHECK volTPCPlaneCollection volTPCWire200_cPlaneCollection_200_PV~200#0
+@@CHECK volTPCPlaneCollection volTPCWire201_cPlaneCollection_201_PV~201#0
+@@CHECK volTPCPlaneCollection volTPCWire202_cPlaneCollection_202_PV~202#0
+@@CHECK volTPCPlaneCollection volTPCWire203_cPlaneCollection_203_PV~203#0
+@@CHECK volTPCPlaneCollection volTPCWire204_cPlaneCollection_204_PV~204#0
+@@CHECK volTPCPlaneCollection volTPCWire205_cPlaneCollection_205_PV~205#0
+@@CHECK volTPCPlaneCollection volTPCWire206_cPlaneCollection_206_PV~206#0
+@@CHECK volTPCPlaneCollection volTPCWire207_cPlaneCollection_207_PV~207#0
+@@CHECK volTPCPlaneCollection volTPCWire208_cPlaneCollection_208_PV~208#0
+@@CHECK volTPCPlaneCollection volTPCWire209_cPlaneCollection_209_PV~209#0
+@@CHECK volTPCPlaneCollection volTPCWire210_cPlaneCollection_210_PV~210#0
+@@CHECK volTPCPlaneCollection volTPCWire211_cPlaneCollection_211_PV~211#0
+@@CHECK volTPCPlaneCollection volTPCWire212_cPlaneCollection_212_PV~212#0
+@@CHECK volTPCPlaneCollection volTPCWire213_cPlaneCollection_213_PV~213#0
+@@CHECK volTPCPlaneCollection volTPCWire214_cPlaneCollection_214_PV~214#0
+@@CHECK volTPCPlaneCollection volTPCWire215_cPlaneCollection_215_PV~215#0
+@@CHECK volTPCPlaneCollection volTPCWire216_cPlaneCollection_216_PV~216#0
+@@CHECK volTPCPlaneCollection volTPCWire217_cPlaneCollection_217_PV~217#0
+@@CHECK volTPCPlaneCollection volTPCWire218_cPlaneCollection_218_PV~218#0
+@@CHECK volTPCPlaneCollection volTPCWire219_cPlaneCollection_219_PV~219#0
+@@CHECK volTPCPlaneCollection volTPCWire220_cPlaneCollection_220_PV~220#0
+@@CHECK volTPCPlaneCollection volTPCWire221_cPlaneCollection_221_PV~221#0
+@@CHECK volTPCPlaneCollection volTPCWire222_cPlaneCollection_222_PV~222#0
+@@CHECK volTPCPlaneCollection volTPCWire223_cPlaneCollection_223_PV~223#0
+@@CHECK volTPCPlaneCollection volTPCWire224_cPlaneCollection_224_PV~224#0
+@@CHECK volTPCPlaneCollection volTPCWire225_cPlaneCollection_225_PV~225#0
+@@CHECK volTPCPlaneCollection volTPCWire226_cPlaneCollection_226_PV~226#0
+@@CHECK volTPCPlaneCollection volTPCWire227_cPlaneCollection_227_PV~227#0
+@@CHECK volTPCPlaneCollection volTPCWire228_cPlaneCollection_228_PV~228#0
+@@CHECK volTPCPlaneCollection volTPCWire229_cPlaneCollection_229_PV~229#0
+@@CHECK volTPCPlaneCollection volTPCWire230_cPlaneCollection_230_PV~230#0
+@@CHECK volTPCPlaneCollection volTPCWire231_cPlaneCollection_231_PV~231#0
+@@CHECK volTPCPlaneCollection volTPCWire232_cPlaneCollection_232_PV~232#0
+@@CHECK volTPCPlaneCollection volTPCWire233_cPlaneCollection_233_PV~233#0
+@@CHECK volTPCPlaneCollection volTPCWire234_cPlaneCollection_234_PV~234#0
+@@CHECK volTPCPlaneCollection volTPCWire235_cPlaneCollection_235_PV~235#0
+@@CHECK volTPCPlaneCollection volTPCWire236_cPlaneCollection_236_PV~236#0
+@@CHECK volTPCPlaneCollection volTPCWire237_cPlaneCollection_237_PV~237#0
+@@CHECK volTPCPlaneCollection volTPCWire238_cPlaneCollection_238_PV~238#0
+@@CHECK volTPCPlaneCollection volTPCWire239_cPlaneCollection_239_PV~239#0
+@@CHECK volTPCPlaneCollection volTPCWPlaneLengthSide_PV~240#0
+@@CHECK volTPCPlaneCollection volTPCWPlaneLengthSide_PV~241#0
+@@CHECK volTPCPlaneCollection volTPCWPlaneWidthSide_PV~242#0
+@@CHECK volTPCPlaneCollection volTPCWPlaneWidthSide_PV~243#0
+@@CHECK volTPCPlaneInduction volTPCWire0_cPlaneInduction_0_PV~0#0
+@@CHECK volTPCPlaneInduction volTPCWire1_cPlaneInduction_1_PV~1#0
+@@CHECK volTPCPlaneInduction volTPCWire2_cPlaneInduction_2_PV~2#0
+@@CHECK volTPCPlaneInduction volTPCWire3_cPlaneInduction_3_PV~3#0
+@@CHECK volTPCPlaneInduction volTPCWire4_cPlaneInduction_4_PV~4#0
+@@CHECK volTPCPlaneInduction volTPCWire5_cPlaneInduction_5_PV~5#0
+@@CHECK volTPCPlaneInduction volTPCWire6_cPlaneInduction_6_PV~6#0
+@@CHECK volTPCPlaneInduction volTPCWire7_cPlaneInduction_7_PV~7#0
+@@CHECK volTPCPlaneInduction volTPCWire8_cPlaneInduction_8_PV~8#0
+@@CHECK volTPCPlaneInduction volTPCWire9_cPlaneInduction_9_PV~9#0
+@@CHECK volTPCPlaneInduction volTPCWire10_cPlaneInduction_10_PV~10#0
+@@CHECK volTPCPlaneInduction volTPCWire11_cPlaneInduction_11_PV~11#0
+@@CHECK volTPCPlaneInduction volTPCWire12_cPlaneInduction_12_PV~12#0
+@@CHECK volTPCPlaneInduction volTPCWire13_cPlaneInduction_13_PV~13#0
+@@CHECK volTPCPlaneInduction volTPCWire14_cPlaneInduction_14_PV~14#0
+@@CHECK volTPCPlaneInduction volTPCWire15_cPlaneInduction_15_PV~15#0
+@@CHECK volTPCPlaneInduction volTPCWire16_cPlaneInduction_16_PV~16#0
+@@CHECK volTPCPlaneInduction volTPCWire17_cPlaneInduction_17_PV~17#0
+@@CHECK volTPCPlaneInduction volTPCWire18_cPlaneInduction_18_PV~18#0
+@@CHECK volTPCPlaneInduction volTPCWire19_cPlaneInduction_19_PV~19#0
+@@CHECK volTPCPlaneInduction volTPCWire20_cPlaneInduction_20_PV~20#0
+@@CHECK volTPCPlaneInduction volTPCWire21_cPlaneInduction_21_PV~21#0
+@@CHECK volTPCPlaneInduction volTPCWire22_cPlaneInduction_22_PV~22#0
+@@CHECK volTPCPlaneInduction volTPCWire23_cPlaneInduction_23_PV~23#0
+@@CHECK volTPCPlaneInduction volTPCWire24_cPlaneInduction_24_PV~24#0
+@@CHECK volTPCPlaneInduction volTPCWire25_cPlaneInduction_25_PV~25#0
+@@CHECK volTPCPlaneInduction volTPCWire26_cPlaneInduction_26_PV~26#0
+@@CHECK volTPCPlaneInduction volTPCWire27_cPlaneInduction_27_PV~27#0
+@@CHECK volTPCPlaneInduction volTPCWire28_cPlaneInduction_28_PV~28#0
+@@CHECK volTPCPlaneInduction volTPCWire29_cPlaneInduction_29_PV~29#0
+@@CHECK volTPCPlaneInduction volTPCWire30_cPlaneInduction_30_PV~30#0
+@@CHECK volTPCPlaneInduction volTPCWire31_cPlaneInduction_31_PV~31#0
+@@CHECK volTPCPlaneInduction volTPCWire32_cPlaneInduction_32_PV~32#0
+@@CHECK volTPCPlaneInduction volTPCWire33_cPlaneInduction_33_PV~33#0
+@@CHECK volTPCPlaneInduction volTPCWire34_cPlaneInduction_34_PV~34#0
+@@CHECK volTPCPlaneInduction volTPCWire35_cPlaneInduction_35_PV~35#0
+@@CHECK volTPCPlaneInduction volTPCWire36_cPlaneInduction_36_PV~36#0
+@@CHECK volTPCPlaneInduction volTPCWire37_cPlaneInduction_37_PV~37#0
+@@CHECK volTPCPlaneInduction volTPCWire38_cPlaneInduction_38_PV~38#0
+@@CHECK volTPCPlaneInduction volTPCWire39_cPlaneInduction_39_PV~39#0
+@@CHECK volTPCPlaneInduction volTPCWire40_cPlaneInduction_40_PV~40#0
+@@CHECK volTPCPlaneInduction volTPCWire41_cPlaneInduction_41_PV~41#0
+@@CHECK volTPCPlaneInduction volTPCWire42_cPlaneInduction_42_PV~42#0
+@@CHECK volTPCPlaneInduction volTPCWire43_cPlaneInduction_43_PV~43#0
+@@CHECK volTPCPlaneInduction volTPCWire44_cPlaneInduction_44_PV~44#0
+@@CHECK volTPCPlaneInduction volTPCWire45_cPlaneInduction_45_PV~45#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_46_PV~46#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_47_PV~47#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_48_PV~48#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_49_PV~49#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_50_PV~50#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_51_PV~51#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_52_PV~52#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_53_PV~53#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_54_PV~54#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_55_PV~55#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_56_PV~56#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_57_PV~57#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_58_PV~58#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_59_PV~59#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_60_PV~60#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_61_PV~61#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_62_PV~62#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_63_PV~63#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_64_PV~64#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_65_PV~65#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_66_PV~66#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_67_PV~67#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_68_PV~68#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_69_PV~69#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_70_PV~70#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_71_PV~71#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_72_PV~72#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_73_PV~73#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_74_PV~74#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_75_PV~75#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_76_PV~76#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_77_PV~77#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_78_PV~78#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_79_PV~79#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_80_PV~80#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_81_PV~81#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_82_PV~82#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_83_PV~83#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_84_PV~84#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_85_PV~85#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_86_PV~86#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_87_PV~87#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_88_PV~88#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_89_PV~89#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_90_PV~90#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_91_PV~91#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_92_PV~92#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_93_PV~93#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_94_PV~94#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_95_PV~95#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_96_PV~96#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_97_PV~97#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_98_PV~98#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_99_PV~99#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_100_PV~100#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_101_PV~101#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_102_PV~102#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_103_PV~103#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_104_PV~104#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_105_PV~105#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_106_PV~106#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_107_PV~107#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_108_PV~108#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_109_PV~109#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_110_PV~110#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_111_PV~111#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_112_PV~112#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_113_PV~113#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_114_PV~114#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_115_PV~115#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_116_PV~116#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_117_PV~117#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_118_PV~118#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_119_PV~119#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_120_PV~120#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_121_PV~121#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_122_PV~122#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_123_PV~123#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_124_PV~124#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_125_PV~125#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_126_PV~126#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_127_PV~127#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_128_PV~128#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_129_PV~129#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_130_PV~130#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_131_PV~131#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_132_PV~132#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_133_PV~133#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_134_PV~134#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_135_PV~135#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_136_PV~136#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_137_PV~137#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_138_PV~138#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_139_PV~139#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_140_PV~140#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_141_PV~141#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_142_PV~142#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_143_PV~143#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_144_PV~144#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_145_PV~145#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_146_PV~146#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_147_PV~147#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_148_PV~148#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_149_PV~149#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_150_PV~150#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_151_PV~151#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_152_PV~152#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_153_PV~153#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_154_PV~154#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_155_PV~155#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_156_PV~156#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_157_PV~157#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_158_PV~158#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_159_PV~159#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_160_PV~160#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_161_PV~161#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_162_PV~162#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_163_PV~163#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_164_PV~164#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_165_PV~165#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_166_PV~166#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_167_PV~167#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_168_PV~168#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_169_PV~169#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_170_PV~170#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_171_PV~171#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_172_PV~172#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_173_PV~173#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_174_PV~174#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_175_PV~175#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_176_PV~176#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_177_PV~177#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_178_PV~178#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_179_PV~179#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_180_PV~180#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_181_PV~181#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_182_PV~182#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_183_PV~183#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_184_PV~184#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_185_PV~185#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_186_PV~186#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_187_PV~187#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_188_PV~188#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_189_PV~189#0
+@@CHECK volTPCPlaneInduction volTPCWireCommon_cPlaneInduction_190_PV~190#0
+@@CHECK volTPCPlaneInduction volTPCWire191_cPlaneInduction_191_PV~191#0
+@@CHECK volTPCPlaneInduction volTPCWire192_cPlaneInduction_192_PV~192#0
+@@CHECK volTPCPlaneInduction volTPCWire193_cPlaneInduction_193_PV~193#0
+@@CHECK volTPCPlaneInduction volTPCWire194_cPlaneInduction_194_PV~194#0
+@@CHECK volTPCPlaneInduction volTPCWire195_cPlaneInduction_195_PV~195#0
+@@CHECK volTPCPlaneInduction volTPCWire196_cPlaneInduction_196_PV~196#0
+@@CHECK volTPCPlaneInduction volTPCWire197_cPlaneInduction_197_PV~197#0
+@@CHECK volTPCPlaneInduction volTPCWire198_cPlaneInduction_198_PV~198#0
+@@CHECK volTPCPlaneInduction volTPCWire199_cPlaneInduction_199_PV~199#0
+@@CHECK volTPCPlaneInduction volTPCWire200_cPlaneInduction_200_PV~200#0
+@@CHECK volTPCPlaneInduction volTPCWire201_cPlaneInduction_201_PV~201#0
+@@CHECK volTPCPlaneInduction volTPCWire202_cPlaneInduction_202_PV~202#0
+@@CHECK volTPCPlaneInduction volTPCWire203_cPlaneInduction_203_PV~203#0
+@@CHECK volTPCPlaneInduction volTPCWire204_cPlaneInduction_204_PV~204#0
+@@CHECK volTPCPlaneInduction volTPCWire205_cPlaneInduction_205_PV~205#0
+@@CHECK volTPCPlaneInduction volTPCWire206_cPlaneInduction_206_PV~206#0
+@@CHECK volTPCPlaneInduction volTPCWire207_cPlaneInduction_207_PV~207#0
+@@CHECK volTPCPlaneInduction volTPCWire208_cPlaneInduction_208_PV~208#0
+@@CHECK volTPCPlaneInduction volTPCWire209_cPlaneInduction_209_PV~209#0
+@@CHECK volTPCPlaneInduction volTPCWire210_cPlaneInduction_210_PV~210#0
+@@CHECK volTPCPlaneInduction volTPCWire211_cPlaneInduction_211_PV~211#0
+@@CHECK volTPCPlaneInduction volTPCWire212_cPlaneInduction_212_PV~212#0
+@@CHECK volTPCPlaneInduction volTPCWire213_cPlaneInduction_213_PV~213#0
+@@CHECK volTPCPlaneInduction volTPCWire214_cPlaneInduction_214_PV~214#0
+@@CHECK volTPCPlaneInduction volTPCWire215_cPlaneInduction_215_PV~215#0
+@@CHECK volTPCPlaneInduction volTPCWire216_cPlaneInduction_216_PV~216#0
+@@CHECK volTPCPlaneInduction volTPCWire217_cPlaneInduction_217_PV~217#0
+@@CHECK volTPCPlaneInduction volTPCWire218_cPlaneInduction_218_PV~218#0
+@@CHECK volTPCPlaneInduction volTPCWire219_cPlaneInduction_219_PV~219#0
+@@CHECK volTPCPlaneInduction volTPCWire220_cPlaneInduction_220_PV~220#0
+@@CHECK volTPCPlaneInduction volTPCWire221_cPlaneInduction_221_PV~221#0
+@@CHECK volTPCPlaneInduction volTPCWire222_cPlaneInduction_222_PV~222#0
+@@CHECK volTPCPlaneInduction volTPCWire223_cPlaneInduction_223_PV~223#0
+@@CHECK volTPCPlaneInduction volTPCWire224_cPlaneInduction_224_PV~224#0
+@@CHECK volTPCPlaneInduction volTPCWire225_cPlaneInduction_225_PV~225#0
+@@CHECK volTPCPlaneInduction volTPCWire226_cPlaneInduction_226_PV~226#0
+@@CHECK volTPCPlaneInduction volTPCWire227_cPlaneInduction_227_PV~227#0
+@@CHECK volTPCPlaneInduction volTPCWire228_cPlaneInduction_228_PV~228#0
+@@CHECK volTPCPlaneInduction volTPCWire229_cPlaneInduction_229_PV~229#0
+@@CHECK volTPCPlaneInduction volTPCWire230_cPlaneInduction_230_PV~230#0
+@@CHECK volTPCPlaneInduction volTPCWire231_cPlaneInduction_231_PV~231#0
+@@CHECK volTPCPlaneInduction volTPCWire232_cPlaneInduction_232_PV~232#0
+@@CHECK volTPCPlaneInduction volTPCWire233_cPlaneInduction_233_PV~233#0
+@@CHECK volTPCPlaneInduction volTPCWire234_cPlaneInduction_234_PV~234#0
+@@CHECK volTPCPlaneInduction volTPCWire235_cPlaneInduction_235_PV~235#0
+@@CHECK volTPCPlaneInduction volTPCWire236_cPlaneInduction_236_PV~236#0
+@@CHECK volTPCPlaneInduction volTPCWire237_cPlaneInduction_237_PV~237#0
+@@CHECK volTPCPlaneInduction volTPCWire238_cPlaneInduction_238_PV~238#0
+@@CHECK volTPCPlaneInduction volTPCWire239_cPlaneInduction_239_PV~239#0
+@@CHECK volTPCPlaneInduction volTPCWPlaneLengthSide_PV~240#0
+@@CHECK volTPCPlaneInduction volTPCWPlaneLengthSide_PV~241#0
+@@CHECK volTPCPlaneInduction volTPCWPlaneWidthSide_PV~242#0
+@@CHECK volTPCPlaneInduction volTPCWPlaneWidthSide_PV~243#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~0#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~1#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~2#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~3#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~4#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~5#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~6#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~7#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~8#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~9#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~10#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~11#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~12#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~13#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~14#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~15#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~16#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~17#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~18#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~19#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~20#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~21#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~22#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~23#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~24#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~25#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~26#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~27#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~28#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~29#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~30#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~31#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~32#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~33#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~34#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~35#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~36#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~37#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~38#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~39#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~40#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~41#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~42#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~43#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~44#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~45#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~46#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~47#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~48#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~49#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~50#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~51#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~52#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~53#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~54#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~55#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~56#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~57#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~58#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~59#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~60#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~61#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~62#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~63#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~64#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~65#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~66#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~67#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~68#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~69#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~70#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~71#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~72#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~73#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~74#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~75#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~76#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~77#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~78#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~79#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~80#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~81#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~82#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~83#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~84#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~85#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~86#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~87#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~88#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~89#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~90#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~91#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~92#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~93#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~94#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~95#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~96#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~97#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~98#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~99#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~100#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~101#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~102#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~103#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~104#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~105#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~106#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~107#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~108#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~109#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~110#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~111#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~112#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~113#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~114#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~115#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~116#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~117#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~118#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~119#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~120#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~121#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~122#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~123#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~124#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~125#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~126#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~127#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~128#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~129#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~130#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~131#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~132#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~133#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~134#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~135#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~136#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~137#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~138#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~139#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~140#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~141#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~142#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~143#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~144#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~145#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~146#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~147#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~148#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~149#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~150#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~151#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~152#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~153#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~154#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~155#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~156#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~157#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~158#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~159#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~160#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~161#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~162#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~163#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~164#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~165#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~166#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~167#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~168#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~169#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~170#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~171#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~172#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~173#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~174#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~175#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~176#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~177#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~178#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~179#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~180#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~181#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~182#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~183#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~184#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~185#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~186#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~187#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~188#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~189#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~190#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~191#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~192#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~193#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~194#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~195#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~196#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~197#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~198#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~199#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~200#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~201#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~202#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~203#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~204#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~205#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~206#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~207#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~208#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~209#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~210#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~211#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~212#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~213#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~214#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~215#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~216#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~217#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~218#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~219#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~220#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~221#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~222#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~223#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~224#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWire_PV~225#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneLengthSide_PV~226#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneLengthSide_PV~227#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWidthSide_PV~228#0
+@@CHECK volTPCShieldPlane volTPCShieldPlaneWidthSide_PV~229#0
+@@CHECK volAuxDetMuonRangeStack MuShort0_PV~0#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint0_PV~1#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint1_PV~2#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint2_PV~3#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint3_PV~4#0
+@@CHECK volAuxDetMuonRangeStack MuShort1_PV~5#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint4_PV~6#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint5_PV~7#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint6_PV~8#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint7_PV~9#0
+@@CHECK volAuxDetMuonRangeStack MuLong0_PV~10#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint8_PV~11#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint9_PV~12#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint10_PV~13#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint11_PV~14#0
+@@CHECK volAuxDetMuonRangeStack MuMed0_PV~15#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint12_PV~16#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint13_PV~17#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint14_PV~18#0
+@@CHECK volAuxDetMuonRangeStack volAuxDetSensitiveMuScint15_PV~19#0
+@@CHECK volAuxDetMuonRangeStack MuMed1_PV~20#0
+@@CHECK volAuxDetMuonRangeStack MuMed2_PV~21#0
+@@CHECK volAuxDetMuonRangeStack MuMed3_PV~22#0
+@@CHECK volAuxDetMuonRangeStack MuMed4_PV~23#0
+@@CHECK volAuxDetMuonRangeStack MuMed5_PV~24#0
+@@CHECK volAuxDetMuonRangeStack MuLong1_PV~25#0
+@@CHECK volAuxDetMuonRangeStack MuMed6_PV~26#0
+@@CHECK volAuxDetPunchPaddles volAuxDetSensitivePunchUL_PV~0#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with mother volume !
+          Overlap is detected for volume volAuxDetSensitivePunchUL_PV~0:0 (G4Box) with its mother volume volAuxDetPunchPaddles (G4Box)
+          protrusion at mother local point (300,370.678,0.224088) by 5.70866 in  (max of 4651 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volAuxDetPunchPaddles volAuxDetSensitivePunchLR_PV~1#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with mother volume !
+          Overlap is detected for volume volAuxDetSensitivePunchLR_PV~1:0 (G4Box) with its mother volume volAuxDetPunchPaddles (G4Box)
+          protrusion at mother local point (-300,392.85,-7.38144) by 5.70866 in  (max of 4682 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volAuxDetPunchPaddles volAuxDetSensitivePunchUR_PV~2#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with mother volume !
+          Overlap is detected for volume volAuxDetSensitivePunchUR_PV~2:0 (G4Box) with its mother volume volAuxDetPunchPaddles (G4Box)
+          protrusion at mother local point (505,201.242,15.1579) by 13.7795 in  (max of 7004 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volAuxDetSensitivePunchUR_PV~2:0 (G4Box) with volAuxDetSensitivePunchLL_PV~3:0 (G4Box)
+          overlap at local point (135.074,-171.08,0) by 5 mm  (max of 395 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK volAuxDetPunchPaddles volAuxDetSensitivePunchLL_PV~3#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with mother volume !
+          Overlap is detected for volume volAuxDetSensitivePunchLL_PV~3:0 (G4Box) with its mother volume volAuxDetPunchPaddles (G4Box)
+          protrusion at mother local point (-505,-1.17022,23.2198) by 13.7795 in  (max of 6989 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume volAuxDetSensitivePunchLL_PV~3:0 (G4Box) with volAuxDetSensitivePunchUR_PV~2:0 (G4Box)
+          overlap at local point (-141.671,-284.825,0) by 5 mm  (max of 383 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+RESULT 800 placements 19 flagged 5.5 s

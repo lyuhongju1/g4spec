@@ -16,6 +16,8 @@ repository root.
 | `exp11_nocheck/` | g4spec with its checks switched off | the `sitecustomize.py` that disables the checks, harness, runner, re-validation of executed specifications, pre-registration and hash file, grading and analysis outputs, results |
 | `exp12_template/` | Raw bindings with a corrected-template guide | the corrected guide, harness, runner, pre-registration and hash file, grading and analysis outputs, results |
 | `exp13_realcheck/` | Published detector geometries | the GDML importer that feeds Geant4's volume tree to the g4spec checks, the Geant4 overlap-check and adjudication scripts, the source list with commits and hashes, a fetch script, release-history scan, all check outputs and results, and the count of agent runs that switched on Geant4's check |
+| `exp14_shallow/` | Shallow overlaps | overlaps of 1, 10 and 100 um simulated against corrected detectors with a null repeat, and Part C on the published LArIAT and MOLLER geometries with the scripts that correct them, pre-registration and hash file, run outputs, analyses and results |
+| `exp15_hard/` | Tasks with nested and crowded geometry | the 12 harder tasks and their keys, harness, runner, the geometry capture (`capture_site/`, `nocheck_capture_site/`), the Geant4 overlap referee, pre-registration with two amendments and hash file, grading, geometry-check and analysis outputs, results |
 | `linux_replication/` | Linux replication | the non-agent experiments repeated on a Linux node |
 | `figures/` | Figures | plotting scripts and the figures |
 | `human_check/` | Blind grading check | hand-graded sample of 24 runs and its agreement with the script |
@@ -57,6 +59,8 @@ experiment, `PREREGISTRATION_E.deviation3.sha256`). The harnesses were revised b
 | External answer keys | `PREREGISTRATION_E*.sha256` | `agent_run_e.py`, `agent_run_oa_e.py` (`deviation1`) |
 | Raw bindings with a guide | `exp10_guide/PREREGISTRATION_G.sha256` | `exp10_guide/agent_run_oa_g.py` |
 | g4spec without checks | `exp11_nocheck/PREREGISTRATION_N.sha256` | `exp11_nocheck/agent_run_oa_n.py` |
+| Shallow overlaps | `exp14_shallow/PREREGISTRATION_S.sha256` | `exp14_shallow/run_shallow.py` |
+| Tasks with nested and crowded geometry | `exp15_hard/PREREGISTRATION_H.sha256` (freeze and amendment 2) | `exp15_hard/agent_run_oa_h.py` |
 
 A copy verifies by content (`sha256sum` of the copy equals the recorded hash). The `agent_run.py` frozen for the
 realistic-task experiment was not preserved; the current file is the version frozen for the follow-up experiment,
@@ -90,3 +94,17 @@ The published GDML files of Exp 13 are not redistributed. `exp13_realcheck/fetch
 at the recorded commit and checks its SHA-256 against `data/sources.json` and `data2/sources.json`. Two earlier passes
 of the scan, before the duplicate-name fix and before Geant4's report limit was raised, are not included; their
 findings are superseded by `out/` and `adjudicate/`.
+
+## Exp 14 and Exp 15 data
+
+The paths in `exp14_shallow/PREREGISTRATION_S.sha256` and `exp15_hard/PREREGISTRATION_H.sha256` resolve from `study/`.
+Exp 14 Part C reads the LArIAT and MOLLER files fetched by `exp13_realcheck/fetch_sources.py`; the corrected GDML is
+not stored and is rebuilt by `exp14_shallow/partC/make_lariat_corrected.py` and `make_moller_corrected.py`, whose edit
+logs are in `partC/verify/`. The departures of Part C from the registered corrections are described in
+`partC/RESULTS_C.md`.
+
+The Exp 15 runs are in `transcripts/g4spec_agent_transcripts_exp15.tar.gz` (10 MB); extracting it from inside `study/`
+restores `exp15_hard/main_h/`, the four runs cut off by the host's low-memory guard (`main_h_cutoff1/`) and both pilots.
+Each run keeps its result, transcript, the agent's scripts and specifications, and the referee's verdict on every
+captured geometry. The captured GDML files are not stored. The task set was renamed from `tasks_h.py` to
+`tasks_hard.py` by Amendment 1.

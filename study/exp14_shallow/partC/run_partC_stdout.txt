@@ -1,0 +1,13 @@
+14:50:43 start lariat correct seed 106 free 4.04 GB
+14:51:07 end lariat correct exit 0 @@DONE n=10000 cpu_s=23.1 init_s=0.5
+14:51:08 start lariat null seed 206 free 3.99 GB
+14:51:32 end lariat null exit 0 @@DONE n=10000 cpu_s=23.4 init_s=0.6
+14:51:33 start lariat published seed 360 free 4.04 GB
+14:51:57 end lariat published exit 0 @@DONE n=10000 cpu_s=22.5 init_s=0.5
+14:51:58 start moller correct seed 107 free 3.98 GB
+15:03:48 end moller correct exit 0 @@DONE n=10000 cpu_s=692.8 init_s=1.3
+15:03:49 start moller null seed 207 free 4.15 GB
+15:15:08 end moller null exit 0 @@DONE n=10000 cpu_s=657.2 init_s=1.4
+15:15:09 start moller published seed 370 free 3.58 GB
+15:26:36 end moller published exit 0 @@DONE n=10000 cpu_s=673.9 init_s=1.3
+15:26:37 ALLDONE

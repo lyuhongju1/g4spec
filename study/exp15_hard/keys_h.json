@@ -1,0 +1,98 @@
+{
+ "h1_nai_can": {
+  "key": 0.57514,
+  "rel_err_key": 0.001921862106078798,
+  "rel_err_at_min": 0.006077461603977135,
+  "rel_tol": 0.03,
+  "n_key": 200000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h1-run-012364ab35"
+ },
+ "h4_wrapped_matrix": {
+  "key": 1536.8638446248651,
+  "rel_err_key": 0.0006492890845214266,
+  "rel_err_at_min": 0.0018364668584620243,
+  "rel_tol": 0.03,
+  "n_key": 4000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h4-run-37aa925cc0"
+ },
+ "h5_sampling_modules": {
+  "key": 111.92417783748785,
+  "rel_err_key": 0.0014937335051894978,
+  "rel_err_at_min": 0.00422491636322018,
+  "rel_tol": 0.03,
+  "n_key": 8000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h5-run-ed448cb21c"
+ },
+ "h8_drift_chamber": {
+  "key": 50.515858686259534,
+  "rel_err_key": 0.002055910597623442,
+  "rel_err_at_min": 0.006501360154168032,
+  "rel_tol": 0.03,
+  "n_key": 100000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h8-run-f6c74d2976"
+ },
+ "h9_hodoscope": {
+  "key": 3.7638759059371667,
+  "rel_err_key": 0.0015061748934129765,
+  "rel_err_at_min": 0.004762943217746345,
+  "rel_tol": 0.03,
+  "n_key": 50000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h9-run-3b14726780"
+ },
+ "h10_tile_frame": {
+  "key": 3.1589119934088647,
+  "rel_err_key": 0.002625875187707228,
+  "rel_err_at_min": 0.008303746444477015,
+  "rel_tol": 0.04,
+  "n_key": 50000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h10-run-a26802807d"
+ },
+ "h2_hpge_well": {
+  "key": 0.124255,
+  "rel_err_key": 0.0059363293021151824,
+  "rel_err_at_min": 0.011872658604230365,
+  "rel_tol": 0.05,
+  "n_key": 200000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h2-run-ee28beff6d"
+ },
+ "h3_onion": {
+  "key": 57.76003456938209,
+  "rel_err_key": 0.004283951161900931,
+  "rel_err_at_min": 0.013547043056531687,
+  "rel_tol": 0.06,
+  "n_key": 1000000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h3-run-470ae708e0"
+ },
+ "h6_pipe_barrel": {
+  "key": 285.79272087775655,
+  "rel_err_key": 0.0008545286941491453,
+  "rel_err_at_min": 0.0027022569994806997,
+  "rel_tol": 0.03,
+  "n_key": 100000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h6-run-cb8b7b91f3"
+ },
+ "h7_tilted_sensors": {
+  "key": 106.91732990673938,
+  "rel_err_key": 0.0008435307692998175,
+  "rel_err_at_min": 0.00266747850742146,
+  "rel_tol": 0.03,
+  "n_key": 50000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h7-run-560675f3a0"
+ },
+ "h11_collimator": {
+  "key": 175.61380837526733,
+  "rel_err_key": 0.00424475574309413,
+  "rel_err_at_min": 0.00848951148618826,
+  "rel_tol": 0.04,
+  "n_key": 200000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h11-run-a912e8a557"
+ },
+ "h12_water_pipe": {
+  "key": 103.31289945289453,
+  "rel_err_key": 0.004913574051829121,
+  "rel_err_at_min": 0.009827148103658243,
+  "rel_tol": 0.04,
+  "n_key": 200000,
+  "run_dir": "C:\\Users\\lyuho\\Downloads\\g4spec-paper\\exp15_hard\\key_runs\\h12-run-30ef303e10"
+ }
+}

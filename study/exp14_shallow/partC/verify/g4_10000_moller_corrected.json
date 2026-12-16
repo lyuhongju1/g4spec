@@ -1,0 +1,217 @@
+{
+ "file": "mollerMother.gdml",
+ "resolution": 10000,
+ "placements": 2496,
+ "skipped": 0,
+ "bad": [
+  {
+   "mother": "logicDownstream",
+   "volume": "Driftpipe~0#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "DSendtube_phys~2#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "Driftpipe_endphys~5#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "DSendPlate_phys~19#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "DSendTop_phys~20#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "dcoil4_2~93#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "dcoil4_3~97#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "dcoil4_4~101#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "dcoil4_5~105#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "dcoil4_6~109#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "dcoil4_7~113#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "Coll5_logic1_PV~142#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "Coll5_logic1_PV~144#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "Coll5_logic1_PV~146#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "Coll5_logic1_PV~148#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "Coll5_logic1_PV~150#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "Coll5_logic1_PV~152#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "Coll5_logic1_PV~154#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_epoxy_protector_5_PV~179#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_epoxy_protector_5_PV~189#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_epoxy_protector_5_PV~194#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_epoxy_protector_5_PV~204#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_6_PV~210#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_6_PV~219#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_7_PV~220#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_8_PV~221#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_9_PV~222#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_6_PV~228#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_7_PV~229#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_8_PV~230#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_9_PV~231#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_6_PV~237#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_7_PV~238#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_8_PV~239#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_9_PV~240#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_6_PV~246#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_7_PV~247#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_8_PV~248#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_9_PV~249#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_6_PV~255#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_7_PV~256#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_8_PV~257#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_9_PV~258#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_6_PV~264#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_7_PV~265#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_8_PV~266#0"
+  },
+  {
+   "mother": "logicDownstream",
+   "volume": "logic_clamp_9_PV~267#0"
+  },
+  {
+   "mother": "upstreamTorusRegion",
+   "volume": "UScoil~9#0"
+  },
+  {
+   "mother": "upstreamTorusRegion",
+   "volume": "EnclosureFront_SupportPlate_phys~27#0"
+  },
+  {
+   "mother": "upstreamTorusRegion",
+   "volume": "EnclosureBack_SupportPlate_phys~28#0"
+  },
+  {
+   "mother": "targetRegion",
+   "volume": "target_chamber_vol3_PV~14#0"
+  },
+  {
+   "mother": "targetRegion",
+   "volume": "TubeVol6_PV~15#0"
+  }
+ ],
+ "check_s": 6.8
+}

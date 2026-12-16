@@ -1,0 +1,11 @@
+{
+ "file": "hybrid/hybridDaughter_unified.gdml",
+ "old": "<position unit=\"mm\" name=\"Driftpipeend_pos\" x=\"0\" y=\"0.01\" z=\"(501.453*25.4)-11287.5+(3*25.4)/2\"/>",
+ "new": "<position unit=\"mm\" name=\"Driftpipeend_pos\" x=\"0\" y=\"0\" z=\"(501.453*25.4)-11287.5+(3*25.4)/2\"/>",
+ "shift_um": 10,
+ "direction": "-y",
+ "sha256_published": "e5ef7cd74a70d24fa8f21d81bb4bcf37b3ca4e6596241b1499b19c9912badef4",
+ "sha256_corrected": "324e591d685af8773dc20344e6efd916f9df389f0f6114d02da51523765997a6",
+ "other_files_identical": 318,
+ "other_files": 318
+}

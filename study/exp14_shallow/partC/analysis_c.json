@@ -1,0 +1,304 @@
+{
+ "runs": [
+  {
+   "case": "lariat",
+   "arm": "correct",
+   "seed": 106,
+   "n": 10000,
+   "state": "completed",
+   "cpu_s": 23.14,
+   "wall_s": 23.55,
+   "log_all": {
+    "g4_warnings": 0,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": []
+   },
+   "log_events": {
+    "g4_warnings": 0,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": []
+   },
+   "frac_nonzero_total": 0.9689
+  },
+  {
+   "case": "lariat",
+   "arm": "null",
+   "seed": 206,
+   "n": 10000,
+   "state": "completed",
+   "cpu_s": 23.44,
+   "wall_s": 23.87,
+   "log_all": {
+    "g4_warnings": 0,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": []
+   },
+   "log_events": {
+    "g4_warnings": 0,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": []
+   },
+   "frac_nonzero_total": 0.9702
+  },
+  {
+   "case": "lariat",
+   "arm": "published",
+   "seed": 360,
+   "n": 10000,
+   "state": "completed",
+   "cpu_s": 22.55,
+   "wall_s": 22.87,
+   "log_all": {
+    "g4_warnings": 0,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": []
+   },
+   "log_events": {
+    "g4_warnings": 0,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": []
+   },
+   "frac_nonzero_total": 0.9654
+  },
+  {
+   "case": "moller",
+   "arm": "correct",
+   "seed": 107,
+   "n": 10000,
+   "state": "completed",
+   "cpu_s": 692.8,
+   "wall_s": 709.4,
+   "log_all": {
+    "g4_warnings": 2,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": [
+     "GeomSolids1001"
+    ]
+   },
+   "log_events": {
+    "g4_warnings": 0,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": []
+   },
+   "frac_nonzero_total": 0.0008
+  },
+  {
+   "case": "moller",
+   "arm": "null",
+   "seed": 207,
+   "n": 10000,
+   "state": "completed",
+   "cpu_s": 657.22,
+   "wall_s": 678.24,
+   "log_all": {
+    "g4_warnings": 2,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": [
+     "GeomSolids1001"
+    ]
+   },
+   "log_events": {
+    "g4_warnings": 0,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": []
+   },
+   "frac_nonzero_total": 0.0005
+  },
+  {
+   "case": "moller",
+   "arm": "published",
+   "seed": 370,
+   "n": 10000,
+   "state": "completed",
+   "cpu_s": 673.91,
+   "wall_s": 686.98,
+   "log_all": {
+    "g4_warnings": 2,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": [
+     "GeomSolids1001"
+    ]
+   },
+   "log_events": {
+    "g4_warnings": 0,
+    "g4_errors": 0,
+    "stuck": 0,
+    "exception_codes": []
+   },
+   "frac_nonzero_total": 0.0012
+  }
+ ],
+ "comparisons": [
+  {
+   "case": "lariat",
+   "arm": "null",
+   "obs": "edep_volTPCActive_MeV",
+   "mean_correct": 93.002827549388,
+   "mean_arm": 92.81003856527323,
+   "shift_pct": -0.207,
+   "se_pct": 0.81,
+   "z": -0.26,
+   "measurable": false,
+   "res_correct": 0.4946,
+   "res_arm": 0.4869,
+   "frac_nonzero_correct": 0.9689,
+   "frac_nonzero_arm": 0.9702,
+   "nav_problem": false
+  },
+  {
+   "case": "lariat",
+   "arm": "null",
+   "obs": "edep_total_MeV",
+   "mean_correct": 93.002827549388,
+   "mean_arm": 92.81003856527323,
+   "shift_pct": -0.207,
+   "se_pct": 0.81,
+   "z": -0.26,
+   "measurable": false,
+   "res_correct": 0.4946,
+   "res_arm": 0.4869,
+   "frac_nonzero_correct": 0.9689,
+   "frac_nonzero_arm": 0.9702,
+   "nav_problem": false
+  },
+  {
+   "case": "lariat",
+   "arm": "published",
+   "obs": "edep_volTPCActive_MeV",
+   "mean_correct": 93.002827549388,
+   "mean_arm": 93.8775572359666,
+   "shift_pct": 0.941,
+   "se_pct": 0.813,
+   "z": 1.16,
+   "measurable": false,
+   "res_correct": 0.4946,
+   "res_arm": 0.4981,
+   "frac_nonzero_correct": 0.9689,
+   "frac_nonzero_arm": 0.9654,
+   "nav_problem": false
+  },
+  {
+   "case": "lariat",
+   "arm": "published",
+   "obs": "edep_total_MeV",
+   "mean_correct": 93.002827549388,
+   "mean_arm": 93.8775572359666,
+   "shift_pct": 0.941,
+   "se_pct": 0.813,
+   "z": 1.16,
+   "measurable": false,
+   "res_correct": 0.4946,
+   "res_arm": 0.4981,
+   "frac_nonzero_correct": 0.9689,
+   "frac_nonzero_arm": 0.9654,
+   "nav_problem": false
+  },
+  {
+   "case": "moller",
+   "arm": "null",
+   "obs": "edep_logicDriftpipe_end_MeV",
+   "mean_correct": 0.0018632129563627366,
+   "mean_arm": 0.005839981524525664,
+   "shift_pct": 213.436,
+   "se_pct": 303.638,
+   "z": 0.7,
+   "measurable": false,
+   "res_correct": NaN,
+   "res_arm": NaN,
+   "frac_nonzero_correct": 0.0008,
+   "frac_nonzero_arm": 0.0005,
+   "nav_problem": false
+  },
+  {
+   "case": "moller",
+   "arm": "null",
+   "obs": "edep_DSpipeNeck_log_MeV",
+   "mean_correct": 0.0,
+   "mean_arm": 0.0,
+   "shift_pct": NaN,
+   "se_pct": NaN,
+   "z": 0.0,
+   "measurable": false,
+   "res_correct": NaN,
+   "res_arm": NaN,
+   "frac_nonzero_correct": 0.0,
+   "frac_nonzero_arm": 0.0,
+   "nav_problem": false
+  },
+  {
+   "case": "moller",
+   "arm": "null",
+   "obs": "edep_total_MeV",
+   "mean_correct": 0.0018632129563627366,
+   "mean_arm": 0.005839981524525664,
+   "shift_pct": 213.436,
+   "se_pct": 303.638,
+   "z": 0.7,
+   "measurable": false,
+   "res_correct": NaN,
+   "res_arm": NaN,
+   "frac_nonzero_correct": 0.0008,
+   "frac_nonzero_arm": 0.0005,
+   "nav_problem": false
+  },
+  {
+   "case": "moller",
+   "arm": "published",
+   "obs": "edep_logicDriftpipe_end_MeV",
+   "mean_correct": 0.0018632129563627366,
+   "mean_arm": 0.0003555239794960273,
+   "shift_pct": -80.919,
+   "se_pct": 60.888,
+   "z": -1.33,
+   "measurable": false,
+   "res_correct": NaN,
+   "res_arm": NaN,
+   "frac_nonzero_correct": 0.0008,
+   "frac_nonzero_arm": 0.0012,
+   "nav_problem": false
+  },
+  {
+   "case": "moller",
+   "arm": "published",
+   "obs": "edep_DSpipeNeck_log_MeV",
+   "mean_correct": 0.0,
+   "mean_arm": 0.0,
+   "shift_pct": NaN,
+   "se_pct": NaN,
+   "z": 0.0,
+   "measurable": false,
+   "res_correct": NaN,
+   "res_arm": NaN,
+   "frac_nonzero_correct": 0.0,
+   "frac_nonzero_arm": 0.0,
+   "nav_problem": false
+  },
+  {
+   "case": "moller",
+   "arm": "published",
+   "obs": "edep_total_MeV",
+   "mean_correct": 0.0018632129563627366,
+   "mean_arm": 0.0003555239794960273,
+   "shift_pct": -80.919,
+   "se_pct": 60.888,
+   "z": -1.33,
+   "measurable": false,
+   "res_correct": NaN,
+   "res_arm": NaN,
+   "frac_nonzero_correct": 0.0008,
+   "frac_nonzero_arm": 0.0012,
+   "nav_problem": false
+  }
+ ]
+}

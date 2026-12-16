@@ -1,0 +1,18 @@
+lariat  correct   seed 106 n 10000 completed cpu 23 s  all-log {'g4_warnings': 0, 'g4_errors': 0, 'stuck': 0, 'exception_codes': []}  event-loop {'g4_warnings': 0, 'g4_errors': 0, 'stuck': 0, 'exception_codes': []}
+lariat  null      seed 206 n 10000 completed cpu 23 s  all-log {'g4_warnings': 0, 'g4_errors': 0, 'stuck': 0, 'exception_codes': []}  event-loop {'g4_warnings': 0, 'g4_errors': 0, 'stuck': 0, 'exception_codes': []}
+lariat  published seed 360 n 10000 completed cpu 23 s  all-log {'g4_warnings': 0, 'g4_errors': 0, 'stuck': 0, 'exception_codes': []}  event-loop {'g4_warnings': 0, 'g4_errors': 0, 'stuck': 0, 'exception_codes': []}
+moller  correct   seed 107 n 10000 completed cpu 693 s  all-log {'g4_warnings': 2, 'g4_errors': 0, 'stuck': 0, 'exception_codes': ['GeomSolids1001']}  event-loop {'g4_warnings': 0, 'g4_errors': 0, 'stuck': 0, 'exception_codes': []}
+moller  null      seed 207 n 10000 completed cpu 657 s  all-log {'g4_warnings': 2, 'g4_errors': 0, 'stuck': 0, 'exception_codes': ['GeomSolids1001']}  event-loop {'g4_warnings': 0, 'g4_errors': 0, 'stuck': 0, 'exception_codes': []}
+moller  published seed 370 n 10000 completed cpu 674 s  all-log {'g4_warnings': 2, 'g4_errors': 0, 'stuck': 0, 'exception_codes': ['GeomSolids1001']}  event-loop {'g4_warnings': 0, 'g4_errors': 0, 'stuck': 0, 'exception_codes': []}
+lariat  null      edep_volTPCActive_MeV          mean    93.0028 ->    92.8100 MeV  shift   -0.207% +-  0.810  z  -0.26  nonzero 0.9689->0.9702 res 0.495->0.487 nav_problem=False
+lariat  null      edep_total_MeV                 mean    93.0028 ->    92.8100 MeV  shift   -0.207% +-  0.810  z  -0.26  nonzero 0.9689->0.9702 res 0.495->0.487 nav_problem=False
+lariat  published edep_volTPCActive_MeV          mean    93.0028 ->    93.8776 MeV  shift   +0.941% +-  0.813  z  +1.16  nonzero 0.9689->0.9654 res 0.495->0.498 nav_problem=False
+lariat  published edep_total_MeV                 mean    93.0028 ->    93.8776 MeV  shift   +0.941% +-  0.813  z  +1.16  nonzero 0.9689->0.9654 res 0.495->0.498 nav_problem=False
+moller  null      edep_logicDriftpipe_end_MeV    mean     0.0019 ->     0.0058 MeV  shift +213.436% +- 303.638  z  +0.70  nonzero 0.0008->0.0005 res nan->nan nav_problem=False
+moller  null      edep_DSpipeNeck_log_MeV        mean     0.0000 ->     0.0000 MeV  shift     +nan% +-    nan  z  +0.00  nonzero 0.0000->0.0000 res nan->nan nav_problem=False
+moller  null      edep_total_MeV                 mean     0.0019 ->     0.0058 MeV  shift +213.436% +- 303.638  z  +0.70  nonzero 0.0008->0.0005 res nan->nan nav_problem=False
+moller  published edep_logicDriftpipe_end_MeV    mean     0.0019 ->     0.0004 MeV  shift  -80.919% +- 60.888  z  -1.33  nonzero 0.0008->0.0012 res nan->nan nav_problem=False
+moller  published edep_DSpipeNeck_log_MeV        mean     0.0000 ->     0.0000 MeV  shift     +nan% +-    nan  z  +0.00  nonzero 0.0000->0.0000 res nan->nan nav_problem=False
+moller  published edep_total_MeV                 mean     0.0019 ->     0.0004 MeV  shift  -80.919% +- 60.888  z  -1.33  nonzero 0.0008->0.0012 res nan->nan nav_problem=False
+measurable (primary): []
+navigation problems: []

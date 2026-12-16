@@ -1,0 +1,7 @@
+# Exp 14 freeze, 2026-12-15 12:56 local, before any Exp 14 run. Paths relative to g4spec-paper/ (g4spec files relative to g4spec-release/).
+e716e4a0eb88626bdf649e25b46b8581300b71267340650cff4b7debadc64140 *exp14_shallow/PREREGISTRATION_S.md
+b7a330a0700f4063eee07b627832fa707a5373c7d032e955b5e01d454dca07e1 *exp14_shallow/run_shallow.py
+c35c6675c6e1ee0d52cce1ccdc46e7433ecea12a7dab38feb2cfd07bbe71253a *exp14_shallow/lowprio.py
+2c86451f54ac6074966ff321502c62fe48ddebe12effc3cfde0114b6dc6fd2e5 *src/g4spec/runner.py
+07f3e30c4c3b141f5d638d44b3abe992ba027e78ed1c753af3ac28671df167cd *src/g4spec/_worker.py
+c7e2b1a46c6d298344c947a8b312d7d5c3dba81c384fbe44c67ac902b75f416a *src/g4spec/validate.py

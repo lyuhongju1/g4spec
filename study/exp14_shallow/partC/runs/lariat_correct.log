@@ -1,0 +1,46 @@
+
+**************************************************************
+ Geant4 version Name: geant4-11-04-patch-01 [MT]   (13-March-2026)
+                       Copyright : Geant4 Collaboration
+                      References : NIM A 506 (2003), 250-303
+                                 : IEEE-TNS 53 (2006), 270-278
+                                 : NIM A 835 (2016), 186-225
+                             WWW : http://geant4.org/
+**************************************************************
+
+<<< Geant4 Physics List simulation engine: FTFP_BERT
+
+G4GDML: Reading 'lariat.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+G4Material WARNING: duplicate name of material LUCITE
+G4Material WARNING: duplicate name of material POLYSTYRENE
+G4Material WARNING: duplicate name of material W
+G4GDML: Reading solids...
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'lariat.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+### Adding tracking cuts for neutron  TimeCut(ns)= 10000  KinEnergyCut(MeV)= 0
+@@BEAMON
+@@PROGRESS 500 5.0
+@@PROGRESS 1000 6.0
+@@PROGRESS 1500 7.0
+@@PROGRESS 2000 8.0
+@@PROGRESS 2500 8.9
+@@PROGRESS 3000 9.9
+@@PROGRESS 3500 10.8
+@@PROGRESS 4000 11.7
+@@PROGRESS 4500 12.7
+@@PROGRESS 5000 13.6
+@@PROGRESS 5500 14.6
+@@PROGRESS 6000 15.5
+@@PROGRESS 6500 16.5
+@@PROGRESS 7000 17.4
+@@PROGRESS 7500 18.4
+@@PROGRESS 8000 19.4
+@@PROGRESS 8500 20.3
+@@PROGRESS 9000 21.3
+@@PROGRESS 9500 22.2
+@@PROGRESS 10000 23.1
+@@DONE n=10000 cpu_s=23.1 init_s=0.5

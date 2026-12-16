@@ -1,0 +1,85 @@
+{
+ "file": "lariat.gdml",
+ "resolution": 10000,
+ "placements": 800,
+ "skipped": 0,
+ "bad": [
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volCryostat_PV~1#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volOuter_ring_PV~2#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "volOuter_ring2_PV~3#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "voltheX_PV~6#0"
+  },
+  {
+   "mother": "volDetEnclosure",
+   "volume": "voltheX_PV~7#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volArgon_cap_L_PV~0#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMTHmmWindow_e_PV~1#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMTEtlWindow_e_PV~2#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMTEtl_ph1_PV~4#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volPMTHmm_ph1_PV~5#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volInnerSteelTube_PV~8#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volArgonTubeMinusTPC_PV~9#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volInner_ring_PV~11#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volInner_ring2_PV~12#0"
+  },
+  {
+   "mother": "volCryostat",
+   "volume": "volOuter_endcap_front_PV~16#0"
+  },
+  {
+   "mother": "volAuxDetPunchPaddles",
+   "volume": "volAuxDetSensitivePunchUL_PV~0#0"
+  },
+  {
+   "mother": "volAuxDetPunchPaddles",
+   "volume": "volAuxDetSensitivePunchLR_PV~1#0"
+  },
+  {
+   "mother": "volAuxDetPunchPaddles",
+   "volume": "volAuxDetSensitivePunchUR_PV~2#0"
+  },
+  {
+   "mother": "volAuxDetPunchPaddles",
+   "volume": "volAuxDetSensitivePunchLL_PV~3#0"
+  }
+ ],
+ "check_s": 5.47
+}
