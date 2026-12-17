@@ -1,0 +1,27 @@
+G4GDML: Reading 'C:\Users\lyuho\AppData\Local\Temp\claude\s\111800540313\scratchpad\knownbad\runs\test__inch\capture\cap_1797382008.375227_20892.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+G4GDML: Reading solids...
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'C:\Users\lyuho\AppData\Local\Temp\claude\s\111800540313\scratchpad\knownbad\runs\test__inch\capture\cap_1797382008.375227_20892.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+@@CHECK world lead_ring__0~0#0
+@@CHECK world can__0~1#0
+@@CHECK can reflector__0~0#0
+@@CHECK reflector crystal__0~0#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with mother volume !
+          Overlap is detected for volume crystal__0~0:0 (G4Tubs) with its mother volume reflector (G4Tubs)
+          protrusion at mother local point (39.325,-3.71411,-3.86905) by 500 um  (max of 667781 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+RESULT 4 placements 1 flagged 0.5 s
+
+@@EXIT 0

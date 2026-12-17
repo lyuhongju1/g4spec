@@ -28,3 +28,9 @@ In the other cases 100 um gave no measurable shift.
 Limits: A3, A4 and B2 have coarse precision, so shifts of a few percent there would not have been seen. Part C (the
 published LArIAT and MOLLER files) was not run. It needs a separate Geant4 application per file, and the CPU was given
 to Exp 15 first. It is not done, and nothing here is claimed for those files.
+
+## Exploratory follow-up (2026-12-17)
+
+A higher-statistics rerun of A1 (50 000 events per arm, new seeds; followup_hi/) measured -0.97% +- 0.05% at 10 um
+(z -19), -0.07% +- 0.05% at 1 um and -4.80% at 100 um. The 10 um shift is real but was below the resolution of the
+registered runs. See followup_hi/RESULTS_HI.md.

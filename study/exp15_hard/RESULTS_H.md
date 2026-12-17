@@ -74,3 +74,14 @@ captured geometry (64 saved none: raw 40, raw_guide2 1, g4spec 11, g4spec_nochec
 - Plain geant4-pybind without guidance fails often:
   - Qwen ran out of turns.
   - gpt-oss gave false alarms.
+
+## Addendum (2026-12-16): coverage and known-bad test of the corrected checker
+
+- Runs with a geometry the checker could open: raw 31, guide 71, G4spec 61, no checks 60 (223 of 288). One raw run
+  (qwen raw h11_collimator r2) saved 7714 capture-error notes and no geometry. All 23 non-raw runs without a
+  geometry are gpt-oss runs in the G4spec arms (11 with checks, 12 without) that answered "none", 19 before any command.
+- Silent-error rates per checkable run: raw 4/31, guide 3/71, G4spec 0/61, no checks 5/60.
+- No G4spec-arm run used geant4-pybind, and the worker refuses specs that fail the checks, so the G4spec arm's zero
+  shows that the checks missed nothing Geant4 found; the no-checks base rate is the informative number.
+- check_geom_h_v2.py was tested on a clean capture and three planted errors, invoked with a relative path; see
+  known_bad_test/README.md. It found each planted error at its true depth (0.5 mm, 0.5 mm in inches, 5 mm).

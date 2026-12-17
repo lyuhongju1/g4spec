@@ -1,0 +1,70 @@
+{
+ "file": "C:\\Users\\lyuho\\AppData\\Local\\Temp\\claude\\s\\111800540313\\scratchpad\\knownbad\\runs\\test__overlap\\capture\\cap_1797382008.375227_20892.gdml",
+ "stats": {
+  "placements": 4,
+  "placements_checked_overlap": 4,
+  "placements_checked_containment": 4
+ },
+ "unique_logical_volumes": 5,
+ "skipped_solid_types": {},
+ "coverage": {
+  "world": {
+   "mother_supported": true,
+   "mother_type": "G4Box",
+   "checked": [
+    "lead_ring__0~0#0",
+    "can__0~1#0"
+   ],
+   "all": [
+    "lead_ring__0~0#0",
+    "can__0~1#0"
+   ]
+  },
+  "can": {
+   "mother_supported": true,
+   "mother_type": "G4Tubs",
+   "checked": [
+    "reflector__0~0#0"
+   ],
+   "all": [
+    "reflector__0~0#0"
+   ]
+  },
+  "reflector": {
+   "mother_supported": true,
+   "mother_type": "G4Tubs",
+   "checked": [
+    "crystal__0~0#0"
+   ],
+   "all": [
+    "crystal__0~0#0"
+   ]
+  }
+ },
+ "solid_types": {
+  "G4Box": 0,
+  "G4Tubs": 4
+ },
+ "issues": [
+  {
+   "code": "VOLUME_OVERLAP",
+   "severity": "error",
+   "message": "'world/lead_ring/r0' and 'world/can/r1' overlap by at least 5 mm.",
+   "mother": "world",
+   "volumes": [
+    "lead_ring__0~0#0",
+    "can__0~1#0"
+   ],
+   "depth_mm": 5.0,
+   "n": 1
+  }
+ ],
+ "read_s": 0.03,
+ "check_s": 0.18,
+ "limits": {
+  "MAX_SAMPLED_PAIRS": 4000,
+  "MAX_REFINED_PAIRS": 1000,
+  "MAX_REFINED_COPIES": 20,
+  "MAX_CANDIDATE_PAIRS": 3000000
+ }
+}

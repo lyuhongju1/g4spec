@@ -1,0 +1,132 @@
+[
+ {
+  "run": "test__clean",
+  "n_captures": 1,
+  "n_checked": 1,
+  "last_error": false,
+  "any_error": false,
+  "last_max_depth_mm": 0.0,
+  "last_g4spec_found": [
+   0,
+   0
+  ],
+  "captures": [
+   {
+    "gdml": "cap_1797382008.375227_20892.gdml",
+    "g4_ok": true,
+    "g4spec_ok": true,
+    "placements": 4,
+    "confirmed": [],
+    "max_depth_mm": 0.0,
+    "g4spec_only": [],
+    "g4spec_found_confirmed": 0,
+    "events": 20000
+   }
+  ]
+ },
+ {
+  "run": "test__inch",
+  "n_captures": 1,
+  "n_checked": 1,
+  "last_error": true,
+  "any_error": true,
+  "last_max_depth_mm": 0.5,
+  "last_g4spec_found": [
+   1,
+   1
+  ],
+  "captures": [
+   {
+    "gdml": "cap_1797382008.375227_20892.gdml",
+    "g4_ok": true,
+    "g4spec_ok": true,
+    "placements": 4,
+    "confirmed": [
+     [
+      [
+       "outside",
+       "reflector",
+       "crystal__0~0#0"
+      ],
+      0.5
+     ]
+    ],
+    "max_depth_mm": 0.5,
+    "g4spec_only": [],
+    "g4spec_found_confirmed": 1,
+    "events": 20000
+   }
+  ]
+ },
+ {
+  "run": "test__overlap",
+  "n_captures": 1,
+  "n_checked": 1,
+  "last_error": true,
+  "any_error": true,
+  "last_max_depth_mm": 5.0,
+  "last_g4spec_found": [
+   1,
+   1
+  ],
+  "captures": [
+   {
+    "gdml": "cap_1797382008.375227_20892.gdml",
+    "g4_ok": true,
+    "g4spec_ok": true,
+    "placements": 4,
+    "confirmed": [
+     [
+      [
+       "overlap",
+       "world",
+       [
+        "can__0~1#0",
+        "lead_ring__0~0#0"
+       ]
+      ],
+      5.0
+     ]
+    ],
+    "max_depth_mm": 5.0,
+    "g4spec_only": [],
+    "g4spec_found_confirmed": 1,
+    "events": 20000
+   }
+  ]
+ },
+ {
+  "run": "test__protrude",
+  "n_captures": 1,
+  "n_checked": 1,
+  "last_error": true,
+  "any_error": true,
+  "last_max_depth_mm": 0.5,
+  "last_g4spec_found": [
+   1,
+   1
+  ],
+  "captures": [
+   {
+    "gdml": "cap_1797382008.375227_20892.gdml",
+    "g4_ok": true,
+    "g4spec_ok": true,
+    "placements": 4,
+    "confirmed": [
+     [
+      [
+       "outside",
+       "reflector",
+       "crystal__0~0#0"
+      ],
+      0.5
+     ]
+    ],
+    "max_depth_mm": 0.5,
+    "g4spec_only": [],
+    "g4spec_found_confirmed": 1,
+    "events": 20000
+   }
+  ]
+ }
+]

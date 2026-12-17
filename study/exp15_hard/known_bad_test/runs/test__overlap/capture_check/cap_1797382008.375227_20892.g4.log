@@ -1,0 +1,39 @@
+G4GDML: Reading 'C:\Users\lyuho\AppData\Local\Temp\claude\s\111800540313\scratchpad\knownbad\runs\test__overlap\capture\cap_1797382008.375227_20892.gdml'...
+G4GDML: Reading definitions...
+G4GDML: Reading materials...
+G4GDML: Reading solids...
+G4GDML: Reading structure...
+G4GDML: Reading setup...
+G4GDML: Reading 'C:\Users\lyuho\AppData\Local\Temp\claude\s\111800540313\scratchpad\knownbad\runs\test__overlap\capture\cap_1797382008.375227_20892.gdml' done!
+Stripping off GDML names of materials, solids and volumes ...
+@@CHECK world lead_ring__0~0#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume lead_ring__0~0:0 (G4Tubs) with can__0~1:0 (G4Tubs)
+          overlap at local point (-11.6414,33.0072,22.0725) by 5 mm  (max of 78187 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK world can__0~1#0
+
+-------- WWWW ------- G4Exception-START -------- WWWW -------
+
+*** ExceptionHandler is not defined ***
+*** G4Exception : GeomVol1002
+      issued by : G4PVPlacement::CheckOverlaps()
+Overlap with volume already placed !
+          Overlap is detected for volume can__0~1:0 (G4Tubs) with lead_ring__0~0:0 (G4Tubs)
+          overlap at local point (-38.8551,-9.50184,-45.8075) by 5 mm  (max of 745418 cases)
+*** This is just a warning message. ***
+-------- WWWW ------- G4Exception-END -------- WWWW -------
+
+@@CHECK can reflector__0~0#0
+@@CHECK reflector crystal__0~0#0
+RESULT 4 placements 2 flagged 0.5 s
+
+@@EXIT 0
