@@ -34,6 +34,9 @@ its run directory. Lines naming unrelated host folders, files and tools were rep
 `main_oa_e/qwen_qwen3.6-27b__raw__f3_au_proton_30mev__r2` and `main_oa_e/qwen_qwen3.6-27b__raw__f6_b1_bone__r0`.
 Extract it from inside `study/` (`tar -xzf transcripts/g4spec_agent_transcripts.tar.gz`)
 to restore the run folders under `exp5_agents/`; `figures/make_figs_exp9.py` reads them.
+Interrupted open-weight runs that never wrote a transcript are not in the archive. These are two of the five runs of
+the rate-limit false start (`raw__nai_walls__r1`, `raw__pb_no_interaction__r1`), the two runs stopped by the reboot and
+the two hung runs. Their folders held at most a partial simulation script written by the agent, and each was repeated.
 
 The guide and no-check experiments have their own archive, `transcripts/g4spec_agent_transcripts_exp10_11.tar.gz`
 (8 MB), with `result.json`, `transcript.json` and every executed `spec.input.txt` for each of their 420 runs, plus the
