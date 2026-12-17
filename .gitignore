@@ -11,7 +11,5 @@ paper/
 *.tex
 *overleaf*.zip
 STATUS.md
-CLAUDE.md
-.claude/
 _backup*/
 *.gdml
