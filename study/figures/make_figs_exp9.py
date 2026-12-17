@@ -1,7 +1,8 @@
-"""Exp 9 figures (external answer keys). Run with .venv-ana:  python -I make_figs_exp9.py
+"""Figures for the tasks with external answer keys. Run with .venv-ana:  python -I make_figs_exp9.py
 Grades straight from every result.json with the grade_e.py rule, so the figures regenerate from whatever runs exist.
-The open-weight figure carries an 'interim' stamp until all 420 planned runs are present.
-Palette as make_figs.py: raw orange, g4spec blue; outcome colors aqua / dark gray / light gray."""
+The open-weight figure adds the guide arm (exp10_guide), the arm without checks (exp11_nocheck) and the
+corrected-template guide arm (exp12_template).
+Style and palette from figstyle.py: raw orange, guide green, corrected guide gold, no checks purple, g4spec teal."""
 import json, pathlib, sys
 import numpy as np
 import matplotlib
@@ -14,20 +15,14 @@ EXP = HERE.parent / "exp5_agents"
 sys.path.insert(0, str(EXP))
 from tasks_e import TASKS  # noqa: E402
 
-BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
-INK, INK2, GRID, PALE = "#191919", "#666666", "#e6e6e6", "#cfcfcf"
-ARMS = [("raw", "raw geant4-pybind", ORANGE), ("g4spec", "g4spec", BLUE)]
-plt.rcParams.update({"font.size": 8.5, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2,
-                     "ytick.color": INK2, "axes.spines.top": False, "axes.spines.right": False,
-                     "axes.grid": True, "axes.grid.axis": "y", "grid.color": GRID, "grid.linewidth": 0.6,
-                     "axes.axisbelow": True, "legend.frameon": False, "savefig.bbox": "tight", "pdf.fonttype": 42,
-                     "savefig.dpi": 200})
-PLANNED_OA = 420
+sys.path.insert(0, str(HERE))
+from figstyle import TEAL, ORANGE, GREEN, PURPLE, GOLD, INK, INK2, GRID, PALE, BLUE, AQUA  # noqa: E402
+ARMS = [("raw", "raw geant4-pybind", ORANGE), ("g4spec", "G4spec", BLUE)]
 
 
-def load(d):
+def load(d, root=None):
     rows = []
-    for f in sorted((EXP / d).glob("*/result.json")):
+    for f in sorted(((root or EXP) / d).glob("*/result.json")):
         r = json.loads(f.read_text(encoding="utf-8")); t = TASKS[r["task"]]; a = r.get("answer")
         raw = (r.get("answer_raw") or "").strip().lower()
         v = ("false_alarm" if raw.startswith("none") else "no_answer" if a is None else
@@ -56,13 +51,13 @@ def acc_panel(ax, rows, models, title):
         for j, (m, _) in enumerate(models):
             s = [r for r in rows if r["model"] == m and r["arm"] == arm and r["family"] != "F6"]
             k = sum(r["verdict"] == "correct" for r in s); p, lo, hi = wilson(k, len(s))
-            xx = j + (i - 0.5) * 0.3
+            xx = j + (i - 0.5) * 0.44
             ax.plot([xx, xx], [lo, hi], color=c, lw=2, solid_capstyle="round")
             ax.plot(xx, p, "o", ms=6, color=c, mec="white", mew=1.2, label=lab if j == 0 else None, zorder=3)
-            ax.text(xx, lo - 4, f"{k}/{len(s)}", ha="center", va="top", fontsize=6.5, color=INK2, rotation=90)
+            ax.text(xx, lo - 0.8, f"{k}/{len(s)}", ha="center", va="top", fontsize=6.5, color=INK2)
     ax.set_xticks(x, [n for _, n in models]); ax.set_xlim(-0.6, len(models) - 0.4)
-    ax.set_ylim(0, 105); ax.set_ylabel("Correct, families 1–5 (%)")
-    ax.set_title(title, fontsize=8.5, loc="left")
+    ax.set_ylim(80, 102); ax.set_ylabel("Correct, families 1 to 5 (%)")
+    ax.set_title(title, loc="left")
 
 
 def dist_panel(ax, rows, models, key, ylabel, title, log=True, fmt="{:g}"):
@@ -84,81 +79,107 @@ def dist_panel(ax, rows, models, key, ylabel, title, log=True, fmt="{:g}"):
         ax.set_yscale("log")
         ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
     ax.set_xticks(range(len(models)), [n for _, n in models]); ax.set_xlim(-0.75, len(models) - 0.25)
-    ax.set_ylabel(ylabel); ax.set_title(title, fontsize=8.5, loc="left")
+    ax.set_ylabel(ylabel); ax.set_title(title, loc="left")
 
 
 # Figure A: Claude models on the external-key tasks
 claude = load("main_e")
 cm = [("claude-haiku-5-5", "Haiku 5.5"), ("claude-sonnet-5-5", "Sonnet 5.5"), ("claude-opus-5-5", "Opus 5.5")]
-fig, ax = plt.subplots(2, 2, figsize=(7.0, 4.6)); ax = ax.ravel()
+fig, ax = plt.subplots(2, 2, figsize=(7.0, 5.2)); ax = ax.ravel()
 acc_panel(ax[0], claude, cm, "(a) Accuracy")
 dist_panel(ax[1], claude, cm, "turns", "Turns per run", "(b) Turns")
 dist_panel(ax[2], claude, cm, "seconds", "Wall time per run (s)", "(c) Time", fmt="{:.0f}")
 dist_panel(ax[3], claude, cm, "cost", "API cost per run (USD)", "(d) Cost", fmt="{:.3f}")
-ax[1].axhline(50, color=INK2, lw=0.8, ls=(0, (3, 2))); ax[1].text(2.7, 50, "turn limit", fontsize=6.5, color=INK2,
-                                                                   ha="right", va="bottom")
-ax[0].legend(loc="lower right", ncol=1, fontsize=7.5, handlelength=1.0)
-fig.tight_layout(h_pad=1.5, w_pad=2.0); save(fig, "fig_exp9_claude")
+ax[1].axhline(50, color=INK2, lw=0.8, ls=(0, (3, 2))); ax[1].set_ylim(top=80)
+ax[1].text(2.7, 54, "turn limit", fontsize=6.5, color=INK2, ha="right", va="bottom")
+h, l = ax[0].get_legend_handles_labels()
+fig.legend(h, l, loc="upper center", bbox_to_anchor=(0.5, 1.03), ncol=2, fontsize=8, handlelength=1.0,
+           columnspacing=2.0)
+fig.tight_layout(h_pad=3.0, w_pad=3.5, rect=(0, 0, 1, 0.96)); save(fig, "fig_exp9_claude")
 
-# Figure B: open-weight models, raw vs g4spec (interim until complete)
-oa = load("main_oa_e")
+# Figure B: open-weight models, all five arms
+ROOT = HERE.parent
+oa = (load("main_oa_e") + load("exp10_guide/main_g", ROOT) + load("exp11_nocheck/main_n", ROOT)
+      + load("exp12_template/main_t", ROOT))
 om = [("openai/gpt-oss-120b", "gpt-oss-120b"), ("qwen/qwen3.6-27b", "Qwen3.6-27B")]
-fig = plt.figure(figsize=(7.6, 2.8))
-gs = fig.add_gridspec(1, 3, width_ratios=[1.25, 1.0, 1.0], wspace=0.55)
-a0, a1, a2 = (fig.add_subplot(g) for g in gs)
+OA_ARMS = [("raw", "Raw", ORANGE), ("raw_guide", "Raw with guide", GREEN),
+           ("raw_guide2", "Raw, corrected guide", GOLD),
+           ("g4spec_nocheck", "G4spec, no checks", PURPLE), ("g4spec", "G4spec", BLUE)]
+fig = plt.figure(figsize=(7.0, 6.5))
+gs = fig.add_gridspec(2, 2, height_ratios=[1.15, 1.0], width_ratios=[1.0, 1.0], hspace=0.55, wspace=0.38)
+a0 = fig.add_subplot(gs[0, :]); a1 = fig.add_subplot(gs[1, 0]); a2 = fig.add_subplot(gs[1, 1])
 # (a) outcome composition, primary families
-outcomes = [("correct", "correct", AQUA), ("wrong", "wrong number", INK2), ("no_answer", "no final answer", PALE)]
-ylabs, y = [], 0
-for m, mn in om:
-    for arm, alab, _ in ARMS:
+CORRECT = "#3d3d3d"
+outcomes = [("correct", "correct", CORRECT), ("wrong", "wrong number", "#8c8c8c"), ("no_answer", "no final answer", PALE)]
+ylabs, ypos, y = [], [], 0.7
+heads = []
+for mi, (m, mn) in enumerate(om):
+    heads.append((y - 0.75, mn))
+    for arm, alab, _ in OA_ARMS:
         s = [r for r in oa if r["model"] == m and r["arm"] == arm and r["family"] != "F6"]
         left = 0
         for v, vlab, c in outcomes:
             n = sum(r["verdict"] == v or (v == "no_answer" and r["verdict"] == "false_alarm") for r in s)
             w = 100 * n / len(s) if s else 0
-            a0.barh(y, w, 0.62, left=left, color=c, edgecolor="white", linewidth=1.2,
-                    label=vlab if y == 0 else None)
-            if w >= 9:
-                a0.text(left + w / 2, y, str(n), ha="center", va="center", fontsize=6.8,
-                        color="white" if c != PALE else INK)
+            a0.barh(y, w, 0.7, left=left, color=c, edgecolor="none",
+                    label=vlab if (mi == 0 and arm == "raw") else None)
+            if w >= 6:
+                a0.text(left + w / 2, y, str(n), ha="center", va="center", fontsize=7,
+                        color="white" if c == CORRECT else INK)
             left += w
-        a0.text(101.5, y, f"n={len(s)}", va="center", fontsize=6.3, color=INK2)
-        ylabs.append(f"{mn}\n{alab.split()[0]}"); y += 1
-a0.set_yticks(range(len(ylabs)), ylabs, fontsize=7); a0.invert_yaxis(); a0.set_xlim(0, 100)
-a0.set_xlabel("Share of runs, families 1–5 (%)"); a0.grid(axis="x", color=GRID, lw=0.6); a0.grid(axis="y", visible=False)
-a0.set_title("(a) Outcome of each run", fontsize=8.5, loc="left")
-a0.legend(loc="upper left", bbox_to_anchor=(-0.45, -0.22), ncol=3, fontsize=7, handlelength=1.0, columnspacing=0.8)
+        ylabs.append(alab); ypos.append(y); y += 1
+    if mi == 0:
+        y += 1.1
+for yh, mn in heads:
+    a0.text(0.5, yh, mn, ha="left", va="center", fontsize=8, color=INK, weight="bold")
+a0.set_ylim(y - 0.4, -0.5)
+a0.set_yticks(ypos, ylabs, fontsize=7.5); a0.set_xlim(0, 100)
+a0.set_xlabel("Share of the 96 runs per model and arm on families 1 to 5 (%)")
+a0.set_title("(a) Outcome of each run", loc="left")
+a0.legend(loc="lower right", bbox_to_anchor=(1.0, 1.0), ncol=3, fontsize=7.5, handlelength=1.0, columnspacing=1.2)
 # (b) accuracy per family, pooled over both models
 fams = ["F1", "F2", "F3", "F4", "F5", "F6"]
-for i, (arm, lab, c) in enumerate(ARMS):
+off = np.linspace(-0.32, 0.32, len(OA_ARMS))
+for i, (arm, lab, c) in enumerate(OA_ARMS):
     for j, f in enumerate(fams):
         s = [r for r in oa if r["arm"] == arm and r["family"] == f]
         k = sum(r["verdict"] == "correct" for r in s); p, lo, hi = wilson(k, len(s))
-        xx = j + (i - 0.5) * 0.32
+        xx = j + off[i]
         if s:
-            a1.plot([xx, xx], [lo, hi], color=c, lw=1.8, solid_capstyle="round")
-            a1.plot(xx, p, "o", ms=4.8, color=c, mec="white", mew=1.0, label=lab if j == 0 else None, zorder=3)
-a1.axvspan(4.5, 5.5, color=GRID, alpha=0.5, lw=0, zorder=0)
-a1.text(5, 103, "not in\ng4spec", ha="center", va="bottom", fontsize=6.2, color=INK2)
+            a1.plot([xx, xx], [lo, hi], color=c, lw=1.6, solid_capstyle="round")
+            a1.plot(xx, p, "o", ms=4.4, color=c, mec="white", mew=0.9, label=lab if j == 0 else None, zorder=3)
+a1.axvspan(4.5, 5.5, color=GRID, alpha=0.45, lw=0, zorder=0)
+a1.text(5, 103, "not in\nG4spec", ha="center", va="bottom", fontsize=6.5, color=INK2)
 a1.set_xticks(range(len(fams)), [f.replace("F", "") for f in fams]); a1.set_xlim(-0.6, 5.6)
-a1.set_ylim(0, 115); a1.set_yticks(range(0, 101, 25)); a1.set_xlabel("Task family")
-a1.set_ylabel("Correct (%)"); a1.set_title("(b) Accuracy by family", fontsize=8.5, loc="left")
-a1.legend(loc="upper left", bbox_to_anchor=(-0.1, -0.22), ncol=2, fontsize=7, handlelength=1.0)
-# (c) turns
-dist_panel(a2, oa, om, "turns", "Turns per run", "(c) Turns")
-a2.set_xticks([0, 1], ["gpt-oss\n120B", "Qwen3.6\n27B"])
-a2.tick_params(axis="x", labelsize=6.8)
-a2.axhline(50, color=INK2, lw=0.8, ls=(0, (3, 2))); a2.text(0.5, 52, "turn limit", fontsize=6.3, color=INK2, ha="center",
-                                                          va="bottom")
-if len(oa) < PLANNED_OA:
-    fig.text(0.995, 1.0, f"INTERIM  {len(oa)}/{PLANNED_OA} runs", ha="right", va="bottom", fontsize=7.5,
-             color=ORANGE, weight="bold")
+a1.set_ylim(0, 118); a1.set_yticks(range(0, 101, 25)); a1.set_xlabel("Task family")
+a1.set_ylabel("Correct, both models (%)"); a1.set_title("(b) Accuracy by family", loc="left")
+# (c) turns, every run on all 35 tasks
+rng = np.random.default_rng(20261213)
+offc = np.linspace(-0.34, 0.34, len(OA_ARMS))
+for i, (arm, lab, c) in enumerate(OA_ARMS):
+    for j, (m, _) in enumerate(om):
+        v = np.array([r["turns"] for r in oa if r["model"] == m and r["arm"] == arm])
+        xx = j + offc[i]
+        a2.scatter(xx + rng.uniform(-0.06, 0.06, v.size), v, s=4, color=c, alpha=0.35, lw=0, zorder=2)
+        med = float(np.median(v))
+        a2.plot([xx - 0.08, xx + 0.08], [med, med], color=INK, lw=1.6, solid_capstyle="round", zorder=3)
+        a2.text(xx, 0.62, f"{med:g}", fontsize=6.5, color=INK, ha="center", va="center")
+a2.set_yscale("log"); a2.yaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:g}"))
+a2.set_ylim(0.5, 90)
+a2.axhline(50, color=INK2, lw=0.8, ls=(0, (3, 2)))
+a2.text(1.45, 56, "turn limit", fontsize=6.5, color=INK2, ha="right", va="bottom")
+a2.set_xticks([0, 1], ["gpt-oss-120b", "Qwen3.6-27B"]); a2.set_xlim(-0.5, 1.5)
+a2.set_ylabel("Turns per run"); a2.set_title("(c) Turns", loc="left")
+h, l = a1.get_legend_handles_labels()
+fig.legend(h, l, loc="lower center", bbox_to_anchor=(0.5, -0.02), ncol=5, fontsize=7.5, handlelength=1.0, markerscale=1.5,
+           columnspacing=1.0)
+fig.subplots_adjust(left=0.13, right=0.98, top=0.94, bottom=0.12)
 save(fig, "fig_exp9_openweight")
 
-for name, rows, models in (("claude", claude, cm), ("open-weight", oa, om)):
-    for m, mn in models:
-        for arm, _, _ in ARMS:
-            s = [r for r in rows if r["model"] == m and r["arm"] == arm and r["family"] != "F6"]
-            k = sum(r["verdict"] == "correct" for r in s)
-            print(f"{name:11s} {mn:13s} {arm:6s} {k}/{len(s)}")
-print(f"open-weight runs {len(oa)}/{PLANNED_OA}; written fig_exp9_claude, fig_exp9_openweight (.pdf, .png)")
+for m, mn in om:
+    for arm, _, _ in OA_ARMS:
+        s = [r for r in oa if r["model"] == m and r["arm"] == arm and r["family"] != "F6"]
+        print(f"{mn:13s} {arm:15s} {sum(r['verdict'] == 'correct' for r in s)}/{len(s)}")
+for arm, _, _ in OA_ARMS:
+    s = [r for r in oa if r["arm"] == arm and r["family"] != "F6"]
+    print("pooled", arm, sum(r["verdict"] == "correct" for r in s), len(s))

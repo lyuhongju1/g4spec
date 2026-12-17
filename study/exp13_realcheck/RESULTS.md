@@ -26,7 +26,8 @@ Findings within g4spec's scope, all confirmed at 1e6 points (no false positive b
 | LArIAT | 1677 | 1021 (2 truncation warnings) | 1677 | 780 | 1122 |
 | DUNE FD 10kt v1 | 0 | 0 | 0 | 0 | 0 |
 | Geant4 G01 matricesandloops | 21 | 21 | 21 | 1 | 16 |
-- Every LArIAT miss on either side is a wire end overlapping the side wire of its plane by 1 to 100 um. g4spec's default
+- Every LArIAT miss on either side is a wire end reaching into the G10 frame side (volTPCWPlaneLengthSide/WidthSide) of its plane, by 38 to 65 um in the
+  geometry (G4spec reports lower bounds; the 1 to 100 um label is a histogram bin). g4spec's default
   misses come with its OVERLAP_CHECK_TRUNCATED warning; Geant4 gives no sign of the 555 it misses at 10000 points.
 - In matricesandloops Geant4 at 10000 points misses 5 overlaps of rotated boxes 1 to 14 mm deep (corner contacts);
   g4spec's exact box test finds them.

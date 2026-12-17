@@ -1,0 +1,2 @@
+handwritten vs g4spec: diagonal chi2 39.0 (p 0.87); full-covariance chi2 35.8 (p 0.94), 50 dof; max |pull| 2.08 at layer index 34 (Sidak-corrected p 0.85); mean adjacent-layer correlation 0.26
+g4spec seed A vs seed B (control): diagonal chi2 35.1 (p 0.95); full-covariance chi2 41.0 (p 0.81), 50 dof; max |pull| 2.06 at layer index 46 (Sidak-corrected p 0.86); mean adjacent-layer correlation 0.26

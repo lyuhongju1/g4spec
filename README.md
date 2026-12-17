@@ -31,7 +31,7 @@ Version 0.1.1, an early but tested first version (0.1.1 fixes a crash in the run
 | Transport-only scan (`scan`) | Tested against Geant4 11.4.1: path lengths agree with an independent ray trace to 1e-6 mm |
 | Run management (cache, time budget, cancel, crash handling, provenance) | Tested with real Geant4 workers |
 | CLI and MCP server | Tested end to end |
-| Full-physics runs (`run`) | Tested on Windows 11 with the Geant4 11.4.1 datasets. All 9 acceptance tests in `tests/test_physics.py` pass (a 1 GeV sampling calorimeter, linearity and 1/sqrt(E) scaling, events table against summary, a muon in a tile, PbWO4 containment, a NaI photopeak, reproducibility, a time budget, an unknown particle). Not yet run on Linux. |
+| Full-physics runs (`run`) | Tested on Windows 11 with the Geant4 11.4.1 datasets. All 9 acceptance tests in `tests/test_physics.py` pass (a 1 GeV sampling calorimeter, linearity and 1/sqrt(E) scaling, events table against summary, a muon in a tile, PbWO4 containment, a NaI photopeak, reproducibility, a time budget, an unknown particle). Also passed on Linux with the datasets installed (238 tests, `study/linux_replication`). |
 | Physics lists | 18 of the 36 reference lists build and initialize through geant4-pybind 0.1.3, among them FTFP_BERT, QGSP_BIC_HP, QBBC and Shielding. EM options such as `_EMZ` and `_LIV` are accepted on 13 of them. Validation rejects the other lists with `PHYSICS_LIST_UNSUPPORTED`. |
 
 Tested on Linux with Python 3.13 and on Windows 11 with Python 3.12, both with geant4-pybind

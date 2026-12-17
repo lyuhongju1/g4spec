@@ -26,8 +26,8 @@ alone (not a test). The 10 um point of A1 (-0.69%, z -2.8) lies below the thresh
 In the other cases 100 um gave no measurable shift.
 
 Limits: A3, A4 and B2 have coarse precision, so shifts of a few percent there would not have been seen. Part C (the
-published LArIAT and MOLLER files) was not run. It needs a separate Geant4 application per file, and the CPU was given
-to Exp 15 first. It is not done, and nothing here is claimed for those files.
+published LArIAT and MOLLER files) was not run at the time of this summary, which was written first. It was run
+afterward; see partC/RESULTS_C.md for its results and for where the edits departed from the registered wording.
 
 ## Exploratory follow-up (2026-12-17)
 
