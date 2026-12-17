@@ -1,0 +1,8 @@
+correct completed 50000
+d10_overlap completed 50000
+d10_leadwins completed 50000
+d10_scintwins completed 50000
+d100_overlap completed 50000
+d100_leadwins completed 50000
+d100_scintwins completed 50000
+finished

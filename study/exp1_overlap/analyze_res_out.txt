@@ -1,0 +1,11 @@
+truth sample: False
+g4_final_res1k.jsonl: n=360 found=112/144 false_alarms=0 errors=0 check_s mean=0.13 ms median=0.12 ms max=0.5 ms
+g4_final_res10k.jsonl: n=360 found=136/144 false_alarms=0 errors=0 check_s mean=0.75 ms median=0.73 ms max=1.6 ms
+g4_final_res100k.jsonl: n=360 found=142/144 false_alarms=0 errors=0 check_s mean=19.00 ms median=17.05 ms max=140.9 ms
+g4_final_res1m.jsonl: n=360 found=144/144 false_alarms=0 errors=0 check_s mean=162.85 ms median=153.30 ms max=1531.5 ms
+g4spec validate_s mean=61.6 ms median=62.8 ms max=184 ms
+g4_final_res1k.jsonl {'0.1-1mm': [54, 54], '10-100um': [45, 54], '1-10um': [13, 36]} touches flagged 0
+g4_final_res10k.jsonl {'0.1-1mm': [54, 54], '10-100um': [53, 54], '1-10um': [29, 36]} touches flagged 0
+g4_final_res100k.jsonl {'0.1-1mm': [54, 54], '10-100um': [54, 54], '1-10um': [34, 36]} touches flagged 0
+g4_final_res1m.jsonl {'0.1-1mm': [54, 54], '10-100um': [54, 54], '1-10um': [36, 36]} touches flagged 0
+eps values of overlaps: [0.001232, 0.005176, 0.005972, 0.00842, 0.008952] ...

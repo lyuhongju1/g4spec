@@ -1,0 +1,11 @@
+correct: 170.420 +- 0.060 MeV
+d10_overlap      mean 168.730 +- 0.060  shift -0.99 +- 0.05 %  z -19.9
+d10_leadwins     mean 169.984 +- 0.060  shift -0.26 +- 0.05 %  z -5.1
+d10_scintwins    mean 170.972 +- 0.060  shift +0.32 +- 0.05 %  z +6.5
+d100_overlap     mean 162.148 +- 0.057  shift -4.85 +- 0.05 %  z -99.7
+d100_leadwins    mean 167.057 +- 0.060  shift -1.97 +- 0.05 %  z -39.6
+d100_scintwins   mean 177.125 +- 0.061  shift +3.93 +- 0.05 %  z +78.1
+d10: overlap - leadwins: -0.74 % of correct, z -14.8
+d10: overlap - scintwins: -1.32 % of correct, z -26.5
+d100: overlap - leadwins: -2.88 % of correct, z -59.6
+d100: overlap - scintwins: -8.79 % of correct, z -179.3

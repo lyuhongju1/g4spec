@@ -189,6 +189,14 @@ def _check_containment(model: GeometryModel) -> list[Issue]:
                     n_bad += 1
                     if -2.0 * value > worst:
                         worst, worst_copy, worst_point = -2.0 * value, int(c), point
+            if worst <= TOL and len(near) > MAX_REFINED_COPIES:
+                issues.append(warning(
+                    "CONTAINMENT_CHECK_TRUNCATED", f"volumes[{pl.index}]",
+                    f"{len(near)} copies of '{pl.name}' lie near the wall of '{pl.parent}'; the search for shallow "
+                    f"protrusions refined only the {MAX_REFINED_COPIES} nearest, and the others were checked by "
+                    f"surface samples only",
+                    "A protrusion shallower than the spacing of the surface samples could go unreported for the "
+                    "remaining copies."))
         if worst <= TOL:
             continue
         path = f"volumes[{pl.index}]"

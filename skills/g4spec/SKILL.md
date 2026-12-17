@@ -40,6 +40,9 @@ Run `g4spec guide` and read it once. It is the complete format reference (about 
 - `position` is the centre of a volume in its parent's frame; the world is centred on the origin.
 - A volume inside another must declare it: `parent: other_volume`. Siblings may touch,
   never overlap. Everything must fit inside its parent.
+- To cut a hole, bore or cavity, place a daughter volume of the filling material (often
+  `G4_AIR` or `G4_Galactic`) inside the solid with `parent:`. Nested volumes give
+  holes, wells, wrapped crystals and pipes with walls.
 - Materials are Geant4 NIST names (`G4_Pb`, `G4_Si`, `G4_AIR`, `G4_PbWO4`, ...). Find them
   with `g4spec materials KEYWORD`. Define others under `materials:`.
 - Mark the volumes to read out with `sensitive: true`.

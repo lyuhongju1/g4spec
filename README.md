@@ -21,7 +21,7 @@ spec.yaml ──> validate ──> GDML ──> Geant4 worker ──> summary.js
 
 ## Status
 
-Version 0.1.2, an early but tested first version. 0.1.1 fixed a crash in the run summary when every event deposits the same energy. 0.1.2 sends two boxes whose rotations differ by any amount to the full separating-axis test; 0.1.1 treated rotations within about 10^-5 as equal, which can miss an overlap of a few micrometers between long, nearly parallel boxes. The study results were produced with 0.1.1 or earlier, as `study/README.md` records.
+Version 0.1.3, an early but tested first version. 0.1.3 warns when the containment search refines only the 20 copies of a repeated volume nearest its parent's wall (CONTAINMENT_CHECK_TRUNCATED), a limit that earlier versions applied silently, and its guide explains how to build holes as daughter volumes. 0.1.1 fixed a crash in the run summary when every event deposits the same energy. 0.1.2 sends two boxes whose rotations differ by any amount to the full separating-axis test; 0.1.1 treated rotations within about 10^-5 as equal, which can miss an overlap of a few micrometers between long, nearly parallel boxes. The study results were produced with 0.1.1 or earlier, as `study/README.md` records.
 
 | Capability | State |
 |---|---|

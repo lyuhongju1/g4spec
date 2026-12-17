@@ -260,3 +260,13 @@ def test_nearly_equal_rotations_use_the_full_box_test(tilt_rad, offset_mm, swap,
             rotation=[0, 0, f"{45 + math.degrees(tilt_rad):.12f} deg"])
     report = validate(world([b, a] if swap else [a, b]))
     assert ("VOLUME_OVERLAP" not in codes(report, "error")) == ok, [i.format() for i in report.errors]
+
+
+@pytest.mark.parametrize("count, warned", [(30, True), (20, False)])
+def test_containment_refinement_limit_is_reported(count, warned):
+    can = {"name": "can", "shape": {"type": "tube", "rmax": "100 mm", "length": "1 m"}, "material": "G4_AIR"}
+    beads = {"name": "bead", "shape": {"type": "sphere", "rmax": "5 mm"}, "material": "G4_Fe", "parent": "can",
+             "position": ["94 mm", 0, "-400 mm"], "repeat": {"count": count, "pitch": "20 mm", "axis": "z", "anchor": "first"}}
+    report = validate(world([can, beads]))
+    assert not [i for i in report.errors if i.code in ("VOLUME_OUTSIDE_PARENT", "VOLUME_OVERLAP")]
+    assert ("CONTAINMENT_CHECK_TRUNCATED" in codes(report, "warning")) == warned

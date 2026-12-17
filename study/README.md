@@ -6,7 +6,7 @@ repository root.
 
 | Folder | Topic | Contents |
 |---|---|---|
-| `exp1_overlap/` | Overlap-check accuracy | mutation and curved-contact sets, Geant4 overlap-check comparison |
+| `exp1_overlap/` | Overlap-check accuracy | mutation and curved-contact sets, Geant4 overlap-check comparison, and a later run of Geant4's check at 10^5 and 10^6 points with timings (`PLAN_res1e6.md`, `analyze_res.py`) |
 | `exp2_equivalence/` | Agreement with a hand-written program | hand-written geant4-pybind calorimeter and the g4spec comparison |
 | `exp3_physics/` | Reference values | reference-value checks (muon energy loss, Moliere radius) |
 | `exp4_silent/` | Silent geometry errors | the four geometry mistakes simulated without validation |
@@ -16,7 +16,7 @@ repository root.
 | `exp11_nocheck/` | g4spec with its checks switched off | the `sitecustomize.py` that disables the checks, harness, runner, re-validation of executed specifications, pre-registration and hash file, grading and analysis outputs, results |
 | `exp12_template/` | Raw bindings with a corrected-template guide | the corrected guide, harness, runner, pre-registration and hash file, grading and analysis outputs, results |
 | `exp13_realcheck/` | Published detector geometries | the GDML importer that feeds Geant4's volume tree to the g4spec checks, the Geant4 overlap-check and adjudication scripts, the source list with commits and hashes, a fetch script, release-history scan, all check outputs and results, and the count of agent runs that switched on Geant4's check |
-| `exp14_shallow/` | Shallow overlaps | overlaps of 1, 10 and 100 um simulated against corrected detectors with a null repeat, and Part C on the published LArIAT and MOLLER geometries with the scripts that correct them, pre-registration and hash file, run outputs, analyses and results, plus an exploratory higher-statistics rerun of the sampling calorimeter (`followup_hi/`, plan written before the runs) |
+| `exp14_shallow/` | Shallow overlaps | overlaps of 1, 10 and 100 um simulated against corrected detectors with a null repeat, and Part C on the published LArIAT and MOLLER geometries with the scripts that correct them, pre-registration and hash file, run outputs, analyses and results, plus an exploratory higher-statistics rerun of the sampling calorimeter (`followup_hi/`, plan written before the runs) and an exploratory control with valid geometries of the same layout (`followup_ctrl/`, plan written before the runs) |
 | `exp15_hard/` | Tasks with nested and crowded geometry | the 12 harder tasks and their keys, harness, runner, the geometry capture (`capture_site/`, `nocheck_capture_site/`), the Geant4 overlap referee, pre-registration with three amendments and hash file, grading, geometry-check and analysis outputs, a known-bad test of the corrected geometry check (`known_bad_test/`), results |
 | `linux_replication/` | Linux replication | the non-agent experiments repeated on a Linux node |
 | `figures/` | Figures | plotting scripts and the figures |
