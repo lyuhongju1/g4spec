@@ -81,7 +81,16 @@ and the agreement (`RESULT.md`).
 ## Environments
 
 The agent runs used Geant4 11.4.1 through geant4-pybind 0.1.3 on Windows 11, with g4spec 0.1.0 (0.1.1 for the
-external-key, guide and no-check experiments). Claude models were called through the Anthropic API; the open-weight models through
+external-key, guide and no-check experiments). The build used before 0.1.1 still reported its version as 0.1.0, as
+the transcripts print, but already held the local search of the overlap and containment checks; it is not kept
+separately in this repository.
+
+The field `ran_checkoverlaps` in `exp5_agents/main_x/graded_auto.json` (contradictory tasks) comes from a pattern
+match on the strings `CheckOverlaps` and `checkOverlaps` and misses the check requested by passing True as the last
+argument of G4PVPlacement. It reads False for
+all four raw Opus runs on the crossed rods, although each of them ran the check and reported that it passed. The counts
+in the manuscript come from `exp13_realcheck/count_overlap_checks.py` (`overlap_check_counts.txt`) and from reading
+the transcripts. The registered file is left unchanged. Claude models were called through the Anthropic API; the open-weight models through
 OpenRouter. API keys are read from the environment and are not part of this repository.
 
 ## Exp 12 and Exp 13 data
