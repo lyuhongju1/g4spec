@@ -242,3 +242,21 @@ def test_shallow_protrusion_of_a_sphere_from_a_rotated_tube(eps, flagged):
     report = validate(world([mother, ball]))
     assert report.spec is not None and set(codes(report, "error")) <= {"VOLUME_OUTSIDE_PARENT"}
     assert ("VOLUME_OUTSIDE_PARENT" in codes(report, "error")) is flagged
+
+
+@pytest.mark.parametrize("tilt_rad, offset_mm, swap, ok", [
+    (8e-6, 2.004, False, False),   # 8 urad apart: the far end of a 2 m bar reaches 4 um into its neighbour
+    (8e-6, 2.004, True, False),    # the same pair listed in the other order
+    (8e-6, 2.020, False, True),    # a true gap of 12 um despite the tilt
+    (0.0, 2.004, False, True),     # identical rotations, 4 um apart
+    (0.0, 2.000, False, True),     # identical rotations, touching
+])
+def test_nearly_equal_rotations_use_the_full_box_test(tilt_rad, offset_mm, swap, ok):
+    import math
+    from g4spec.geometry import rotation_matrix
+    y = rotation_matrix(0, 0, math.radians(45))[:, 1] * offset_mm
+    a = box("a", ["2000 mm", "2 mm", "2 mm"], rotation=[0, 0, "45 deg"])
+    b = box("b", ["2000 mm", "2 mm", "2 mm"], [f"{y[0]:.12f} mm", f"{y[1]:.12f} mm", 0],
+            rotation=[0, 0, f"{45 + math.degrees(tilt_rad):.12f} deg"])
+    report = validate(world([b, a] if swap else [a, b]))
+    assert ("VOLUME_OVERLAP" not in codes(report, "error")) == ok, [i.format() for i in report.errors]

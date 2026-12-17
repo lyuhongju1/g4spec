@@ -316,7 +316,10 @@ def _check_overlaps(model: GeometryModel) -> list[Issue]:
             axis = np.full(len(ci), -1)
             enclosed = np.zeros(len(ci), dtype=int)  # 1: a inside b, 2: b inside a
             both_boxes = isinstance(a.solid, BoxSolid) and isinstance(b.solid, BoxSolid)
-            if both_boxes and np.allclose(a.rotation, b.rotation, atol=1e-12):
+            # The shared-frame shortcut is exact only for identical rotations; any difference, however small,
+            # goes to the separating-axis test (a 1e-5 rad tilt of a 2 m box already moves its end by 20 um).
+            same_rotation = both_boxes and np.array_equal(a.rotation, b.rotation)
+            if same_rotation:
                 delta = np.abs((cb - ca) @ a.rotation)            # in the shared box frame
                 gap = a.solid.h + b.solid.h - delta
                 depth = gap.min(axis=1)
@@ -350,7 +353,7 @@ def _check_overlaps(model: GeometryModel) -> list[Issue]:
                             depth[n] = max(depth[n], refined)
                     elif depth[n] <= TOL:
                         refine_truncated = True
-            if both_boxes and not np.allclose(a.rotation, b.rotation, atol=1e-12):
+            if both_boxes and not same_rotation:
                 for n in range(len(ci)):
                     if depth[n] > TOL:
                         hull_a = ((a.solid.hull_points() @ a.rotation.T + ca[n]) - cb[n]) @ b.rotation

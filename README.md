@@ -21,7 +21,7 @@ spec.yaml ──> validate ──> GDML ──> Geant4 worker ──> summary.js
 
 ## Status
 
-Version 0.1.1, an early but tested first version (0.1.1 fixes a crash in the run summary when every event deposits the same energy).
+Version 0.1.2, an early but tested first version. 0.1.1 fixed a crash in the run summary when every event deposits the same energy. 0.1.2 sends two boxes whose rotations differ by any amount to the full separating-axis test; 0.1.1 treated rotations within about 10^-5 as equal, which can miss an overlap of a few micrometers between long, nearly parallel boxes. The study results were produced with 0.1.1 or earlier, as `study/README.md` records.
 
 | Capability | State |
 |---|---|
